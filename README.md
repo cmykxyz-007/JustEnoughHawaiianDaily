@@ -2,7 +2,9 @@
 
 One short Hawaiian lesson a day: a name you'll see on Oʻahu signs, mostly around ʻEwa Beach, and a phrase you can use. There are 374 lessons. When they've all gone out, the cycle starts again.
 
-**[Read all 374 lessons](lessons/LESSONS.md)**
+**[Open today’s lesson](https://cmykxyz-007.github.io/JustEnoughHawaiianDaily/)** or [read all 374](lessons/LESSONS.md).
+
+![The first lesson: a Keoneula Blvd street sign by the sea, what the name means, and how to say Aloha kāua](docs/preview.jpg)
 
 ## What's here
 
@@ -35,7 +37,7 @@ The videos folder needs `lesson-001.mp4` to `lesson-374.mp4`, a matching small `
 
 **Before you link a number:** WhatsApp has no official way to automate a personal account. This uses [Baileys](https://github.com/WhiskeySockets/Baileys), an unofficial library, and WhatsApp can restrict accounts that use one. Send only to people who want the lessons. Anyone who can read the login folder can use your WhatsApp, so keep it private. You can unlink it at any time from Linked Devices on your phone.
 
-## Open the reading app
+## Run the reading app yourself
 
 ```
 python3 app/build.py

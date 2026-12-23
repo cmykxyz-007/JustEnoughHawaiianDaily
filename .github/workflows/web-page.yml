@@ -1,0 +1,52 @@
+# Publishes this project as a web page every time main changes.
+name: Web page
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build the page
+        run: python3 app/build.py
+      - name: Add a title and picture for shared links
+        run: |
+          python3 - <<'PY'
+          import shutil
+          from pathlib import Path
+
+          site = Path("_site")
+          site.mkdir()
+          shutil.copyfile("docs/preview.jpg", site / "preview.jpg")
+          tags = """<meta property="og:type" content="website">
+          <meta property="og:title" content="Just Enough Hawaiian">
+          <meta property="og:description" content="One short lesson a day: a name from Oʻahu’s signs and a phrase you can use.">
+          <meta property="og:url" content="https://cmykxyz-007.github.io/JustEnoughHawaiianDaily/">
+          <meta property="og:image" content="https://cmykxyz-007.github.io/JustEnoughHawaiianDaily/preview.jpg">
+          <meta name="twitter:card" content="summary_large_image">
+          """
+          page = Path("app/index.html").read_bytes()
+          spot = page.index(b"<title>")
+          (site / "index.html").write_bytes(page[:spot] + tags.encode() + page[spot:])
+          PY
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5
