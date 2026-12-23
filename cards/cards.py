@@ -19,6 +19,9 @@ from edition import days
 from build import related,MARK
 from art import draw
 import json
+SPOKEN=json.loads((ROOT/'cards/spoken.json').read_text())
+kind=lambda c:SPOKEN['names'][str(c['id'])]['kind']
+voiced=lambda c:kind(c)!='silent'
 D=days();BUILD=ROOT/'build';PLATES=BUILD/'plates';POST=BUILD/'cards';PROOF=BUILD
 SAMPLE=(0,1,2,3,11,14,16,27,33,93,129,137,170,337,367,373)
 PAIRS=related()
@@ -39,9 +42,10 @@ footer{flex:none;height:29px;background:#e1efe8;display:flex;align-items:center;
 
 def credit(c,full=False):
     keys=[v for v in (c['p'],c.get('next_clip')) if v];s=[]
-    if any(not v.startswith('o-') for v in keys):s.append('Hawaiʻi Volcanoes National Park / NPS' if full else 'NPS')
+    if kind(c)=='nps' or any(not v.startswith('o-') for v in keys):s.append('Hawaiʻi Volcanoes National Park / NPS' if full else 'NPS')
     if any(v.startswith('o-') for v in keys):s.append('Naea Stevens · Omniglot / © Simon Ager' if full else 'Naea Stevens / Omniglot © Simon Ager')
-    if c.get('voice'):s.append('Honolulu Authority for Rapid Transportation' if full else 'HART')
+    if kind(c)=='station':s.append('Honolulu Authority for Rapid Transportation' if full else 'HART')
+    s.append('English'+(' and place name' if kind(c)=='computer' else '')+': AI voice' if full else 'AI voice')
     return ' · '.join(s)
 
 def banner(c):
@@ -56,7 +60,7 @@ def render(c):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><style>{CSS}</style></head>
 <body><article><div class="scene">{draw(c)}</div>
 <main><header><span id="place">{e(c['home'])}</span><time></time></header>
-<h1 class="cue">{tagged('name',banner(c),c.get('voice'))}</h1><h2 id="key">{e(c['key'])}</h2><p id="line">{e(c['line'])}</p></main>
+<h1 class="cue">{tagged('name',banner(c),voiced(c))}</h1><h2 id="key">{e(c['key'])}</h2><p id="line">{e(c['line'])}</p></main>
 <section><div class="first"><h3 class="cue">{tagged('haw',e(c['haw']),True)}</h3><p id="en">{e(c['en'])}</p></div><div class="rule"></div>
 <div class="next"><div id="bridge">{e(c['bridge'])}</div><h3 class="cue">{tagged('next_haw',e(c['next_haw']),c.get('next_clip'))}</h3><p id="next_en">{e(c['next_en'])}</p></div></section>
 <footer><span>{MARK}Oʻahu</span><div id="attr">{credit(c)}</div></footer></article></body></html>"""
@@ -64,7 +68,7 @@ def render(c):
 CHECK="""(opts)=>{
  const get=s=>document.querySelector(s),rect=s=>get(s).getBoundingClientRect(),px=s=>parseFloat(getComputedStyle(get(s)).fontSize),range=s=>{let r=document.createRange();r.selectNodeContents(get(s));return r.getBoundingClientRect()};
  const set=(s,size)=>{get(s).style.fontSize=size+'px'},fit=(s,low,container=s)=>{let v=px(s);while(v>low && (get(container).scrollWidth>get(container).clientWidth+1||get(s).scrollWidth>get(s).clientWidth+1)){v=Math.max(v-.5,low);set(s,v)}};
- fit('header',13.5);fit('#name',26,'h1');fit('#key',21);fit('#bridge',14);fit('#attr',10,'footer');
+ fit('header',13.5);fit('#name',26,'h1');fit('#key',21);fit('#bridge',14);fit('#attr',10,'footer');for(let v=px('#attr');v>9&&range('#attr').right>410.5;)set('#attr',v-=.25);
  for(const [s,low] of [['#haw',24],['#next_haw',21.5],['#en',18],['#next_en',18]]){
     const el=get(s),pp=el.closest('h3')||el;el.style.whiteSpace='nowrap';let n=px(s);
     while(n>low&&(pp.scrollWidth>pp.clientWidth+.9||el.scrollWidth>el.clientWidth+.9))set(s,n-=.5);
@@ -105,7 +109,7 @@ def create(mode):
         for i in SAMPLE if mode=='preview' else range(len(D)):
             c=D[i];p.set_content(render(c));r=p.evaluate(CHECK,TAGLIST);r.update(date=c['date']);assert r['fields']==[c[k] for k in TAGLIST]
             if not r['ok']:bad.append((i,c['name'],r['issues'],r['size']))
-            assert r['voices']==1+bool(c.get('next_clip'))+bool(c.get('voice'))
+            assert r['voices']==1+bool(c.get('next_clip'))+voiced(c)
             if mode!='fit':
                 path=POST/(c['date']+'.png');pix=p.screenshot(type='png');im=Image.open(BytesIO(pix));assert im.size==(1080,1440) and im.mode=='RGB' and not im.getexif();im.load()
                 plate=PLATES/path.name

@@ -45,7 +45,7 @@ Then open `app/index.html`. It works offline and needs no account.
 
 ## What's not here
 
-The recordings and finished videos aren't included. The recordings come from Hawaiʻi Volcanoes National Park (NPS), Naea Stevens on [Omniglot](https://www.omniglot.com/language/phrases/hawaiian.php) (© Simon Ager), and the Honolulu Authority for Rapid Transportation, and they aren't cleared for republishing. The app links to the originals. To make your own videos, put recordings you have the right to use in a `recordings/` folder, then run:
+The recordings and finished videos aren't included. In the finished videos, the Hawaiian phrases are real speakers. A computer voice reads the English, and the place names nobody has recorded. The recordings come from Hawaiʻi Volcanoes National Park (NPS), Naea Stevens on [Omniglot](https://www.omniglot.com/language/phrases/hawaiian.php) (© Simon Ager), and the Honolulu Authority for Rapid Transportation, and they aren't cleared for republishing. The app links to the originals. To make your own videos, put recordings you have the right to use in a `recordings/` folder, then run:
 
 ```
 python3 cards/cards.py full && python3 cards/movies.py full && python3 cards/pack.py

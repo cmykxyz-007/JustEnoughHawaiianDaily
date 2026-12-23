@@ -2,8 +2,8 @@
 
     python3 cards/cards.py full && python3 cards/movies.py full
 
-Put one MP3 per phrase in recordings/, named after its "clip" in app/data/language.json, and one per
-station name, named after the "voice" file number in app/data/places.json.
+Put one MP3 per line in recordings/. app/data/language.json names the clip for each phrase, and
+cards/spoken.json names the clip for each place name and English line.
 """
 from pathlib import Path
 from functools import lru_cache
@@ -13,11 +13,11 @@ import sys,subprocess as sp,numpy as np,math,json,tempfile,time
 from cards import ROOT,PLATES,credit
 from edition import days
 MOV=ROOT/'build'/'videos';LOG=ROOT/'build';VOICE=ROOT/'recordings';R=48000;FPS=12;SPF=R//FPS
-D=days();cards=json.loads((LOG/'cards.json').read_text());assert len(cards)==len(D)
+D=days();SPOKEN=json.loads((ROOT/'cards/spoken.json').read_text());cards=json.loads((LOG/'cards.json').read_text());assert len(cards)==len(D)
 sha=lambda p:sha256(p.read_bytes()).hexdigest()
 audio={p.stem:{'sha':sha(p)} for p in VOICE.glob('*.mp3')}
 def jsdump(x):return json.dumps(x,ensure_ascii=False,separators=(',',':'))
-PRE=[0,1,2,3,11,15,16,23,137,373];VERSION=3
+PRE=[0,1,2,3,11,15,16,23,137,373];VERSION=4
 # Full-range sRGB is produced by the pinned, color-managed Chromium plate capture.
 # Change matrix/transfer before sub-sampling. Clone only the single conformed frame.
 VF=('scale=in_range=pc:out_range=tv:out_color_matrix=bt709:flags=accurate_rnd+full_chroma_int,'
@@ -27,16 +27,18 @@ def clip(key):
  f=VOICE/(key+'.mp3');assert f.is_file(),'Missing recording: recordings/'+f.name;buf=sp.check_output(['ffmpeg','-nostdin','-v','error','-xerror','-threads','1','-i',f,'-map','0:a:0','-ac','1','-ar',str(R),'-f','f32le','pipe:1']);s=np.frombuffer(buf,dtype='<f4');assert len(s)>R*.4;return s
 
 def arrange(c,geometry):
- parts=[];pads=[]
- def put(src,field,gap):
-    parts.append((src,field,clip(src)));pads.append(round(gap*R))
- if c.get('voice'):put(str(c['voice']['file']),'name',.21)
- k=c['p'];put(k,'haw',.57 if parts else .30)
- if k.startswith('o-'):put(k,'haw',1.5 if c.get('next_clip') or c.get('voice') else 3.1)
- if c.get('next_clip'):
-    k=c['next_clip'];put(k,'next_haw',1.16)
-    if k.startswith('o-'):put(k,'next_haw',1.38)
- total=sum(pads)+sum(len(p[2]) for p in parts);secs=total/R;frames=math.ceil(FPS*max(12.0,secs+2.65));assert frames<=25*FPS
+ """Landmark, what it means, the phrase, what it means. Hawaiian is heard twice, with the English in between."""
+ parts=[];pads=[];english=SPOKEN['english'];name=SPOKEN['names'][str(c['id'])]
+ def put(key,field,gap):
+    parts.append((key,field,clip(key)));pads.append(round(gap*R))
+ if name['kind']!='silent':put(name['clip'],'name',.30)
+ put(english[c['key']],'key',.40 if parts else .30)
+ if name['kind']=='computer':put(name['clip'],'name',.45)   # station and Park Service recordings already say it twice
+ for key,field,text,wait in ((c['p'],'haw','en',1.0),(c.get('next_clip'),'next_haw','next_en',1.1)):
+    if key:
+        put(key,field,wait);put(english[c[text]],text,.40)
+        if key.startswith('o-'):put(key,field,.50)          # these recordings say the phrase once
+ total=sum(pads)+sum(len(p[2]) for p in parts);secs=total/R;frames=math.ceil(FPS*max(12.0,secs+2.65));assert frames<=34*FPS
  track=np.zeros(frames*SPF,dtype='<f4');segments=[];t=0;filters=[VF,'tpad=stop_mode=clone:stop='+str(frames-1)]
  for i,(key,field,buf) in enumerate(parts):
     t+=pads[i];end=t+len(buf);track[t:end]=buf
@@ -50,7 +52,7 @@ def arrange(c,geometry):
 def encode(i):
  c=D[i];stamp=c['date'];r=cards[i];assert r['date']==stamp and r['ok'];png=PLATES/(stamp+'.png');assert sha(png)==r['plateSha']
  track,vf,m=arrange(c,r);final=MOV/(stamp+'.mp4');CACHE=LOG/'renders';CACHE.mkdir(exist_ok=True);rec=CACHE/(stamp+'.json');t0=time.monotonic()
- label=credit(c,full=True)+'. Original recordings. No synthetic speech.'
+ label=credit(c,full=True)+'. Hawaiian phrases are original recordings.'
  args=['-map','0:v:0','-map','1:a:0','-map_metadata','-1','-map_chapters','-1','-vf',vf,'-c:v','libx264','-tune','stillimage','-pix_fmt','yuv420p','-profile:v','main','-level:v','4.0','-threads:v','2','-preset','veryfast','-crf','15','-g','240','-sc_threshold','0','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-color_range','tv','-c:a','aac','-profile:a','aac_low','-ar',str(R),'-ac','1','-b:a','112k','-metadata','title='+c['name'],'-metadata','comment='+label,'-movflags','+faststart']
  fingerprint=sha256(jsdump([m,args]).encode()).hexdigest();m['recipe']=fingerprint
  if rec.is_file() and final.is_file():

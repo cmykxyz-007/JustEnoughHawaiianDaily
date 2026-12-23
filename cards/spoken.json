@@ -1,0 +1,660 @@
+{
+ "names": {
+  "1": {
+   "kind": "computer",
+   "clip": "s-haw-001"
+  },
+  "2": {
+   "kind": "computer",
+   "clip": "s-haw-002"
+  },
+  "3": {
+   "kind": "computer",
+   "clip": "s-haw-003"
+  },
+  "4": {
+   "kind": "computer",
+   "clip": "s-haw-004"
+  },
+  "5": {
+   "kind": "computer",
+   "clip": "s-haw-005"
+  },
+  "6": {
+   "kind": "computer",
+   "clip": "s-haw-006"
+  },
+  "7": {
+   "kind": "computer",
+   "clip": "s-haw-007"
+  },
+  "8": {
+   "kind": "computer",
+   "clip": "s-en-001"
+  },
+  "9": {
+   "kind": "computer",
+   "clip": "s-haw-008"
+  },
+  "10": {
+   "kind": "computer",
+   "clip": "s-haw-009"
+  },
+  "11": {
+   "kind": "nps",
+   "clip": "s-nps-puuloa"
+  },
+  "12": {
+   "kind": "computer",
+   "clip": "s-haw-010"
+  },
+  "13": {
+   "kind": "computer",
+   "clip": "s-haw-011"
+  },
+  "14": {
+   "kind": "computer",
+   "clip": "s-haw-012"
+  },
+  "15": {
+   "kind": "station",
+   "clip": "161"
+  },
+  "16": {
+   "kind": "station",
+   "clip": "160"
+  },
+  "17": {
+   "kind": "computer",
+   "clip": "s-haw-013"
+  },
+  "18": {
+   "kind": "computer",
+   "clip": "s-haw-014"
+  },
+  "19": {
+   "kind": "station",
+   "clip": "162"
+  },
+  "20": {
+   "kind": "computer",
+   "clip": "s-haw-015"
+  },
+  "21": {
+   "kind": "computer",
+   "clip": "s-haw-016"
+  },
+  "22": {
+   "kind": "station",
+   "clip": "163"
+  },
+  "23": {
+   "kind": "computer",
+   "clip": "s-haw-017"
+  },
+  "24": {
+   "kind": "computer",
+   "clip": "s-haw-018"
+  },
+  "25": {
+   "kind": "computer",
+   "clip": "s-haw-019"
+  },
+  "26": {
+   "kind": "station",
+   "clip": "166"
+  },
+  "27": {
+   "kind": "station",
+   "clip": "167"
+  },
+  "28": {
+   "kind": "computer",
+   "clip": "s-haw-020"
+  },
+  "29": {
+   "kind": "station",
+   "clip": "168"
+  },
+  "30": {
+   "kind": "computer",
+   "clip": "s-haw-021"
+  },
+  "31": {
+   "kind": "computer",
+   "clip": "s-haw-022"
+  },
+  "32": {
+   "kind": "computer",
+   "clip": "s-haw-023"
+  },
+  "33": {
+   "kind": "computer",
+   "clip": "s-haw-024"
+  },
+  "34": {
+   "kind": "computer",
+   "clip": "s-haw-025"
+  },
+  "35": {
+   "kind": "computer",
+   "clip": "s-haw-026"
+  },
+  "36": {
+   "kind": "computer",
+   "clip": "s-haw-027"
+  },
+  "37": {
+   "kind": "computer",
+   "clip": "s-haw-028"
+  },
+  "38": {
+   "kind": "computer",
+   "clip": "s-haw-029"
+  },
+  "39": {
+   "kind": "computer",
+   "clip": "s-haw-030"
+  },
+  "40": {
+   "kind": "computer",
+   "clip": "s-haw-031"
+  },
+  "41": {
+   "kind": "computer",
+   "clip": "s-haw-032"
+  },
+  "42": {
+   "kind": "computer",
+   "clip": "s-haw-001"
+  },
+  "43": {
+   "kind": "computer",
+   "clip": "s-haw-033"
+  },
+  "44": {
+   "kind": "computer",
+   "clip": "s-haw-034"
+  },
+  "45": {
+   "kind": "computer",
+   "clip": "s-haw-035"
+  },
+  "46": {
+   "kind": "computer",
+   "clip": "s-haw-036"
+  },
+  "47": {
+   "kind": "computer",
+   "clip": "s-haw-037"
+  },
+  "48": {
+   "kind": "computer",
+   "clip": "s-haw-038"
+  },
+  "49": {
+   "kind": "station",
+   "clip": "164"
+  },
+  "50": {
+   "kind": "station",
+   "clip": "165"
+  },
+  "51": {
+   "kind": "station",
+   "clip": "170"
+  },
+  "52": {
+   "kind": "station",
+   "clip": "169"
+  },
+  "53": {
+   "kind": "computer",
+   "clip": "s-haw-039"
+  },
+  "54": {
+   "kind": "computer",
+   "clip": "s-haw-040"
+  },
+  "55": {
+   "kind": "computer",
+   "clip": "s-haw-041"
+  },
+  "56": {
+   "kind": "computer",
+   "clip": "s-haw-042"
+  },
+  "57": {
+   "kind": "computer",
+   "clip": "s-haw-043"
+  },
+  "58": {
+   "kind": "computer",
+   "clip": "s-haw-044"
+  },
+  "59": {
+   "kind": "computer",
+   "clip": "s-haw-045"
+  },
+  "60": {
+   "kind": "computer",
+   "clip": "s-haw-046"
+  },
+  "61": {
+   "kind": "computer",
+   "clip": "s-haw-047"
+  },
+  "62": {
+   "kind": "computer",
+   "clip": "s-haw-048"
+  },
+  "63": {
+   "kind": "computer",
+   "clip": "s-haw-049"
+  },
+  "64": {
+   "kind": "computer",
+   "clip": "s-haw-050"
+  },
+  "65": {
+   "kind": "computer",
+   "clip": "s-haw-051"
+  },
+  "66": {
+   "kind": "computer",
+   "clip": "s-haw-052"
+  },
+  "67": {
+   "kind": "computer",
+   "clip": "s-haw-053"
+  },
+  "68": {
+   "kind": "computer",
+   "clip": "s-haw-054"
+  },
+  "69": {
+   "kind": "computer",
+   "clip": "s-haw-055"
+  },
+  "70": {
+   "kind": "computer",
+   "clip": "s-haw-056"
+  },
+  "71": {
+   "kind": "computer",
+   "clip": "s-haw-057"
+  },
+  "72": {
+   "kind": "computer",
+   "clip": "s-haw-058"
+  },
+  "73": {
+   "kind": "computer",
+   "clip": "s-haw-059"
+  },
+  "74": {
+   "kind": "computer",
+   "clip": "s-haw-060"
+  },
+  "75": {
+   "kind": "computer",
+   "clip": "s-haw-061"
+  },
+  "76": {
+   "kind": "computer",
+   "clip": "s-haw-062"
+  },
+  "77": {
+   "kind": "computer",
+   "clip": "s-haw-063"
+  },
+  "78": {
+   "kind": "computer",
+   "clip": "s-haw-064"
+  },
+  "79": {
+   "kind": "computer",
+   "clip": "s-haw-065"
+  },
+  "80": {
+   "kind": "computer",
+   "clip": "s-haw-066"
+  },
+  "81": {
+   "kind": "computer",
+   "clip": "s-haw-067"
+  },
+  "82": {
+   "kind": "computer",
+   "clip": "s-haw-068"
+  },
+  "83": {
+   "kind": "computer",
+   "clip": "s-haw-069"
+  },
+  "84": {
+   "kind": "computer",
+   "clip": "s-haw-070"
+  },
+  "85": {
+   "kind": "silent"
+  },
+  "86": {
+   "kind": "computer",
+   "clip": "s-haw-071"
+  },
+  "87": {
+   "kind": "nps",
+   "clip": "s-nps-puuloa"
+  },
+  "88": {
+   "kind": "computer",
+   "clip": "s-haw-072"
+  },
+  "89": {
+   "kind": "computer",
+   "clip": "s-haw-073"
+  },
+  "90": {
+   "kind": "computer",
+   "clip": "s-haw-074"
+  },
+  "91": {
+   "kind": "computer",
+   "clip": "s-haw-075"
+  },
+  "92": {
+   "kind": "computer",
+   "clip": "s-haw-076"
+  },
+  "93": {
+   "kind": "computer",
+   "clip": "s-haw-077"
+  },
+  "94": {
+   "kind": "computer",
+   "clip": "s-haw-078"
+  },
+  "95": {
+   "kind": "computer",
+   "clip": "s-haw-079"
+  },
+  "96": {
+   "kind": "computer",
+   "clip": "s-haw-080"
+  },
+  "97": {
+   "kind": "computer",
+   "clip": "s-haw-081"
+  },
+  "98": {
+   "kind": "computer",
+   "clip": "s-haw-082"
+  },
+  "99": {
+   "kind": "computer",
+   "clip": "s-haw-083"
+  },
+  "100": {
+   "kind": "computer",
+   "clip": "s-haw-084"
+  },
+  "101": {
+   "kind": "computer",
+   "clip": "s-haw-085"
+  },
+  "102": {
+   "kind": "computer",
+   "clip": "s-haw-086"
+  },
+  "103": {
+   "kind": "computer",
+   "clip": "s-haw-087"
+  },
+  "104": {
+   "kind": "computer",
+   "clip": "s-haw-088"
+  },
+  "105": {
+   "kind": "computer",
+   "clip": "s-haw-089"
+  },
+  "106": {
+   "kind": "computer",
+   "clip": "s-haw-090"
+  },
+  "107": {
+   "kind": "computer",
+   "clip": "s-haw-091"
+  },
+  "108": {
+   "kind": "computer",
+   "clip": "s-haw-092"
+  },
+  "109": {
+   "kind": "computer",
+   "clip": "s-haw-093"
+  },
+  "110": {
+   "kind": "computer",
+   "clip": "s-haw-094"
+  },
+  "111": {
+   "kind": "computer",
+   "clip": "s-haw-095"
+  },
+  "112": {
+   "kind": "computer",
+   "clip": "s-haw-096"
+  },
+  "113": {
+   "kind": "computer",
+   "clip": "s-haw-097"
+  },
+  "114": {
+   "kind": "computer",
+   "clip": "s-haw-098"
+  },
+  "115": {
+   "kind": "computer",
+   "clip": "s-haw-099"
+  },
+  "116": {
+   "kind": "computer",
+   "clip": "s-haw-100"
+  },
+  "117": {
+   "kind": "computer",
+   "clip": "s-haw-101"
+  },
+  "118": {
+   "kind": "computer",
+   "clip": "s-haw-102"
+  },
+  "119": {
+   "kind": "computer",
+   "clip": "s-haw-103"
+  },
+  "120": {
+   "kind": "computer",
+   "clip": "s-haw-104"
+  },
+  "121": {
+   "kind": "computer",
+   "clip": "s-haw-105"
+  },
+  "122": {
+   "kind": "computer",
+   "clip": "s-haw-106"
+  },
+  "123": {
+   "kind": "computer",
+   "clip": "s-haw-107"
+  },
+  "124": {
+   "kind": "computer",
+   "clip": "s-haw-108"
+  }
+ },
+ "english": {
+  "The red sand": "s-en-002",
+  "Red sand": "s-en-003",
+  "The Royal Gift": "s-en-004",
+  "Calm sea": "s-en-005",
+  "Fresh water and sea water": "s-en-006",
+  "Bursting water": "s-en-007",
+  "A name and a direction": "s-en-008",
+  "Toward the sea or inland?": "s-en-009",
+  "Ocean of songs": "s-en-010",
+  "Joyous sea": "s-en-011",
+  "A sea with a voice": "s-en-012",
+  "A chief’s name": "s-en-013",
+  "Long hill": "s-en-014",
+  "A memory of cattle": "s-en-015",
+  "Coming together": "s-en-016",
+  "Beloved Kapo": "s-en-017",
+  "Fine, soft sand": "s-en-018",
+  "Showing the way": "s-en-019",
+  "Reflection of a lei": "s-en-020",
+  "Oʻahu’s island flower": "s-en-021",
+  "Dark bay": "s-en-022",
+  "Muddy water": "s-en-023",
+  "Observing eyes": "s-en-024",
+  "To make soft or fine": "s-en-025",
+  "A pandanus pillar": "s-en-026",
+  "Whispering sea": "s-en-027",
+  "Loud-voiced sea": "s-en-028",
+  "Distant sea": "s-en-029",
+  "Wide-open ocean": "s-en-030",
+  "A leafy connection": "s-en-031",
+  "A fisherman’s name": "s-en-032",
+  "A leaf in a name": "s-en-033",
+  "Hill of beloved Kapo": "s-en-034",
+  "Lovely, delightful": "s-en-035",
+  "The long point": "s-en-036",
+  "One clue: pōhaku": "s-en-037",
+  "A sea for surfing": "s-en-038",
+  "Clouds on the horizon": "s-en-039",
+  "Choppy sea": "s-en-040",
+  "Dancing sea": "s-en-041",
+  "Burned": "s-en-042",
+  "To flow": "s-en-043",
+  "A strong current": "s-en-044",
+  "A name of its own": "s-en-045",
+  "A thump against coral": "s-en-046",
+  "A sea of anchovies": "s-en-047",
+  "A queen’s rainbow": "s-en-048",
+  "A fish called kala": "s-en-049",
+  "Where sea meets land": "s-en-050",
+  "A black shore crab": "s-en-051",
+  "Octopus fishing": "s-en-052",
+  "A shell clue": "s-en-053",
+  "Bright, sparkling sea": "s-en-054",
+  "Reddish water": "s-en-055",
+  "Beloved place of chiefs": "s-en-056",
+  "Land by the sea": "s-en-057",
+  "A king’s name": "s-en-058",
+  "Ridge features": "s-en-059",
+  "A chief’s house": "s-en-060",
+  "Sheltered water": "s-en-061",
+  "Swirling water": "s-en-062",
+  "Many waters": "s-en-063",
+  "Milkfish water": "s-en-064",
+  "A multitude of clouds": "s-en-065",
+  "A native tree": "s-en-066",
+  "A curve": "s-en-067",
+  "Living by the sea": "s-en-068",
+  "Two ends of a street": "s-en-069",
+  "The ʻEwa end": "s-en-070",
+  "A hill across the harbor": "s-en-071",
+  "The name of Ford Island": "s-en-072",
+  "One name, two shores": "s-en-073",
+  "A rest on the road": "s-en-074",
+  "A prince and a place": "s-en-075",
+  "Cool height": "s-en-076",
+  "A cliff and a pearl": "s-en-077",
+  "A collarbone": "s-en-078",
+  "A call and its echo": "s-en-079",
+  "Protected bay": "s-en-080",
+  "Ocean street": "s-en-081",
+  "Spouting water": "s-en-082",
+  "Fierce": "s-en-083",
+  "Hawaiʻi’s last queen": "s-en-084",
+  "A red hau tree": "s-en-085",
+  "A place of sound": "s-en-086",
+  "House of the frigatebird": "s-en-087",
+  "A sea for sperm whales": "s-en-088",
+  "A wrasse": "s-en-089",
+  "Twisted mountain": "s-en-090",
+  "White shell": "s-en-091",
+  "Curved water": "s-en-092",
+  "Long back": "s-en-093",
+  "A vine leaf": "s-en-094",
+  "A great flow of fresh water": "s-en-095",
+  "The sea and goatfish": "s-en-096",
+  "A young goatfish": "s-en-097",
+  "A sea of parrotfish": "s-en-098",
+  "The sea and urchins": "s-en-099",
+  "Mullet in the sea": "s-en-100",
+  "Mullet water": "s-en-101",
+  "The sea and bonefish": "s-en-102",
+  "Pebbly": "s-en-103",
+  "Land of Hind": "s-en-104",
+  "A shellfish connection": "s-en-105",
+  "Night of the supreme one": "s-en-106",
+  "The heat": "s-en-107",
+  "Perhaps two waters": "s-en-108",
+  "An amberjack": "s-en-109",
+  "Drinkable water": "s-en-110",
+  "An oven for ti roots": "s-en-111",
+  "A story about a knee": "s-en-112",
+  "Sea spray": "s-en-113",
+  "Half of something": "s-en-114",
+  "A waterbird and a spring": "s-en-115",
+  "Isle of abundance": "s-en-116",
+  "Oʻahu’s highest mountain": "s-en-117",
+  "A ripple on the sea": "s-en-118",
+  "A curve in the coast": "s-en-119",
+  "Parents": "s-en-120",
+  "Vast": "s-en-121",
+  "Two ways to picture it": "s-en-122",
+  "Two seas": "s-en-123",
+  "Two islands": "s-en-124",
+  "Hello, just you and me": "s-en-125",
+  "Hello, everyone": "s-en-126",
+  "Merry Christmas!": "s-en-127",
+  "Please speak slowly": "s-en-128",
+  "How are you?": "s-en-129",
+  "How are you two?": "s-en-130",
+  "How are you all?": "s-en-131",
+  "Please": "s-en-132",
+  "Until we meet again": "s-en-133",
+  "Happy New Year!": "s-en-134",
+  "What’s your name?": "s-en-135",
+  "So nice to meet you": "s-en-136",
+  "Please write it down": "s-en-137",
+  "Let’s eat, just the two of us!": "s-en-138",
+  "Good, and you?": "s-en-139",
+  "How many? How much?": "s-en-140",
+  "Take good care": "s-en-141",
+  "Where are you from?": "s-en-142",
+  "Good morning": "s-en-143",
+  "Do you speak Hawaiian?": "s-en-144",
+  "Excuse me. I’m sorry.": "s-en-145",
+  "Thank you, to one person": "s-en-146",
+  "Good afternoon": "s-en-147",
+  "No problem": "s-en-148",
+  "Help me!": "s-en-149",
+  "I love you": "s-en-150",
+  "Many thanks": "s-en-151",
+  "Very well": "s-en-152",
+  "Hello around midday": "s-en-153",
+  "It’s a little thing": "s-en-154",
+  "Good luck!": "s-en-155",
+  "Let’s all eat!": "s-en-156",
+  "Good evening": "s-en-157",
+  "Thank you very much": "s-en-158",
+  "Happy birthday!": "s-en-159",
+  "Get well soon!": "s-en-160"
+ }
+}
