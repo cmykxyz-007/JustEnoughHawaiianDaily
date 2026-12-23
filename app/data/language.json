@@ -1,0 +1,1268 @@
+{
+ "both": {
+  "haw": "Aloha kāua",
+  "en": "Hello, just you and me",
+  "use": "Just you and one other person. Kāua includes you both.",
+  "clip": "both",
+  "refs": [
+   8,
+   10,
+   287,
+   173,
+   17
+  ]
+ },
+ "all": {
+  "haw": "Aloha kākou",
+  "en": "Hello, everyone",
+  "use": "Kākou makes room for everyone, including the speaker. Three or more altogether.",
+  "clip": "all",
+  "refs": [
+   8,
+   10,
+   288,
+   9,
+   17
+  ]
+ },
+ "morning": {
+  "haw": "Aloha kakahiaka",
+  "en": "Good morning",
+  "use": "Kakahiaka is the morning. A greeting for the person across the breakfast table.",
+  "clip": "morning",
+  "refs": [
+   8,
+   9,
+   320,
+   17
+  ]
+ },
+ "afternoon": {
+  "haw": "Aloha ʻauinalā",
+  "en": "Good afternoon",
+  "use": "ʻAuinalā is the afternoon. Listen for the longer ā at the end.",
+  "clip": "afternoon",
+  "refs": [
+   8,
+   9,
+   323,
+   17
+  ]
+ },
+ "evening": {
+  "haw": "Aloha ahiahi",
+  "en": "Good evening",
+  "use": "Ahiahi carries the greeting into the evening. Two little ahi sounds side by side.",
+  "clip": "evening",
+  "refs": [
+   8,
+   9,
+   321,
+   17
+  ]
+ },
+ "how": {
+  "haw": "Pehea ʻoe?",
+  "en": "How are you?",
+  "use": "Just one person is being asked. Listen for ʻoe at the end.",
+  "clip": "how",
+  "refs": [
+   8,
+   10,
+   172,
+   17
+  ]
+ },
+ "well": {
+  "haw": "Maikaʻi nō",
+  "en": "Very well",
+  "use": "A warm answer when someone asks how you are. Nō gives it a little emphasis.",
+  "clip": "well",
+  "refs": [
+   8,
+   279,
+   17
+  ]
+ },
+ "again": {
+  "haw": "A hui hou",
+  "en": "Until we meet again",
+  "use": "A goodbye that already looks forward to another visit. Hou can mean again.",
+  "clip": "again",
+  "refs": [
+   8,
+   9,
+   284,
+   17
+  ]
+ },
+ "care": {
+  "haw": "Mālama pono",
+  "en": "Take good care",
+  "use": "A warm way to end a visit or a phone call.",
+  "clip": "care",
+  "refs": [
+   8,
+   17
+  ]
+ },
+ "much": {
+  "haw": "Mahalo nui loa",
+  "en": "Thank you very much",
+  "use": "Nui makes the thanks bigger. Loa takes it one step further.",
+  "clip": "much",
+  "refs": [
+   8,
+   9,
+   73,
+   79,
+   17
+  ]
+ },
+ "fine": {
+  "haw": "ʻAʻole pilikia",
+  "en": "No problem",
+  "use": "A friendly answer when someone thanks you for a favor.",
+  "clip": "fine",
+  "refs": [
+   8,
+   173,
+   172,
+   17
+  ]
+ },
+ "little": {
+  "haw": "He mea iki",
+  "en": "It’s a little thing",
+  "use": "A gentle “you’re welcome.” Something like “It was nothing.”",
+  "clip": "little",
+  "refs": [
+   8,
+   9,
+   106,
+   17
+  ]
+ },
+ "two": {
+  "haw": "Pehea ʻolua?",
+  "en": "How are you two?",
+  "use": "Two friends together? ʻOlua means the two people you’re asking, without you.",
+  "clip": "o-howareyou2",
+  "refs": [
+   172,
+   289,
+   308,
+   178
+  ]
+ },
+ "many": {
+  "haw": "Pehea ʻoukou?",
+  "en": "How are you all?",
+  "use": "ʻOukou is for the people you’re talking to, three or more. It doesn’t include you.",
+  "clip": "o-howareyou3",
+  "refs": [
+   172,
+   290,
+   308,
+   178
+  ]
+ },
+ "reply": {
+  "haw": "Maikaʻi, a ʻo ʻoe?",
+  "en": "Good, and you?",
+  "use": "A little question at the end turns the conversation back to the other person.",
+  "clip": "o-fine",
+  "refs": [
+   172,
+   279,
+   178
+  ]
+ },
+ "name": {
+  "haw": "ʻO wai kou inoa?",
+  "en": "What’s your name?",
+  "use": "A good question when you meet someone new. A reply can begin with the name itself.",
+  "clip": "o-name",
+  "refs": [
+   172,
+   9,
+   178
+  ]
+ },
+ "from": {
+  "haw": "No hea mai ʻoe?",
+  "en": "Where are you from?",
+  "use": "This asks one person where they’re from, rather than where they’re going.",
+  "clip": "o-wherefrom",
+  "refs": [
+   172,
+   178
+  ]
+ },
+ "meet": {
+  "haw": "Hauʻoli kēia hui ʻana o kāua",
+  "en": "So nice to meet you",
+  "use": "A first meeting. The last word, kāua, brings it back to just the two of you.",
+  "clip": "o-meet",
+  "refs": [
+   172,
+   287,
+   178
+  ]
+ },
+ "midday": {
+  "haw": "Aloha awakea",
+  "en": "Hello around midday",
+  "use": "There’s a greeting of its own around noon, between morning and afternoon.",
+  "clip": "o-goodmorning2",
+  "refs": [
+   172,
+   9,
+   322,
+   178
+  ]
+ },
+ "luck": {
+  "haw": "Pōmaikaʻi!",
+  "en": "Good luck!",
+  "use": "Something to say as a friend heads out to do something special.",
+  "clip": "o-goodluck1",
+  "refs": [
+   172,
+   330,
+   178
+  ]
+ },
+ "eat2": {
+  "haw": "E ʻai kāua!",
+  "en": "Let’s eat, just the two of us!",
+  "use": "Two places at the table. ʻAi is eat, and kāua includes you and the other person.",
+  "clip": "o-bonappetit1",
+  "refs": [
+   172,
+   9,
+   287,
+   178
+  ]
+ },
+ "eatall": {
+  "haw": "E ʻai kākou!",
+  "en": "Let’s all eat!",
+  "use": "A table for three or more. Kākou includes the person inviting everyone to eat.",
+  "clip": "o-bonappetit2",
+  "refs": [
+   172,
+   173,
+   288,
+   178
+  ]
+ },
+ "slow": {
+  "haw": "E ʻoluʻolu e ʻōlelo mālie",
+  "en": "Please speak slowly",
+  "use": "The mālie here asks for a gentler pace. On Kaimālie Street it gives you a calm sea.",
+  "clip": "o-slowly",
+  "refs": [
+   172,
+   71,
+   155,
+   178
+  ]
+ },
+ "write": {
+  "haw": "E ʻoluʻolu e kākau iho ʻoe",
+  "en": "Please write it down",
+  "use": "A useful request when you’d like to see a name in writing. Listen for kākau, write.",
+  "clip": "o-write",
+  "refs": [
+   172,
+   326,
+   178
+  ]
+ },
+ "speak": {
+  "haw": "ʻŌlelo Hawaiʻi ʻoe?",
+  "en": "Do you speak Hawaiian?",
+  "use": "This question is for one person. ʻŌlelo gives you the idea of speaking.",
+  "clip": "o-doyouspeak",
+  "refs": [
+   172,
+   177,
+   300,
+   178
+  ]
+ },
+ "sorry": {
+  "haw": "E kala mai iaʻu!",
+  "en": "Excuse me. I’m sorry.",
+  "use": "A little apology, for instance after accidentally interrupting someone.",
+  "clip": "o-excuseme",
+  "refs": [
+   172,
+   9,
+   178
+  ]
+ },
+ "cost": {
+  "haw": "ʻEhia?",
+  "en": "How many? How much?",
+  "use": "Listen to this short question on its own. It can open a question about a price or a number.",
+  "clip": "o-howmuch",
+  "refs": [
+   172,
+   180,
+   283,
+   178
+  ]
+ },
+ "please": {
+  "haw": "E ʻoluʻolu",
+  "en": "Please",
+  "use": "At the beginning of a request, e ʻoluʻolu. At the end, you may hear ke ʻoluʻolu.",
+  "clip": "o-please1",
+  "refs": [
+   172,
+   295,
+   180,
+   178
+  ]
+ },
+ "big": {
+  "haw": "Mahalo nui",
+  "en": "Many thanks",
+  "use": "Nui means big or great. A little more warmth than a quick thank-you.",
+  "clip": "o-thanks2",
+  "refs": [
+   172,
+   73,
+   178
+  ]
+ },
+ "you": {
+  "haw": "Mahalo iā ʻoe",
+  "en": "Thank you, to one person",
+  "use": "Iā ʻoe directs the thanks to one person. For two friends, you can swap in iā ʻolua.",
+  "clip": "o-thanks3",
+  "refs": [
+   172,
+   304,
+   308,
+   178
+  ]
+ },
+ "love": {
+  "haw": "Aloha au iā ʻoe",
+  "en": "I love you",
+  "use": "One person speaking to another. Au is the person speaking. Iā ʻoe is the person being told.",
+  "clip": "o-iloveyou1",
+  "refs": [
+   172,
+   173,
+   122,
+   178
+  ]
+ },
+ "help": {
+  "haw": "Kōkua mai!",
+  "en": "Help me!",
+  "use": "Kōkua is help. A direct call for help to come your way.",
+  "clip": "o-help2",
+  "refs": [
+   172,
+   125,
+   178
+  ]
+ },
+ "xmas": {
+  "haw": "Mele Kalikimaka!",
+  "en": "Merry Christmas!",
+  "use": "A Christmas greeting. Listen for the rhythm of Kalikimaka.",
+  "clip": "o-christmas",
+  "refs": [
+   172,
+   285,
+   178
+  ]
+ },
+ "ny": {
+  "haw": "Hauʻoli Makahiki Hou!",
+  "en": "Happy New Year!",
+  "use": "Makahiki is a year. Hou makes it new. In A hui hou the same word means again.",
+  "clip": "o-newyear",
+  "refs": [
+   172,
+   283,
+   284,
+   178
+  ]
+ },
+ "birthday": {
+  "haw": "Hauʻoli lā hānau!",
+  "en": "Happy birthday!",
+  "use": "Lā hānau means birthday. Hauʻoli is the happy part.",
+  "clip": "o-birthday",
+  "refs": [
+   172,
+   331,
+   178
+  ]
+ },
+ "hello": {
+  "haw": "Aloha",
+  "en": "Hello",
+  "use": "More than a greeting. It can also mean love and affection. For just two, try Aloha kāua.",
+  "clip": "hello",
+  "refs": [
+   8,
+   122,
+   10,
+   17
+  ]
+ },
+ "thanks": {
+  "haw": "Mahalo",
+  "en": "Thank you",
+  "use": "For a personal thank-you to one person, try Mahalo iā ʻoe.",
+  "clip": "thanks",
+  "refs": [
+   8,
+   172,
+   17
+  ]
+ },
+ "go2": {
+  "haw": "E hele kāua!",
+  "en": "Let’s go, just the two of us!",
+  "refs": [
+   171,
+   287
+  ]
+ },
+ "goall": {
+  "haw": "E hele kākou!",
+  "en": "Let’s all go!",
+  "refs": [
+   171,
+   288
+  ]
+ },
+ "come": {
+  "haw": "E komo mai!",
+  "en": "Come in! Welcome!",
+  "refs": [
+   9,
+   172
+  ]
+ },
+ "inside": {
+  "haw": "E komo mai i loko.",
+  "en": "Come on inside.",
+  "refs": [
+   171
+  ]
+ },
+ "comehere": {
+  "haw": "E hele mai!",
+  "en": "Come here!",
+  "refs": [
+   173,
+   294
+  ]
+ },
+ "join": {
+  "haw": "ʻO wau kekahi!",
+  "en": "Me too!",
+  "refs": [
+   9,
+   171
+  ]
+ },
+ "too": {
+  "haw": "ʻO wau pū!",
+  "en": "Me too!",
+  "refs": [
+   171
+  ]
+ },
+ "new": {
+  "haw": "He aha ka mea hou?",
+  "en": "What’s new?",
+  "refs": [
+   9
+  ]
+ },
+ "same": {
+  "haw": "ʻO ia mau nō.",
+  "en": "Same as always.",
+  "refs": [
+   171,
+   9
+  ]
+ },
+ "howall": {
+  "haw": "Pehea kākou?",
+  "en": "How are we all doing?",
+  "refs": [
+   10,
+   288
+  ]
+ },
+ "hey": {
+  "haw": "Hūi! Pehea mai nei?",
+  "en": "Hey, how’s it going?",
+  "refs": [
+   171
+  ]
+ },
+ "okay": {
+  "haw": "Maikaʻi ʻoe?",
+  "en": "Are you okay?",
+  "refs": [
+   173
+  ]
+ },
+ "ok2": {
+  "haw": "Maikaʻi anei?",
+  "en": "Is everything okay?",
+  "refs": [
+   171
+  ]
+ },
+ "imfine": {
+  "haw": "Maikaʻi au.",
+  "en": "I’m doing well.",
+  "refs": [
+   9
+  ]
+ },
+ "return": {
+  "haw": "Maikaʻi, a pehea ʻoe?",
+  "en": "Good. How are you?",
+  "refs": [
+   10
+  ]
+ },
+ "very": {
+  "haw": "Maikaʻi loa!",
+  "en": "Very good!",
+  "refs": [
+   173
+  ]
+ },
+ "mama": {
+  "haw": "Aloha e Māmā!",
+  "en": "Hello, Mom!",
+  "refs": [
+   9,
+   173,
+   307
+  ]
+ },
+ "teach": {
+  "haw": "Aloha e Kumu!",
+  "en": "Hello, teacher!",
+  "refs": [
+   9,
+   173,
+   118
+  ]
+ },
+ "friend": {
+  "haw": "Aloha e Leilani!",
+  "en": "Hello, Leilani!",
+  "refs": [
+   9,
+   173
+  ]
+ },
+ "nm": {
+  "haw": "ʻO Leilani koʻu inoa.",
+  "en": "My name is Leilani.",
+  "refs": [
+   9,
+   172
+  ]
+ },
+ "nm2": {
+  "haw": "ʻO Kai koʻu inoa.",
+  "en": "My name is Kai.",
+  "refs": [
+   9,
+   172
+  ]
+ },
+ "me": {
+  "haw": "ʻO au.",
+  "en": "It’s me.",
+  "refs": [
+   173
+  ]
+ },
+ "origin": {
+  "haw": "No Oʻahu mai au.",
+  "en": "I’m from Oʻahu.",
+  "refs": [
+   172,
+   50
+  ]
+ },
+ "origin2": {
+  "haw": "No Honolulu mai au.",
+  "en": "I’m from Honolulu.",
+  "refs": [
+   172,
+   39
+  ]
+ },
+ "origin3": {
+  "haw": "No Kapolei mai au.",
+  "en": "I’m from Kapolei.",
+  "refs": [
+   172,
+   20
+  ]
+ },
+ "day": {
+  "haw": "I lā maikaʻi!",
+  "en": "Have a good day!",
+  "refs": [
+   9,
+   171
+  ]
+ },
+ "weekend": {
+  "haw": "I hopena pule maikaʻi!",
+  "en": "Have a good weekend!",
+  "refs": [
+   171
+  ]
+ },
+ "nice": {
+  "haw": "He lā maikaʻi kēia.",
+  "en": "It’s a beautiful day today.",
+  "refs": [
+   174
+  ]
+ },
+ "pretty": {
+  "haw": "Nani loa!",
+  "en": "So pretty!",
+  "refs": [
+   173,
+   292
+  ]
+ },
+ "cheer": {
+  "haw": "Hulō! Ua kō!",
+  "en": "Hooray! You did it!",
+  "refs": [
+   171
+  ]
+ },
+ "congrats": {
+  "haw": "Hoʻomaikaʻi!",
+  "en": "Congratulations!",
+  "refs": [
+   172
+  ]
+ },
+ "againplease": {
+  "haw": "Hana hou!",
+  "en": "Do it again! Encore!",
+  "refs": [
+   9
+  ]
+ },
+ "fun": {
+  "haw": "Ua leʻaleʻa akula!",
+  "en": "That was fun!",
+  "refs": [
+   171
+  ]
+ },
+ "best": {
+  "haw": "ʻOi loa!",
+  "en": "The very best!",
+  "refs": [
+   171
+  ]
+ },
+ "try": {
+  "haw": "Hiki! E hoʻāʻo!",
+  "en": "You can do it. Give it a try!",
+  "refs": [
+   171
+  ]
+ },
+ "can": {
+  "haw": "Hiki nō!",
+  "en": "Sure! Can do!",
+  "refs": [
+   173
+  ]
+ },
+ "helpq": {
+  "haw": "Pono ke kōkua?",
+  "en": "Do you need a hand?",
+  "refs": [
+   171
+  ]
+ },
+ "helpthank": {
+  "haw": "Mahalo no ke kōkua ʻana mai.",
+  "en": "Thank you for helping me.",
+  "refs": [
+   171
+  ]
+ },
+ "joy": {
+  "haw": "Naʻu ka hauʻoli.",
+  "en": "It’s my pleasure.",
+  "refs": [
+   171
+  ]
+ },
+ "thank2": {
+  "haw": "Mahalo iā ʻolua.",
+  "en": "Thank you both.",
+  "refs": [
+   172,
+   289,
+   308
+  ]
+ },
+ "thankall": {
+  "haw": "Mahalo iā ʻoukou.",
+  "en": "Thank you all, three or more.",
+  "refs": [
+   172,
+   290,
+   308
+  ]
+ },
+ "ytn": {
+  "haw": "ʻAʻole, mahalo.",
+  "en": "No, thank you.",
+  "refs": [
+   180
+  ]
+ },
+ "mypleasure": {
+  "haw": "Noʻu ka hauʻoli.",
+  "en": "The pleasure is mine.",
+  "refs": [
+   172
+  ]
+ },
+ "notknow": {
+  "haw": "ʻAʻole maopopo iaʻu.",
+  "en": "I don’t understand.",
+  "refs": [
+   9,
+   171,
+   180
+  ]
+ },
+ "understand": {
+  "haw": "Maopopo iaʻu.",
+  "en": "I understand.",
+  "refs": [
+   172,
+   173
+  ]
+ },
+ "repeat": {
+  "haw": "E ʻōlelo hou mai, ke ʻoluʻolu.",
+  "en": "Please say it again.",
+  "refs": [
+   180
+  ]
+ },
+ "slower": {
+  "haw": "E ʻōlelo mālie, ke ʻoluʻolu.",
+  "en": "Speak slowly, please.",
+  "refs": [
+   172,
+   180
+  ]
+ },
+ "more": {
+  "haw": "E walaʻau mai iaʻu ma ka ʻōlelo Hawaiʻi.",
+  "en": "Speak to me in Hawaiian.",
+  "refs": [
+   172
+  ]
+ },
+ "learn": {
+  "haw": "Mau nō koʻu aʻo ʻana i ka ʻōlelo Hawaiʻi.",
+  "en": "I’m still learning Hawaiian.",
+  "refs": [
+   171
+  ]
+ },
+ "lil": {
+  "haw": "ʻAe, ʻano hiki iaʻu ke ʻōlelo Hawaiʻi.",
+  "en": "Yes, I speak a little Hawaiian.",
+  "refs": [
+   172
+  ]
+ },
+ "find": {
+  "haw": "Naʻu e ʻimi.",
+  "en": "I’ll find out.",
+  "refs": [
+   171
+  ]
+ },
+ "maybe": {
+  "haw": "Pēlā paha.",
+  "en": "Maybe so.",
+  "refs": [
+   172
+  ]
+ },
+ "what": {
+  "haw": "He aha kēia?",
+  "en": "What’s this?",
+  "refs": [
+   9
+  ]
+ },
+ "that": {
+  "haw": "He aha kēnā?",
+  "en": "What’s that by you?",
+  "refs": [
+   171
+  ]
+ },
+ "why": {
+  "haw": "No ke aha?",
+  "en": "How come? Why?",
+  "refs": [
+   171
+  ]
+ },
+ "fishq": {
+  "haw": "He aha ke ʻano o kēlā iʻa?",
+  "en": "What kind of fish is that?",
+  "refs": [
+   177
+  ]
+ },
+ "delicious": {
+  "haw": "ʻOno loa kēia!",
+  "en": "This is delicious!",
+  "refs": [
+   9
+  ]
+ },
+ "yum": {
+  "haw": "ʻOno!",
+  "en": "Delicious!",
+  "refs": [
+   173,
+   124
+  ]
+ },
+ "coffee": {
+  "haw": "Makemake au i kope, ke ʻoluʻolu.",
+  "en": "I’d like a coffee, please.",
+  "refs": [
+   180
+  ]
+ },
+ "water": {
+  "haw": "Makemake au i wai, ke ʻoluʻolu.",
+  "en": "I’d like some water, please.",
+  "refs": [
+   180,
+   173,
+   45
+  ]
+ },
+ "sit": {
+  "haw": "E noho i lalo.",
+  "en": "Have a seat.",
+  "refs": [
+   173
+  ]
+ },
+ "party": {
+  "haw": "ʻOno ka meaʻai o ka pāʻina o nehinei?",
+  "en": "Was the food at yesterday’s party good?",
+  "refs": [
+   177
+  ]
+ },
+ "hot": {
+  "haw": "Wela!",
+  "en": "Hot!",
+  "refs": [
+   173,
+   319
+  ]
+ },
+ "cold": {
+  "haw": "Huʻihuʻi!",
+  "en": "Cold to the touch!",
+  "refs": [
+   173
+  ]
+ },
+ "mine": {
+  "haw": "Naʻu.",
+  "en": "It’s mine.",
+  "refs": [
+   173
+  ]
+ },
+ "yours": {
+  "haw": "Nāu.",
+  "en": "It’s yours.",
+  "refs": [
+   173
+  ]
+ },
+ "pass": {
+  "haw": "E hāʻawi mai.",
+  "en": "Pass it to me.",
+  "refs": [
+   173,
+   329
+  ]
+ },
+ "wait": {
+  "haw": "E kali.",
+  "en": "Please wait.",
+  "refs": [
+   173
+  ]
+ },
+ "watch": {
+  "haw": "E makaʻala!",
+  "en": "Watch out!",
+  "refs": [
+   173
+  ]
+ },
+ "careful": {
+  "haw": "E akahele!",
+  "en": "Be careful!",
+  "refs": [
+   173
+  ]
+ },
+ "stop": {
+  "haw": "E kū!",
+  "en": "Stop!",
+  "refs": [
+   173
+  ]
+ },
+ "dont": {
+  "haw": "Mai hoʻopā!",
+  "en": "Don’t touch!",
+  "refs": [
+   173
+  ]
+ },
+ "excuse": {
+  "haw": "E kala mai.",
+  "en": "Excuse me.",
+  "refs": [
+   9,
+   180
+  ]
+ },
+ "polite": {
+  "haw": "E ʻoluʻolu ʻoe e hele mai.",
+  "en": "Please come here.",
+  "refs": [
+   295
+  ]
+ },
+ "favor": {
+  "haw": "E ʻoluʻolu ʻoe i koʻu manaʻo.",
+  "en": "Please do me a favor.",
+  "refs": [
+   295
+  ]
+ },
+ "price": {
+  "haw": "ʻEhia kēia?",
+  "en": "How much is this?",
+  "refs": [
+   172
+  ]
+ },
+ "costd": {
+  "haw": "ʻEhia kālā no kēia?",
+  "en": "How many dollars for this?",
+  "refs": [
+   180
+  ]
+ },
+ "clock": {
+  "haw": "ʻO ka hola ʻehia kēia?",
+  "en": "What time is it?",
+  "refs": [
+   180
+  ]
+ },
+ "age": {
+  "haw": "ʻEhia ou makahiki?",
+  "en": "How old are you?",
+  "refs": [
+   283
+  ]
+ },
+ "time": {
+  "haw": "Hapalua hola ʻelua.",
+  "en": "Half past two.",
+  "refs": [
+   260
+  ]
+ },
+ "where": {
+  "haw": "Ma hea ʻoukou?",
+  "en": "Where are you all?",
+  "refs": [
+   171
+  ]
+ },
+ "beach": {
+  "haw": "Aia i hea ke kahakai?",
+  "en": "Where’s the beach?",
+  "refs": [
+   180
+  ]
+ },
+ "bank": {
+  "haw": "Aia i hea ka panakō?",
+  "en": "Where’s the bank?",
+  "refs": [
+   180
+  ]
+ },
+ "rest": {
+  "haw": "Aia i hea nā lua?",
+  "en": "Where are the restrooms?",
+  "refs": [
+   180
+  ]
+ },
+ "car": {
+  "haw": "Ma hea ke kaʻa?",
+  "en": "Where’s the car?",
+  "refs": [
+   171,
+   180
+  ]
+ },
+ "bus": {
+  "haw": "Ma hea ke kaʻaʻōhua?",
+  "en": "Where’s the bus?",
+  "refs": [
+   171,
+   180
+  ]
+ },
+ "train": {
+  "haw": "Ma hea ke kaʻaahi?",
+  "en": "Where’s the train?",
+  "refs": [
+   171,
+   180
+  ]
+ },
+ "plane": {
+  "haw": "Ma hea ke kahua mokulele?",
+  "en": "Where’s the airport?",
+  "refs": [
+   171,
+   180
+  ]
+ },
+ "map": {
+  "haw": "Ma hea ka palapala ʻāina?",
+  "en": "Where’s the map?",
+  "refs": [
+   171,
+   180
+  ]
+ },
+ "keys": {
+  "haw": "Ma hea nā kī?",
+  "en": "Where are the keys?",
+  "refs": [
+   171,
+   180
+  ]
+ },
+ "phone": {
+  "haw": "Ma hea ke kelepona?",
+  "en": "Where’s the phone?",
+  "refs": [
+   171,
+   180
+  ]
+ },
+ "hotel": {
+  "haw": "Ma hea ka hōkele?",
+  "en": "Where’s the hotel?",
+  "refs": [
+   171,
+   180
+  ]
+ },
+ "down": {
+  "haw": "Ma kai",
+  "en": "Toward the sea.",
+  "refs": [
+   9,
+   47
+  ]
+ },
+ "up": {
+  "haw": "Ma uka",
+  "en": "Toward the mountains.",
+  "refs": [
+   9,
+   46
+  ]
+ },
+ "left": {
+  "haw": "Ka hema",
+  "en": "The left side.",
+  "refs": [
+   180
+  ]
+ },
+ "right": {
+  "haw": "Ka ʻākau",
+  "en": "The right side.",
+  "refs": [
+   180
+  ]
+ },
+ "clap": {
+  "haw": "Paʻipaʻi lima!",
+  "en": "Clap your hands!",
+  "refs": [
+   173
+  ]
+ },
+ "take": {
+  "haw": "Paʻa lima.",
+  "en": "Hold hands.",
+  "refs": [
+   173
+  ]
+ },
+ "righto": {
+  "haw": "Loaʻa!",
+  "en": "Got it!",
+  "refs": [
+   173
+  ]
+ },
+ "thankslove": {
+  "haw": "Me ke aloha",
+  "en": "With love.",
+  "refs": [
+   308,
+   122
+  ]
+ },
+ "yes": {
+  "haw": "ʻAe.",
+  "en": "Yes.",
+  "refs": [
+   172,
+   108
+  ]
+ },
+ "no": {
+  "haw": "ʻAʻole.",
+  "en": "No.",
+  "refs": [
+   172,
+   109
+  ]
+ },
+ "mymom": {
+  "haw": "ʻO kēia koʻu makuahine.",
+  "en": "This is my mother.",
+  "refs": [
+   307,
+   286
+  ]
+ },
+ "flowers": {
+  "haw": "Kui lei",
+  "en": "String a lei.",
+  "refs": [
+   9
+  ]
+ },
+ "paddle": {
+  "haw": "Hoe waʻa",
+  "en": "Paddle a canoe.",
+  "refs": [
+   9
+  ]
+ },
+ "surf": {
+  "haw": "Heʻe nalu",
+  "en": "Go surfing.",
+  "refs": [
+   9,
+   313
+  ]
+ },
+ "lovejob": {
+  "haw": "Aloha nui au i kaʻu hana.",
+  "en": "I love what I do.",
+  "refs": [
+   171
+  ]
+ },
+ "getwell": {
+  "haw": "E ola!",
+  "en": "Get well soon!",
+  "refs": [
+   172,
+   178
+  ],
+  "clip": "o-getwellsoon",
+  "use": "For someone who has been feeling under the weather. A short wish for good health."
+ },
+ "write2": {
+  "haw": "E kākau iho ʻoe, ke ʻoluʻolu.",
+  "en": "Write it down, please.",
+  "refs": [
+   172
+  ]
+ },
+ "allgood": {
+  "haw": "Maikaʻi paha maila?",
+  "en": "Are you having a good time?",
+  "refs": [
+   171
+  ]
+ },
+ "stand": {
+  "haw": "E kū i luna.",
+  "en": "Stand up.",
+  "refs": [
+   173
+  ]
+ },
+ "speakon": {
+  "haw": "E ola mau ka ʻōlelo Hawaiʻi!",
+  "en": "Long live the Hawaiian language!",
+  "refs": [
+   171
+  ]
+ }
+}

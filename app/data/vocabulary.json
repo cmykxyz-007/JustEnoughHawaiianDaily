@@ -1,0 +1,506 @@
+{
+ "words": [
+  {
+   "name": "ʻAe",
+   "key": "Yes",
+   "line": "A short answer when you agree.",
+   "refs": [
+    108
+   ],
+   "alias": "yes"
+  },
+  {
+   "name": "ʻAʻole",
+   "key": "No",
+   "line": "Also “not.” You can hear it at the beginning of ʻAʻole pilikia, “no problem.”",
+   "refs": [
+    109,
+    8
+   ],
+   "alias": "no"
+  },
+  {
+   "name": "E komo mai",
+   "key": "Welcome",
+   "line": "A welcome to someone coming in. After “thank you,” He mea iki is a different kind of welcome.",
+   "refs": [
+    106,
+    8
+   ],
+   "alias": "welcome|come in"
+  },
+  {
+   "name": "Makai",
+   "key": "Toward the sea",
+   "line": "On Fort Weaver Road, think toward the beach.",
+   "refs": [
+    47,
+    156,
+    157
+   ],
+   "alias": "sea|ocean|directions"
+  },
+  {
+   "name": "Mauka",
+   "key": "Inland",
+   "line": "Toward the uplands. The opposite of makai.",
+   "refs": [
+    46,
+    156,
+    47
+   ],
+   "alias": "mountain|mountains|directions"
+  },
+  {
+   "name": "Kapu",
+   "key": "Restricted or sacred",
+   "line": "On a warning sign, respect the boundary and stay out.",
+   "refs": [
+    112
+   ],
+   "alias": "keep out|no trespassing|restricted"
+  },
+  {
+   "name": "Kōkua",
+   "key": "Help",
+   "line": "It can also mean cooperation or support.",
+   "refs": [
+    125
+   ],
+   "alias": "help|assist"
+  },
+  {
+   "name": "Keiki",
+   "key": "Child",
+   "line": "On a menu, think of the children’s choices.",
+   "refs": [
+    110
+   ],
+   "alias": "kids|children|child"
+  },
+  {
+   "name": "ʻOhana",
+   "key": "Family",
+   "line": "A word for family or kin.",
+   "refs": [
+    111
+   ],
+   "alias": "family"
+  },
+  {
+   "name": "Wāhine",
+   "key": "Women",
+   "line": "Wahine without the long ā means one woman.",
+   "refs": [
+    114
+   ],
+   "alias": "wahine|women|woman|restroom"
+  },
+  {
+   "name": "Kāne",
+   "key": "Man",
+   "line": "A word for a man or husband. It can also mean male.",
+   "refs": [
+    113
+   ],
+   "alias": "kane|man|men|restroom"
+  },
+  {
+   "name": "ʻOno",
+   "key": "Delicious",
+   "line": "Something tasty. The initial ʻ is part of this word.",
+   "refs": [
+    124,
+    8
+   ],
+   "alias": "delicious|tasty"
+  },
+  {
+   "name": "Kalo",
+   "key": "Taro",
+   "line": "A plant Arline Eaton remembered near Laulaunui Street.",
+   "refs": [
+    153,
+    155
+   ],
+   "alias": "taro"
+  },
+  {
+   "name": "Kai",
+   "key": "Sea",
+   "line": "Kaimālie, the calm sea. Kai can also mean sea water.",
+   "refs": [
+    44,
+    155,
+    58
+   ],
+   "alias": "sea|salt water|ocean"
+  },
+  {
+   "name": "Wai",
+   "key": "Water",
+   "line": "In Wai Kai, this is fresh water beside the sea.",
+   "refs": [
+    45,
+    51
+   ],
+   "alias": "fresh water|water"
+  },
+  {
+   "name": "One",
+   "key": "Sand",
+   "line": "Two beats: o-ne. Look in Keoneʻula, Oneʻula and Keoneʻae.",
+   "refs": [
+    75,
+    155,
+    22,
+    24
+   ],
+   "alias": "sand"
+  },
+  {
+   "name": "ʻUla",
+   "key": "Red",
+   "line": "The color at the end of Keoneʻula.",
+   "refs": [
+    76,
+    155
+   ],
+   "alias": "red"
+  },
+  {
+   "name": "Mālie",
+   "key": "Calm",
+   "line": "The quiet part of Kaimālie Street.",
+   "refs": [
+    71,
+    58,
+    155
+   ],
+   "alias": "calm|quiet"
+  },
+  {
+   "name": "Moana",
+   "key": "Ocean",
+   "line": "The open sea, as in the picture behind Kai Moana Street.",
+   "refs": [
+    150,
+    155,
+    59
+   ],
+   "alias": "ocean|sea"
+  },
+  {
+   "name": "Puʻu",
+   "key": "Hill",
+   "line": "The first part of Puʻuloa, “long hill.”",
+   "refs": [
+    78,
+    41
+   ],
+   "alias": "hill"
+  },
+  {
+   "name": "Loa",
+   "key": "Long",
+   "line": "It can also mean far away. Think of the long point, Kalaeloa.",
+   "refs": [
+    79,
+    48
+   ],
+   "alias": "long|far"
+  },
+  {
+   "name": "Pōhaku",
+   "key": "Stone",
+   "line": "A rock. The first part of Pōhakupuna Road.",
+   "refs": [
+    98,
+    102
+   ],
+   "alias": "rock|stone"
+  },
+  {
+   "name": "Hale",
+   "key": "House",
+   "line": "A house or building. It’s the first word in Haleʻiwa.",
+   "refs": [
+    93,
+    92
+   ],
+   "alias": "house|home"
+  },
+  {
+   "name": "Alanui",
+   "key": "Street",
+   "line": "A road or highway.",
+   "refs": [
+    151
+   ],
+   "alias": "street|road|highway"
+  },
+  {
+   "name": "Makana",
+   "key": "Gift",
+   "line": "The gift in Ka Makana Aliʻi.",
+   "refs": [
+    70,
+    18
+   ],
+   "alias": "gift|present"
+  },
+  {
+   "name": "Aliʻi",
+   "key": "Chief or chiefess",
+   "line": "A word for someone of high rank.",
+   "refs": [
+    74
+   ],
+   "alias": "royal|chief"
+  },
+  {
+   "name": "Nui",
+   "key": "Big",
+   "line": "Also large or great. It appears in Mahalo nui loa.",
+   "refs": [
+    73,
+    8
+   ],
+   "alias": "big|large"
+  },
+  {
+   "name": "Lei",
+   "key": "A garland",
+   "line": "It may be made of flowers, leaves or shells.",
+   "refs": [
+    80
+   ],
+   "alias": "garland|necklace"
+  },
+  {
+   "name": "Mele",
+   "key": "Song or chant",
+   "line": "A clue in Kaimele Place, the ocean of songs.",
+   "refs": [
+    72,
+    155,
+    59
+   ],
+   "alias": "song|chant"
+  },
+  {
+   "name": "Pua",
+   "key": "Flower",
+   "line": "A blossom, as in pua ʻilima.",
+   "refs": [
+    116,
+    101
+   ],
+   "alias": "flower|blossom"
+  },
+  {
+   "name": "Kumu",
+   "key": "Teacher",
+   "line": "One meaning of the word. Arline Eaton spoke of kumu helping children grow.",
+   "refs": [
+    118,
+    155
+   ],
+   "alias": "teacher"
+  },
+  {
+   "name": "Kula",
+   "key": "School",
+   "line": "In another setting it can mean a field or plain.",
+   "refs": [
+    115
+   ],
+   "alias": "school"
+  },
+  {
+   "name": "Moku",
+   "key": "District",
+   "line": "Here, think of the district of ʻEwa. The word can also mean island.",
+   "refs": [
+    117,
+    22,
+    103
+   ],
+   "alias": "district"
+  },
+  {
+   "name": "Ahupuaʻa",
+   "key": "A traditional land division",
+   "line": "Often extending from the uplands to the sea. ʻEwa Beach is within Honouliuli.",
+   "refs": [
+    120,
+    22
+   ],
+   "alias": "land division|Honouliuli"
+  },
+  {
+   "name": "ʻOkina",
+   "key": "A catch in the sound",
+   "line": "Like the tiny stop between the two parts of “uh-oh.” It’s a letter, as in Oʻahu.",
+   "refs": [
+    8,
+    55
+   ],
+   "alias": "mark|apostrophe"
+  },
+  {
+   "name": "Kahakō",
+   "key": "A longer vowel",
+   "line": "The line over a vowel tells you to hold it longer. See the ā in mālie.",
+   "refs": [
+    8,
+    55,
+    71
+   ],
+   "alias": "mark|macron|line"
+  }
+ ],
+ "connections": {
+  "keoneula": [
+   "one",
+   "sand",
+   "oneula"
+  ],
+  "oneula": [
+   "one",
+   "sand",
+   "keoneae"
+  ],
+  "keoneae": [
+   "one",
+   "sand",
+   "keoneula"
+  ],
+  "keoneula-school": [
+   "one",
+   "sand",
+   "keoneula"
+  ],
+  "kaimalie": [
+   "kai",
+   "sea",
+   "wai-kai"
+  ],
+  "wai-kai": [
+   "wai",
+   "water",
+   "waipahu"
+  ],
+  "waipahu": [
+   "wai",
+   "water",
+   "waikele"
+  ],
+  "waikele": [
+   "wai",
+   "water",
+   "waimalu"
+  ],
+  "waimalu": [
+   "wai",
+   "water",
+   "waiau"
+  ],
+  "waiau": [
+   "wai",
+   "water",
+   "waimano"
+  ],
+  "waimano": [
+   "wai",
+   "water",
+   "waiawa"
+  ],
+  "waiawa": [
+   "wai",
+   "water",
+   "waianae"
+  ],
+  "waianae": [
+   "wai",
+   "water",
+   "waikiki"
+  ],
+  "waikiki": [
+   "wai",
+   "water",
+   "waipahu"
+  ],
+  "kaileolea": [
+   "kai",
+   "sea",
+   "kaimele"
+  ],
+  "kaimele": [
+   "kai",
+   "sea",
+   "kaihawanawana"
+  ],
+  "kaihawanawana": [
+   "kai",
+   "sea",
+   "kaimalie"
+  ],
+  "kalaeloa": [
+   "loa",
+   "long",
+   "puuloa"
+  ],
+  "puuloa": [
+   "loa",
+   "long",
+   "kalaeloa"
+  ]
+ },
+ "stations": {
+  "Kualakaʻi Parkway": [
+   11,
+   160
+  ],
+  "Keoneʻae Station": [
+   24,
+   161
+  ],
+  "Honouliuli": [
+   25,
+   162
+  ],
+  "Hōʻaeʻae Station": [
+   26,
+   163
+  ],
+  "Pouhala Station": [
+   27,
+   164
+  ],
+  "Hālaulani Station": [
+   28,
+   165
+  ],
+  "Waiawa Station": [
+   29,
+   166
+  ],
+  "Kalauao Station": [
+   30,
+   167
+  ],
+  "Hālawa": [
+   31,
+   168
+  ],
+  "Lelepaua Station": [
+   32,
+   169
+  ],
+  "Makalapa Station": [
+   159,
+   170
+  ]
+ }
+}

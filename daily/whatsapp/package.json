@@ -1,0 +1,13 @@
+{
+  "name": "just-enough-hawaiian-daily-whatsapp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Links one WhatsApp number and sends one lesson video to one chat.",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.2.3",
+    "qrcode": "1.5.4"
+  }
+}

@@ -1,0 +1,2794 @@
+[
+ {
+  "slug": "keoneula",
+  "home": "ʻEwa Beach",
+  "sign": "Keoneula Blvd",
+  "name": "Keoneʻula Boulevard",
+  "key": "The red sand",
+  "scene": "redshore",
+  "refs": [
+   155,
+   58,
+   75,
+   76,
+   68,
+   22
+  ],
+  "alias": "Keoneula Blvd|Ocean Pointe|Fort Weaver Road|Keoneula Boulevard|Red sand|sand",
+  "id": 1,
+  "local": true,
+  "lines": [
+   "Look inside Keoneʻula. The word one means sand. It has two beats: o‑ne. The ʻula at the end means red.",
+   "Ke is one small word for “the.” Take it off the front and the boulevard turns into the name of a beach park.",
+   "Arline Eaton helped name this road. She wanted the families living here to know what their street signs meant.",
+   "Red sand in three little steps: ke, the; one, sand; ʻula, red. All that fits on a single green street sign."
+  ]
+ },
+ {
+  "slug": "oneula",
+  "home": "Ocean Pointe",
+  "sign": "Oneula Beach Park",
+  "name": "Oneʻula Beach Park",
+  "key": "Red sand",
+  "scene": "tideline",
+  "refs": [
+   22,
+   102,
+   155,
+   58,
+   75,
+   76
+  ],
+  "alias": "Oneula Beach Park|Ocean Pointe|Papipi Road|Ocean Pointe|Red sand|sand|ʻEwa Beach",
+  "id": 2,
+  "local": true,
+  "lines": [
+   "Cover the Ke in Keoneʻula. What’s left is Oneʻula, the beach park at the end of Pāpipi Road.",
+   "The name puts the sand first and its color second. One, then ʻula. English turns them around: red sand.",
+   "There’s a fisherman in one telling of this beach’s story. His name was Red. Place names can carry more than one story.",
+   "Oneʻula and Keoneʻula share a stretch of red sand in their names. One marks a park, the other a boulevard."
+  ]
+ },
+ {
+  "slug": "kaimalie",
+  "home": "Ocean Pointe",
+  "sign": "Kaimalie St",
+  "name": "Kaimālie Street",
+  "key": "Calm sea",
+  "scene": "calm",
+  "refs": [
+   155,
+   58,
+   59,
+   44,
+   71,
+   8
+  ],
+  "alias": "Kaimalie St|Fort Weaver Rd|Kapolei Parkway|Ocean Pointe|Ocean Pointe|ʻEwa Beach",
+  "id": 3,
+  "local": true,
+  "lines": [
+   "A picture for this street: kai, the sea, so mālie, calm, that you could see your reflection in it.",
+   "Kaimālie connects Fort Weaver Road and Kapolei Parkway. Even on a busy afternoon the name still says “calm sea.”",
+   "That little line over the ā gives the sound more time. It’s the long vowel in mālie, calm.",
+   "Two seas meet at the corner of Kaihanupa and Kaimālie. The first is choppy. This one is calm."
+  ]
+ },
+ {
+  "slug": "wai-kai",
+  "home": "Hoakalei",
+  "sign": "Wai Kai",
+  "name": "Wai Kai",
+  "key": "Fresh water and sea water",
+  "scene": "lagoon",
+  "refs": [
+   51,
+   44,
+   45,
+   52,
+   155,
+   9
+  ],
+  "alias": "Wai Kai|Hoakalei|Wai Kai Lagoon|The LineUp",
+  "id": 4,
+  "local": true,
+  "lines": [
+   "Wai and kai sit side by side here. Imagine fresh water from the mountains meeting the salt water of the sea.",
+   "At Wai Kai the water words rhyme. Fresh water starts with a w. The sea starts with a k.",
+   "The kai in this lagoon’s name is the same sea that sits at the front of Kaimālie Street.",
+   "The name puts fresh water first. Picture following a stream downhill all the way to the waves."
+  ]
+ },
+ {
+  "slug": "waipahu",
+  "home": "Beyond Fort Weaver",
+  "sign": "Waipahu",
+  "name": "Waipahu",
+  "key": "Bursting water",
+  "scene": "spring",
+  "refs": [
+   33,
+   156,
+   51,
+   37,
+   45
+  ],
+  "alias": "Waipahu|Waipahu Transit Center|Waipahu Town Center|Farrington Hwy|Beyond Fort Weaver",
+  "id": 5,
+  "local": true,
+  "lines": [
+   "The first three letters are a word: wai, water. In Waipahu the water comes bursting up out of the ground.",
+   "There’s a spring in the name. Imagine stepping on dry ground and seeing water bubble up between your toes.",
+   "Put Wai Kai and Waipahu side by side. The same water word starts both names, with or without the space.",
+   "Two Oʻahu names picture water on the move. Waipahu’s water bursts up; Waiau’s swirls around."
+  ]
+ },
+ {
+  "slug": "ka-makana-alii",
+  "home": "Kapolei",
+  "sign": "Ka Makana Alii",
+  "name": "Ka Makana Aliʻi",
+  "key": "The Royal Gift",
+  "scene": "lei",
+  "refs": [
+   18,
+   70,
+   74,
+   68,
+   9,
+   306
+  ],
+  "alias": "Ka Makana Alii|Shopping center|Mall|Kapolei Parkway|Kualakai Parkway|Prince Kuhio|Kapolei",
+  "id": 6,
+  "local": true,
+  "lines": [
+   "There’s a gift you can spot without going into a store. Makana means gift. It’s right in the middle of the name.",
+   "The shopping center honors Prince Kūhiō and his work for Hawaiian home lands. That’s the royal part of the gift.",
+   "Aliʻi can mean a chief or a person of royal rank. Look for the little break between the two i’s.",
+   "A gift under the tree is a makana. The same word is right in the middle of the shopping center’s name."
+  ]
+ },
+ {
+  "slug": "ewa",
+  "home": "Home on Oʻahu",
+  "sign": "Ewa Beach",
+  "name": "ʻEwa Beach",
+  "key": "A name and a direction",
+  "scene": "home",
+  "refs": [
+   40,
+   103,
+   22,
+   8,
+   31
+  ],
+  "alias": "Ewa Beach|Ewa|Ewa side|Ewa Gentry|Ewa Villages|Ewa Beach Road|Ewa Beach Park|Ewa Beach Road|Ewa Beach Rd|Ewa Beach Park",
+  "id": 7,
+  "local": true,
+  "lines": [
+   "In Honolulu, the “ʻEwa side” points toward ʻEwa. For you that happens to be the way home.",
+   "One meaning of ʻewa is “crooked.” A story of the district’s boundary begins with two gods throwing a stone.",
+   "ʻEwa Beach is part of a much bigger ʻEwa. The traditional district reaches all the way to Hālawa.",
+   "The beach, the district, a direction in town. Three things you can recognize in a single word: ʻEwa."
+  ]
+ },
+ {
+  "slug": "fort-weaver",
+  "home": "ʻEwa Beach",
+  "sign": "Fort Weaver Rd",
+  "name": "Fort Weaver Road",
+  "key": "Toward the sea or inland?",
+  "scene": "road",
+  "refs": [
+   156,
+   157,
+   46,
+   47,
+   44,
+   88,
+   9
+  ],
+  "alias": "Fort Weaver Rd|Ft Weaver Rd|Fort Weaver|Mauka|Makai|Waipahu exit|Route 76",
+  "kind": "A direction, not a translation",
+  "id": 8,
+  "local": true,
+  "lines": [
+   "On Fort Weaver, heading toward the beach is makai. Head inland toward the freeway and you’re going mauka.",
+   "TheBus uses Hawaiian directions on this English road. In makai, toward the sea, you can see the whole word kai.",
+   "A bus heading mauka on Fort Weaver is heading inland. At the freeway the road changes its name to Kunia.",
+   "The road stays put. Turn around at the beach and your direction changes from makai to mauka."
+  ]
+ },
+ {
+  "slug": "kaileolea",
+  "home": "Ocean Pointe",
+  "sign": "Kaileolea Dr",
+  "name": "Kaileoleʻa Drive",
+  "key": "A sea with a voice",
+  "scene": "echo",
+  "refs": [
+   155,
+   58,
+   44,
+   59,
+   291
+  ],
+  "alias": "Kaileolea Dr|Ocean Pointe|Keoneula Blvd|ʻEwa Beach",
+  "id": 9,
+  "local": true,
+  "lines": [
+   "For Kaileoleʻa, Arline Eaton gave two pictures: a sweet voice and an echoing sea. Imagine one wave answering another.",
+   "There’s a voice in the middle of the name. Leo can mean voice, and kai is the sea.",
+   "Kaimele Place branches off this drive. The sea gets a voice on one sign and a song on the other.",
+   "A little echo to listen for: the leo in Kaileoleʻa turns up in Kaileonui too. Both seas have a voice."
+  ]
+ },
+ {
+  "slug": "keaunui",
+  "home": "ʻEwa Beach",
+  "sign": "Keaunui Dr",
+  "name": "Keaunui Drive",
+  "key": "A chief’s name",
+  "scene": "canoe",
+  "refs": [
+   155,
+   1,
+   68,
+   41,
+   9,
+   74
+  ],
+  "alias": "Keaunui Dr|Keaunui Drive|Fort Weaver Road|Canoe|ʻEwa Beach",
+  "id": 10,
+  "local": true,
+  "lines": [
+   "Keaunui was a chief. In a story Arline Eaton told, he opened a way for canoes to enter Pearl Harbor.",
+   "Where this drive crosses Fort Weaver, you can spot a chief’s name on one sign and an English name on the other.",
+   "Arline Eaton called Keaunui an aliʻi of Puʻuloa. Aliʻi means chief; Puʻuloa is a name for Pearl Harbor.",
+   "A canoe has a place in the story of this road’s namesake. The Hawaiian word for that canoe is waʻa."
+  ]
+ },
+ {
+  "slug": "puuloa",
+  "home": "ʻEwa Beach",
+  "sign": "Puuloa Beach Park",
+  "name": "Puʻuloa Beach Park",
+  "key": "Long hill",
+  "scene": "hill",
+  "refs": [
+   68,
+   41,
+   22,
+   78,
+   79,
+   8,
+   155,
+   48
+  ],
+  "alias": "Puuloa Beach Park|Puuloa|Pearl Harbor|Fort Weaver Road|Popoi Place|Ewa Beach Park|ʻEwa Beach",
+  "id": 11,
+  "local": true,
+  "lines": [
+   "Puʻu is a hill. Loa makes it long. A park by the water shares this name with Pearl Harbor.",
+   "Look between the u’s in Puʻu. The ʻokina is a little catch like the one in the middle of “uh-oh.”",
+   "Maybe you’ve seen Puuloa Road by the airport. That road and this park share a name across the harbor.",
+   "Look at the very end of Puʻuloa and Kalaeloa. The same loa makes one a long hill and the other a long point."
+  ]
+ },
+ {
+  "slug": "papipi",
+  "home": "ʻEwa Beach",
+  "sign": "Papipi Rd",
+  "name": "Pāpipi Road",
+  "key": "A memory of cattle",
+  "scene": "pasture",
+  "refs": [
+   53,
+   54,
+   58,
+   102,
+   267,
+   8,
+   22
+  ],
+  "alias": "Papipi Rd|Pa Pipi|Fort Weaver Rd|Oneula Beach Park",
+  "id": 12,
+  "local": true,
+  "lines": [
+   "A resident remembered moving cattle between pastures here. She wondered if the name kept the memory of a cattle pen.",
+   "Pipi can mean cattle. On the way to Oneʻula Beach Park, you pass a little echo of ranch life.",
+   "On an old map or a new sign you may see Papipi. In Pāpipi the line holds the first a a little longer.",
+   "This road leads to Oneʻula. Picture a cattle fence on the way to red sand. That’s two sign clues in one trip."
+  ]
+ },
+ {
+  "slug": "hoopili",
+  "home": "Between ʻEwa and Kapolei",
+  "sign": "Hoopili",
+  "name": "Hoʻopili",
+  "key": "Coming together",
+  "scene": "village",
+  "refs": [
+   104,
+   107,
+   12,
+   8
+  ],
+  "alias": "Hoopili|Honouliuli Station|East Kapolei|Ho opili|Hoopili neighborhood",
+  "id": 13,
+  "local": true,
+  "lines": [
+   "The plan for this neighborhood explains Hoʻopili as coming together. Picture everyone arriving at the same table.",
+   "A rail map gives you two names for a stop. Hoʻopili is the neighborhood. Honouliuli is the station.",
+   "Those two o’s have a little catch between them. The ʻokina in Hoʻopili is a letter, just like the H.",
+   "See Hoopili on a map? Put the ʻokina back between the o’s and you get the name for coming together."
+  ]
+ },
+ {
+  "slug": "kapolei",
+  "home": "West Oʻahu",
+  "sign": "Kapolei Pkwy",
+  "name": "Kapolei Parkway",
+  "key": "Beloved Kapo",
+  "scene": "sunset",
+  "refs": [
+   19,
+   20,
+   22,
+   68,
+   78,
+   59,
+   155
+  ],
+  "alias": "Kapolei Pkwy|Kapolei|Puu o Kapolei|Kapolei Regional Park|Kapolei Parkway|West Oʻahu",
+  "id": 14,
+  "local": true,
+  "lines": [
+   "The parkway carries the town’s name. The town took its name from a hill, Puʻu o Kapolei.",
+   "The Kapo in Kapolei is a name. In Hawaiian tradition Kapo is a sister of Pele.",
+   "Long before the parkway, people are said to have watched the sun set from the hill that gave Kapolei its name.",
+   "At Kaimālie and Kapolei Parkway, one name gives you calm water. The other leads you back to a hill."
+  ]
+ },
+ {
+  "slug": "keoneae",
+  "home": "UH West Oʻahu",
+  "sign": "Keoneae",
+  "name": "Keoneʻae Station",
+  "key": "Fine, soft sand",
+  "scene": "dune",
+  "refs": [
+   12,
+   24,
+   75,
+   155,
+   8
+  ],
+  "alias": "Keoneae|UH West Oahu|UHWO|University of Hawaii West Oahu|Skyline|Keoneae UH West|Skyline|train|rail",
+  "voice": {
+   "page": 24,
+   "file": 161,
+   "word": "Keoneʻae"
+  },
+  "id": 15,
+  "local": true,
+  "lines": [
+   "There’s one, sand, in this station name too. Keoneʻula’s sand is red. At Keoneʻae, picture soft, fine sand.",
+   "The station for UH West Oʻahu carries the name of a former farming village near Kaloʻi Gulch.",
+   "A road and a station begin with Keone. The first two words, ke and one, give you “the sand.”",
+   "Keoneae on a plain map becomes Keoneʻae here. Listen for the small break after the word for sand."
+  ]
+ },
+ {
+  "slug": "kualakai",
+  "home": "East Kapolei",
+  "sign": "Kualakai Pkwy",
+  "name": "Kualakaʻi Parkway",
+  "key": "Showing the way",
+  "scene": "rail",
+  "refs": [
+   11,
+   12,
+   22,
+   133,
+   68,
+   8
+  ],
+  "alias": "Kualakai Pkwy|East Kapolei|Kualakai Station|White Plains Beach|Skyline|East Kapolei|Skyline|train|rail",
+  "voice": {
+   "page": 11,
+   "file": 160,
+   "word": "Kualakaʻi"
+  },
+  "id": 16,
+  "local": true,
+  "lines": [
+   "Kualakaʻi is both a parkway and the station at East Kapolei. The rail authority’s reading is “to show the way.”",
+   "A name that shows the way seems just right for a parkway. On the rail map it goes with East Kapolei.",
+   "White Plains Beach also has the name Kualakaʻi. In that setting a sea creature comes into the story.",
+   "Two different pictures go with this name. At the station it’s guidance; at the beach it’s a creature of the sea."
+  ]
+ },
+ {
+  "slug": "hoakalei",
+  "home": "ʻEwa Beach",
+  "sign": "Hoakalei",
+  "name": "Hoakalei",
+  "key": "Reflection of a lei",
+  "scene": "reflection",
+  "refs": [
+   52,
+   133,
+   11,
+   51,
+   9
+  ],
+  "alias": "Hoakalei|Wai Kai|Hoakalei Country Club|Spring|ʻEwa Beach",
+  "id": 17,
+  "local": true,
+  "lines": [
+   "In one story, Hiʻiaka looked into a spring and saw herself wearing a lei she’d made. The spring was called Hoakalei.",
+   "The lei in the story was made with lehua blossoms. The last three letters of Hoakalei hold the flowers together.",
+   "For a picture of this name, imagine leaning over still water and seeing two lei, one real and one reflected.",
+   "Near Wai Kai you can find a name with a lei at the end. The old story puts that lei in the reflection of a spring."
+  ]
+ },
+ {
+  "slug": "ilima",
+  "home": "ʻEwa Beach",
+  "sign": "Ilima Intermediate",
+  "name": "ʻIlima Intermediate",
+  "key": "Oʻahu’s island flower",
+  "scene": "flower",
+  "refs": [
+   2,
+   100,
+   101,
+   8,
+   80
+  ],
+  "alias": "Ilima Intermediate|Ilima Intermediate School|Fort Weaver Rd|Flower|ʻEwa Beach",
+  "id": 18,
+  "local": true,
+  "lines": [
+   "There’s a flower in the school name. The yellow ʻilima is the island flower of Oʻahu.",
+   "It takes many delicate ʻilima blossoms to make a lei. Imagine threading them together one by one.",
+   "ʻIlima comes in different shades. Bright yellow is the one associated with this island.",
+   "The name begins with a tiny letter before the I. That’s the same ʻokina you see at the start of ʻEwa."
+  ]
+ },
+ {
+  "slug": "honouliuli",
+  "home": "Hoʻopili",
+  "sign": "Honouliuli",
+  "name": "Honouliuli",
+  "key": "Dark bay",
+  "scene": "bay",
+  "refs": [
+   22,
+   25,
+   12,
+   120,
+   39
+  ],
+  "alias": "Honouliuli|Hoopili|Honouliuli Station|Skyline|Dark bay|Hoʻopili|Skyline|train|rail",
+  "voice": {
+   "page": 25,
+   "file": 162,
+   "word": "Honouliuli"
+  },
+  "id": 19,
+  "local": true,
+  "lines": [
+   "This long name fits a big place. The traditional land division of Honouliuli includes ʻEwa Beach and Kapolei.",
+   "“Dark bay” is one reading of Honouliuli. Another tradition ties the name to a chief.",
+   "The sign for the station at Hoʻopili also gives you the name of the land around it: Honouliuli.",
+   "Two names start with Hono. In Honolulu the bay is sheltered. In Honouliuli the bay is dark."
+  ]
+ },
+ {
+  "slug": "waikele",
+  "home": "Near Waipahu",
+  "sign": "Waikele",
+  "name": "Waikele",
+  "key": "Muddy water",
+  "scene": "river",
+  "refs": [
+   34,
+   22,
+   33,
+   61,
+   51,
+   45
+  ],
+  "alias": "Waikele|Waikele Stream|Waikele outlets|Waikele Center|Waikele shopping|Near Waipahu",
+  "id": 20,
+  "local": true,
+  "lines": [
+   "Here’s wai, water, again. For Waikele picture a clear stream turning brown after a good rain.",
+   "Waikele is a stream as well as a place. The muddy water in the name makes a little more sense beside a stream.",
+   "The names start alike and end with two different pictures: water bursting up in Waipahu, muddy water in Waikele.",
+   "Follow the first three letters of Waikele back to Wai Kai. Even when the sky is clear the name still holds water."
+  ]
+ },
+ {
+  "slug": "makakilo",
+  "home": "West Oʻahu",
+  "sign": "Makakilo",
+  "name": "Makakilo",
+  "key": "Observing eyes",
+  "scene": "lookout",
+  "refs": [
+   42,
+   22,
+   61,
+   78
+  ],
+  "alias": "Makakilo|Makakilo Drive|Makakilo City|Puu Makakilo|West Oʻahu",
+  "id": 21,
+  "local": true,
+  "lines": [
+   "For Makakilo, imagine a pair of eyes looking out over the island from the hill.",
+   "Puʻu Makakilo is one of the hills in Honouliuli. Puʻu is that little word for hill.",
+   "A map can show you Makakilo twice, once for a community and once up on the land itself.",
+   "When a cloud lifts and the view opens out, that’s a good moment for Makakilo’s “observing eyes.”"
+  ]
+ },
+ {
+  "slug": "hoaeae",
+  "home": "West Loch",
+  "sign": "Hoaeae",
+  "name": "Hōʻaeʻae Station",
+  "key": "To make soft or fine",
+  "scene": "terrace",
+  "refs": [
+   26,
+   12,
+   22,
+   8,
+   24
+  ],
+  "alias": "Hoaeae|West Loch|Westloch|Skyline|Hoaeae West Loch|Skyline|train|rail",
+  "voice": {
+   "page": 26,
+   "file": 163,
+   "word": "Hōʻaeʻae"
+  },
+  "id": 22,
+  "local": true,
+  "lines": [
+   "West Loch is the clue on the rail map. For Hōʻaeʻae, picture sand soft and fine enough to slip through your fingers.",
+   "Notice the two ʻokina in Hōʻaeʻae. You can hear two little catches in a name a plain map might print as Hoaeae.",
+   "The rail authority remembers terraces fed by springs here. Imagine water traveling from one level to the next.",
+   "Soft sand at Keoneʻae and the idea of making something fine at Hōʻaeʻae. That’s a pair to listen for on the train."
+  ]
+ },
+ {
+  "slug": "waimalu",
+  "home": "Near Pearl Harbor",
+  "sign": "Waimalu",
+  "name": "Waimalu",
+  "key": "Sheltered water",
+  "scene": "cove",
+  "refs": [
+   35,
+   22,
+   45,
+   155,
+   37
+  ],
+  "alias": "Waimalu|Waimalu shopping center|Waimalu plaza",
+  "id": 23,
+  "local": false,
+  "lines": [
+   "Think of a cove with wind out at sea but barely a ripple inside. That’s a picture of sheltered water.",
+   "The first syllable of Waimalu is a whole word. Wai means water. Here it has a place to shelter.",
+   "Waimalu and Waiau are neighbors. One name shelters its water. The other sends it swirling.",
+   "Two different kinds of stillness: sheltered water at Waimalu, a calm sea in Kaimālie Street."
+  ]
+ },
+ {
+  "slug": "waiau",
+  "home": "Near Pearl Harbor",
+  "sign": "Waiau",
+  "name": "Waiau",
+  "key": "Swirling water",
+  "scene": "swirl",
+  "refs": [
+   37,
+   22,
+   35,
+   33,
+   45
+  ],
+  "alias": "Waiau|Waiau neighborhood|Pearl City",
+  "id": 24,
+  "local": false,
+  "lines": [
+   "One turn of a spoon in a glass gives you a picture of Waiau: water going round and round.",
+   "After the W in Waiau come four vowels. The first three letters together give you wai, water.",
+   "Two nearby signs, two pictures. Waiau’s water swirls while Waimalu’s stays sheltered.",
+   "Waipahu and Waiau both start with water in motion. One bubbles up from the ground and the other goes around."
+  ]
+ },
+ {
+  "slug": "waimano",
+  "home": "Pearl City",
+  "sign": "Waimano Home Rd",
+  "name": "Waimano Home Road",
+  "key": "Many waters",
+  "scene": "streams",
+  "refs": [
+   129,
+   94,
+   22,
+   29,
+   45
+  ],
+  "alias": "Waimano Home Rd|Pearl City|Waimano|Waimano Home Road",
+  "id": 25,
+  "local": false,
+  "lines": [
+   "Only the first word of the road name is Hawaiian. Waimano means “many waters.” Think of several streams side by side.",
+   "The road shares Waimano with a stream and a traditional land division. Three places to spot the same name.",
+   "Home Road is the English part. All those waters fit inside the single word before it.",
+   "There’s wai at the beginning of Waimano and Waiawa. Here you have many waters. There you have milkfish in the water."
+  ]
+ },
+ {
+  "slug": "waiawa",
+  "home": "Pearl Highlands",
+  "sign": "Waiawa",
+  "name": "Waiawa Station",
+  "key": "Milkfish water",
+  "scene": "fish",
+  "refs": [
+   29,
+   12,
+   22,
+   86
+  ],
+  "alias": "Waiawa|Pearl Highlands|Skyline|Waiawa Pearl Highlands|Skyline|train|rail",
+  "voice": {
+   "page": 29,
+   "file": 166,
+   "word": "Waiawa"
+  },
+  "id": 26,
+  "local": false,
+  "lines": [
+   "A fish is hiding in the station name at Pearl Highlands. Picture a school of silver milkfish turning together.",
+   "The rail authority remembers fishponds here. A good setting for a name that brings water and milkfish together.",
+   "There were salt beds and coconut trees here too. Today the rail map pairs Waiawa with Pearl Highlands.",
+   "Two names, two fish. Waiawa has milkfish in its water. Waiʻanae has mullet."
+  ]
+ },
+ {
+  "slug": "kalauao",
+  "home": "Pearlridge",
+  "sign": "Kalauao",
+  "name": "Kalauao Station",
+  "key": "A multitude of clouds",
+  "scene": "clouds",
+  "refs": [
+   30,
+   12,
+   22,
+   9,
+   311,
+   155
+  ],
+  "alias": "Kalauao|Pearlridge|Pearl Ridge|Skyline|Kalauao Pearlridge|Skyline|train|rail",
+  "voice": {
+   "page": 30,
+   "file": 167,
+   "word": "Kalauao"
+  },
+  "id": 27,
+  "local": false,
+  "lines": [
+   "The next time a crowd of clouds gathers over the island, there’s a picture for the station at Pearlridge.",
+   "Kalauao is also a stream. Put the clouds above it and the running water below, all in one name.",
+   "The little word ao can mean cloud. See it right at the end of Kalauao, after all those other vowels.",
+   "A bank of clouds on Kaiʻōpua Street near home, a crowd of clouds at Kalauao. A whole sky on two signs."
+  ]
+ },
+ {
+  "slug": "aiea",
+  "home": "Near Pearl Harbor",
+  "sign": "Aiea",
+  "name": "ʻAiea",
+  "key": "A native tree",
+  "scene": "tree",
+  "refs": [
+   22,
+   130,
+   8,
+   2,
+   100,
+   101
+  ],
+  "alias": "Aiea|Aiea Heights|Pearlridge area",
+  "id": 28,
+  "local": false,
+  "lines": [
+   "ʻAiea is the name of a native Hawaiian tree as well as a town. Picture its leafy outline against the evening sky.",
+   "On a map the town might look like four vowels. In ʻAiea the first letter is the ʻokina, just as in ʻEwa.",
+   "A regional history recalls the ʻaiea tree growing here. A tree can live on in the name of a town.",
+   "Two plants on an ordinary drive: ʻilima in a school name and ʻaiea in the name of a town."
+  ]
+ },
+ {
+  "slug": "halawa",
+  "home": "Aloha Stadium",
+  "sign": "Halawa",
+  "name": "Hālawa",
+  "key": "A curve",
+  "scene": "bend",
+  "refs": [
+   31,
+   12,
+   22,
+   8,
+   36
+  ],
+  "alias": "Halawa|Aloha Stadium|Skyline|Halawa Heights|Stadium|Skyline|train|rail",
+  "voice": {
+   "page": 31,
+   "file": 168,
+   "word": "Hālawa"
+  },
+  "id": 29,
+  "local": false,
+  "lines": [
+   "The name at Aloha Stadium gives you a curve. Picture the bend of a road or the sweep of a beach.",
+   "Hālawa marks the eastern edge of the traditional ʻEwa district. ʻEwa reaches much farther than the beach.",
+   "A rail map pairs Hālawa with Aloha Stadium. The long ā is the vowel you’ll hear just after the H.",
+   "A curve at Hālawa and curved water at Waipiʻo. Two ways to see a bend on an Oʻahu map."
+  ]
+ },
+ {
+  "slug": "kunia",
+  "home": "Across H-1",
+  "sign": "Kunia Rd",
+  "name": "Kunia Road",
+  "key": "Burned",
+  "scene": "fields",
+  "refs": [
+   88,
+   157,
+   2,
+   141,
+   46,
+   47
+  ],
+  "alias": "Kunia Rd|Kunia|H1|Fort Weaver Road|Across H-1",
+  "id": 30,
+  "local": true,
+  "lines": [
+   "Fort Weaver becomes Kunia on the inland side of H-1. The place-name dictionary gives Kunia one short meaning: burned.",
+   "Here’s a handy pair at the freeway. Toward ʻEwa Beach, Fort Weaver Road. Heading inland, Kunia Road.",
+   "One name, one small mystery. We have the reading “burned.” The name alone doesn’t tell us what burned.",
+   "Mauka is the direction toward the uplands. At H-1, Kunia is the mauka continuation of Fort Weaver."
+  ]
+ },
+ {
+  "slug": "kalaeloa",
+  "home": "Barbers Point",
+  "sign": "Kalaeloa",
+  "name": "Kalaeloa",
+  "key": "The long point",
+  "scene": "point",
+  "refs": [
+   48,
+   22,
+   41,
+   79,
+   155
+  ],
+  "alias": "Kalaeloa|Barbers Point|Barber’s Point|Kalaeloa Boulevard|Barbers Point",
+  "id": 31,
+  "local": true,
+  "lines": [
+   "This long point of land also goes by Barbers Point. You can see loa, long, right at the end.",
+   "Look at the southwest corner of Oʻahu. Kalaeloa names a point of land, a little finger reaching into the sea.",
+   "Loa does the same job twice. In Puʻuloa it stretches a hill. In Kalaeloa it stretches a point of land.",
+   "Arline Eaton remembered salt pans stretching from the ʻEwa shore all the way to Kalaeloa."
+  ]
+ },
+ {
+  "slug": "ko-olina",
+  "home": "West Oʻahu",
+  "sign": "Ko Olina",
+  "name": "Ko ʻOlina",
+  "key": "Lovely, delightful",
+  "scene": "lagoons",
+  "refs": [
+   139,
+   22,
+   8
+  ],
+  "alias": "Ko Olina|Ko Olina Resort|Koolina|Ko Olina Lagoons|Marina|West Oʻahu",
+  "id": 32,
+  "local": true,
+  "lines": [
+   "There’s a compliment in the name of the lagoons: lovely, delightful.",
+   "Ko ʻOlina in two parts or Koʻolina run together? The place-name dictionary connects both spellings with these lagoons.",
+   "Picture a still blue lagoon. “Delightful” is one reading of the name on the way in.",
+   "Notice the little break just before the O of ʻOlina. A map may smooth it away and write Ko Olina."
+  ]
+ },
+ {
+  "slug": "kahe",
+  "home": "Leeward coast",
+  "sign": "Kahe",
+  "name": "Kahe",
+  "key": "To flow",
+  "scene": "flow",
+  "refs": [
+   99,
+   22,
+   40,
+   139
+  ],
+  "alias": "Kahe|Kahe Point|Kahe Beach Park|Pili o Kahe|Leeward coast",
+  "id": 33,
+  "local": false,
+  "lines": [
+   "Imagine water slipping through your fingers. Kahe, on the coast beyond Ko ʻOlina, has that sense of flowing.",
+   "Kahe can name a point and a beach park. The same short word follows the shoreline.",
+   "Nearby Pili o Kahe appears in a story about the boundary of ʻEwa. That’s where a lost stone was found.",
+   "From the lagoons to the coast: Ko ʻOlina has a sense of delight. Kahe gives you a sense of flow."
+  ]
+ },
+ {
+  "slug": "waianae",
+  "home": "Leeward coast",
+  "sign": "Waianae",
+  "name": "Waiʻanae",
+  "key": "Mullet water",
+  "scene": "mullet",
+  "refs": [
+   86,
+   29,
+   8,
+   12,
+   155,
+   222,
+   44,
+   45
+  ],
+  "alias": "Waianae|Waianae Coast|Waianae town|Leeward coast",
+  "id": 34,
+  "local": false,
+  "lines": [
+   "Wai is water. Here the fish with it is a mullet. At Waiawa the fish in the water is a milkfish.",
+   "The ʻokina separates wai from ʻanae. A little catch between the water and the fish.",
+   "The fish in Waiʻanae also swims through a name in Ocean Pointe. Look for Kai ʻAnae on the neighborhood map.",
+   "An easy pair to picture: kai, the sea, and wai, water. An ʻanae, a mullet, turns up in names with both."
+  ]
+ },
+ {
+  "slug": "kaimele",
+  "home": "Ocean Pointe",
+  "sign": "Kaimele Pl",
+  "name": "Kaimele Place",
+  "key": "Ocean of songs",
+  "scene": "songs",
+  "refs": [
+   155,
+   59,
+   44,
+   72,
+   58,
+   291
+  ],
+  "alias": "Kaimele Pl|Kaileolea Drive|Ocean Pointe|Song|ʻEwa Beach",
+  "id": 35,
+  "local": true,
+  "lines": [
+   "Kai is the sea and mele can be a song. Imagine the waves keeping time for the singer.",
+   "Kaimele Place is off Kaileoleʻa Drive. Turn from a sea with a sweet voice into an ocean of songs.",
+   "Mele can mean a song or a chant. Either way, you have music tucked into the name of this little street.",
+   "Three neighborhood sounds: a whisper at Kaihawanawana, a loud voice at Kaileonui, a song at Kaimele."
+  ]
+ },
+ {
+  "slug": "pohakupuna",
+  "home": "ʻEwa Beach",
+  "sign": "Pohakupuna Rd",
+  "name": "Pōhakupuna Road",
+  "key": "One clue: pōhaku",
+  "scene": "rock",
+  "refs": [
+   102,
+   98,
+   1,
+   8,
+   9
+  ],
+  "alias": "Pohakupuna Rd|Pohakupuna Road|Pohaku|Papipi",
+  "id": 36,
+  "local": true,
+  "lines": [
+   "Pōhaku means stone. That’s a little piece of the sign you can take with you, even without the whole story.",
+   "Pohakupuna on a plain map begins with pōhaku, rock. A line over the first o gives the sound a little extra time.",
+   "A stone marks a boundary in an ʻEwa story. It’s a way to remember pōhaku, not an origin story for the street.",
+   "Look at the first six letters. Pōhaku is the stone in kiʻi pōhaku, a petroglyph."
+  ]
+ },
+ {
+  "slug": "honolulu",
+  "home": "Toward town",
+  "sign": "Honolulu",
+  "name": "Honolulu",
+  "key": "Protected bay",
+  "scene": "sails",
+  "refs": [
+   39,
+   25,
+   22,
+   59
+  ],
+  "alias": "Honolulu|Downtown|Honolulu Harbor|Town",
+  "id": 37,
+  "local": false,
+  "lines": [
+   "The capital’s name holds a picture of shelter. Think of boats resting in a bay while the waves roll past outside.",
+   "Protected bay or sheltered bay. Both English pictures let the boats in Honolulu rest out of the wind.",
+   "A bay closer to home is in the name Honouliuli. Its water is dark. Honolulu’s bay is protected.",
+   "In a street list for ʻEwa Beach, “Hnl End” means the Honolulu end. The other end can be marked “Ewa End.”"
+  ]
+ },
+ {
+  "slug": "ala-moana",
+  "home": "Honolulu",
+  "sign": "Ala Moana Blvd",
+  "name": "Ala Moana Boulevard",
+  "key": "Ocean street",
+  "scene": "promenade",
+  "refs": [
+   49,
+   156,
+   2,
+   241,
+   155,
+   150
+  ],
+  "alias": "Ala Moana Blvd|Ala Moana Center|Ala Moana Beach Park|Ala Moana|Ala Moana Shopping Center",
+  "id": 38,
+  "local": false,
+  "lines": [
+   "The shopping center and beach park share this name with the boulevard. Picture the ocean beside a street.",
+   "The word moana means ocean. It’s also on Kai Moana Street back in Ocean Pointe.",
+   "Ala Moana and Ala Wai make a pair. One name has the ocean in it, the other fresh water.",
+   "You can take a little ocean indoors at Ala Moana Center. It’s tucked right into the word Moana."
+  ]
+ },
+ {
+  "slug": "waikiki",
+  "home": "Honolulu",
+  "sign": "Waikiki",
+  "name": "Waikīkī",
+  "key": "Spouting water",
+  "scene": "spout",
+  "refs": [
+   38,
+   33,
+   8,
+   60,
+   45
+  ],
+  "alias": "Waikiki|Waikiki Beach|Waikiki Hotels|Waikiki side",
+  "id": 39,
+  "local": false,
+  "lines": [
+   "Imagine a little jet of water. The wai in Waikīkī gives you water and the whole name pictures it spouting.",
+   "Look at the pair of long ī sounds toward the end. Even on a plain Waikiki sign, they’re there to hear.",
+   "In Honolulu, someone can give Waikīkī as a direction. You don’t have to be headed to the beach itself.",
+   "Waipahu and Waikīkī make a pair. Water bursts up in one name and spouts in the other."
+  ]
+ },
+ {
+  "slug": "oahu",
+  "home": "Our island",
+  "sign": "Oahu",
+  "name": "Oʻahu",
+  "key": "A name of its own",
+  "scene": "island",
+  "refs": [
+   50,
+   8,
+   55,
+   56,
+   101
+  ],
+  "alias": "Oahu|Oahu Island|Island of Oahu|Okina",
+  "id": 40,
+  "local": false,
+  "lines": [
+   "Some names keep a mystery. The Hawaiian dictionary records Oʻahu as the island’s name without a known literal meaning.",
+   "The ʻokina comes between the O and the a. It marks a catch in the sound, like the middle of “uh-oh.”",
+   "A plain map can say Oahu. Put back one little letter and it’s Oʻahu, the same island either way.",
+   "From the ʻilima flower to a familiar street in ʻEwa, there’s more than one way to recognize Oʻahu without translating it."
+  ]
+ },
+ {
+  "slug": "kaihawanawana",
+  "home": "Ocean Pointe",
+  "sign": "Kaihawanawana St",
+  "name": "Kaihawanawana Street",
+  "key": "Whispering sea",
+  "scene": "whisper",
+  "refs": [
+   59,
+   155,
+   44,
+   58,
+   8
+  ],
+  "alias": "Kaihawanawana St|Ocean Pointe|Kailoa Street|Whispering sea|ʻEwa Beach",
+  "id": 41,
+  "local": true,
+  "lines": [
+   "Even this long sign starts with one short word: kai. Imagine a wave just loud enough to hear.",
+   "Kaihawanawana meets Kailoa Street. A whispering sea meets a distant one. Both begin with kai.",
+   "Put Kaihawanawana beside Kaileonui. One sea whispers, the other has a very loud voice.",
+   "Look at the last eight letters: wana, wana. The shape repeats, like a little wave followed by another."
+  ]
+ },
+ {
+  "slug": "keoneula-school",
+  "home": "Ocean Pointe",
+  "sign": "Keoneula School",
+  "name": "Keoneʻula Elementary School",
+  "key": "The red sand",
+  "scene": "redreturn",
+  "refs": [
+   155,
+   58,
+   75,
+   76,
+   118
+  ],
+  "alias": "Keoneula School|Keoneula Elementary|Keoneula Elementary School|Keoneula School|Ocean Pointe|Keoneula School|Red sand|sand|ʻEwa Beach",
+  "id": 42,
+  "local": true,
+  "lines": [
+   "The school and boulevard share a name. Arline Eaton helped name both of them. Ke, one, ʻula: the red sand.",
+   "Arline Eaton compared raising a child to making sand. Both take years. That’s the thought she put into this school’s name.",
+   "There’s a teacher in the story of this name. Eaton called the teacher a kumu, someone who helps a child grow.",
+   "Eaton spoke of the red in Keoneʻula as a sign of royalty. She wanted the children here to be proud of themselves."
+  ]
+ },
+ {
+  "name": "Kailoa Street",
+  "key": "Distant sea",
+  "refs": [
+   155,
+   59,
+   79,
+   311,
+   44
+  ],
+  "alias": "Ocean Pointe|Kailoa St|ʻEwa Beach",
+  "scene": "echo",
+  "home": "Ocean Pointe",
+  "slug": "kailoa-street",
+  "sign": "Kailoa St",
+  "id": 43,
+  "local": true,
+  "lines": [
+   "Picture a thin blue line of sea at the horizon. That’s the distant sea on this Ocean Pointe sign.",
+   "There’s kai at the start and loa at the end. Here it gives you distance, like the space between you and the horizon.",
+   "The city list pairs Kailoa with Kaiʻōpua. A distant sea on one sign, a bank of clouds on the other."
+  ]
+ },
+ {
+  "name": "Kaileonui Street",
+  "key": "Loud-voiced sea",
+  "refs": [
+   155,
+   59,
+   291,
+   73
+  ],
+  "alias": "Ocean Pointe|Kaileonui St|ʻEwa Beach",
+  "scene": "songs",
+  "home": "Ocean Pointe",
+  "slug": "kaileonui-street",
+  "sign": "Kaileonui St",
+  "id": 44,
+  "local": true,
+  "lines": [
+   "Someone turned the sound up on this Ocean Pointe sea. Compare it with the whisper of Kaihawanawana.",
+   "Leo can mean voice and nui can mean big. You can almost hear the size of the waves in this name.",
+   "Kaileonui meets Kaimālie. Imagine standing at a corner with a loud sea on one sign and a calm sea on the other."
+  ]
+ },
+ {
+  "name": "Kai Moana Street",
+  "key": "Wide-open ocean",
+  "refs": [
+   155,
+   59,
+   44,
+   150,
+   49
+  ],
+  "alias": "Ocean Pointe|Kai Moana St|ʻEwa Beach",
+  "scene": "lagoons",
+  "home": "Ocean Pointe",
+  "slug": "kai-moana-street",
+  "sign": "Kai Moana St",
+  "id": 45,
+  "local": true,
+  "lines": [
+   "An Ocean Pointe street with two ocean words in its name. Picture water as far as you can see.",
+   "Take Moana from the end of this street name and carry it into Honolulu. It’s there on Ala Moana Boulevard.",
+   "The city lists an ʻEwa end and a Honolulu end for this street. Even the directions can be place names."
+  ]
+ },
+ {
+  "name": "Laulaunui Street",
+  "key": "A leafy connection",
+  "refs": [
+   155,
+   145,
+   153,
+   2
+  ],
+  "alias": "Laulaunui St|Fort Weaver Rd",
+  "scene": "terrace",
+  "home": "ʻEwa",
+  "slug": "laulaunui-street",
+  "sign": "Laulaunui St",
+  "kind": "A word clue, not a naming history",
+  "id": 46,
+  "local": true,
+  "lines": [
+   "Arline Eaton remembered kalo growing here. Picture the broad leaves of the taro plant as you pass this name.",
+   "Laulaunui is also a Pearl Harbor islet. Its name pictures a big bundle wrapped in leaves. The street’s story may differ.",
+   "This was one name Arline Eaton didn’t choose. She knew something else about it: taro had grown here."
+  ]
+ },
+ {
+  "name": "Hanakahi Street",
+  "key": "A fisherman’s name",
+  "refs": [
+   59,
+   102,
+   41
+  ],
+  "alias": "Hanakahi St|Fort Weaver Rd",
+  "scene": "canoe",
+  "home": "ʻEwa Beach",
+  "slug": "hanakahi-street",
+  "sign": "Hanakahi St",
+  "kind": "A word clue, not a naming history",
+  "id": 47,
+  "local": true,
+  "lines": [
+   "A Puʻuloa story tells of a fisherman named Hanakahi. The street shares his name, though we don’t know why.",
+   "The city list takes Hanakahi from Fort Weaver to Hanaloa and on to North Road. Two signs start with Hana.",
+   "A clue in a local story: a fisherman called Hanakahi, in waters you may know as Pearl Harbor."
+  ]
+ },
+ {
+  "name": "Laulani Village",
+  "key": "A leaf in a name",
+  "refs": [
+   2,
+   148,
+   155
+  ],
+  "alias": "Laulani Village Shopping Center|Laulani",
+  "scene": "flower",
+  "home": "ʻEwa Beach",
+  "slug": "laulani-village",
+  "sign": "Laulani Village",
+  "kind": "A word clue, not a naming history",
+  "id": 48,
+  "local": true,
+  "lines": [
+   "A street in Kalihi shares the name Laulani. “Heavenly leaf” is its reading, a clue rather than a history of these shops.",
+   "Two leafy pictures near home: Laulani echoes a name for a heavenly leaf. Laulaunui brings taro leaves to mind.",
+   "Names travel. The dictionary’s Laulani is a street in Kalihi. The sign near home points to a shopping center."
+  ]
+ },
+ {
+  "name": "Pouhala Station",
+  "key": "A pandanus pillar",
+  "refs": [
+   12,
+   27
+  ],
+  "alias": "Waipahu Transit Center|Skyline|Pouhala|Skyline|train|rail",
+  "voice": {
+   "page": 27,
+   "file": 164,
+   "word": "Pouhala"
+  },
+  "scene": "rail",
+  "home": "Waipahu Transit Center",
+  "slug": "pouhala-station",
+  "sign": "Pouhala",
+  "id": 49,
+  "local": true,
+  "lines": [
+   "At Waipahu Transit Center the station name pictures a post made of pandanus. Imagine a sturdy pillar of wood.",
+   "Pouhala was a fishpond name before it was a rail stop. The name belongs to a marsh as well.",
+   "Look for Pouhala on the rail map. There’s a much quieter place with this name, a marsh where birds find shelter."
+  ]
+ },
+ {
+  "name": "Hālaulani Station",
+  "key": "A chief’s house",
+  "refs": [
+   12,
+   28,
+   8
+  ],
+  "alias": "Leeward Community College|LCC|Skyline|Halaulani|Skyline|train|rail",
+  "voice": {
+   "page": 28,
+   "file": 165,
+   "word": "Hālaulani"
+  },
+  "scene": "bay",
+  "home": "Leeward Community College",
+  "slug": "halaulani-station",
+  "sign": "Halaulani",
+  "id": 50,
+  "local": false,
+  "lines": [
+   "At Leeward Community College, the station name has a royal reading. Picture a chief’s house.",
+   "Here’s a station with a name you might also find in the sky. Hālaulani is the name of a star.",
+   "The campus and the station have different names. On a rail map, Hālaulani is the one paired with Leeward."
+  ]
+ },
+ {
+  "name": "Makalapa Station",
+  "key": "Ridge features",
+  "refs": [
+   12,
+   95,
+   159,
+   41
+  ],
+  "alias": "Joint Base Pearl Harbor Hickam|JBPHH|Skyline|Makalapa|Skyline|train|rail",
+  "voice": {
+   "page": 159,
+   "file": 170,
+   "word": "Makalapa"
+  },
+  "scene": "lookout",
+  "home": "Pearl Harbor–Hickam",
+  "slug": "makalapa-station",
+  "sign": "Makalapa",
+  "id": 51,
+  "local": false,
+  "lines": [
+   "A ridge is a good picture to go with Makalapa, the station name for Joint Base Pearl Harbor–Hickam.",
+   "One long English name and one short Hawaiian one: Joint Base Pearl Harbor–Hickam and Makalapa share a stop.",
+   "Imagine tracing a ridge against the sky. The rail map puts Makalapa by Pearl Harbor, also known as Puʻuloa."
+  ]
+ },
+ {
+  "name": "Lelepaua Station",
+  "key": "A shellfish connection",
+  "refs": [
+   12,
+   32
+  ],
+  "alias": "HNL|Daniel K. Inouye International Airport|Airport|Skyline|Lelepaua|Skyline|train|rail",
+  "voice": {
+   "page": 32,
+   "file": 169,
+   "word": "Lelepaua"
+  },
+  "scene": "sails",
+  "home": "Honolulu Airport",
+  "slug": "lelepaua-station",
+  "sign": "Lelepaua",
+  "id": 52,
+  "local": false,
+  "lines": [
+   "The airport station carries a name with a shellfish story. The shining inside of the shell was useful for fishing.",
+   "Mother-of-pearl from a shellfish helped make lures and hooks. That’s the rail authority’s memory for Lelepaua.",
+   "The big airport code is HNL. The Hawaiian station name to listen for is Lelepaua."
+  ]
+ },
+ {
+  "name": "Pali Momi",
+  "key": "A cliff and a pearl",
+  "refs": [
+   137,
+   128,
+   61
+  ],
+  "alias": "Pearl|Pali Momi Medical Center",
+  "scene": "rock",
+  "home": "Near Pearlridge",
+  "slug": "pali-momi",
+  "sign": "Pali Momi",
+  "kind": "A word clue, not a naming history",
+  "id": 53,
+  "local": false,
+  "lines": [
+   "Two word clues for a medical center. Pali can mean cliff and momi means pearl. The naming story is a separate question.",
+   "A pearl in a name near Pearl Harbor: look at the last word in Pali Momi. It’s momi.",
+   "A tall cliff is one picture for pali. A small pearl is one for momi. Two pictures, side by side on the sign."
+  ]
+ },
+ {
+  "name": "Waipiʻo",
+  "key": "Curved water",
+  "refs": [
+   36,
+   22,
+   37,
+   45
+  ],
+  "alias": "Waipio Gentry|Waipio|Central Oʻahu",
+  "scene": "swirl",
+  "home": "Central Oʻahu",
+  "slug": "waipio",
+  "sign": "Waipio",
+  "id": 54,
+  "local": false,
+  "lines": [
+   "There’s a bend in this water. Look for the Oʻahu place north of Waiawa on a map.",
+   "The curve is in the name, not a road warning. Picture a stream going around a bend.",
+   "Waipiʻo and Waiau both start with wai. Imagine one stream curving and another swirling in a pool."
+  ]
+ },
+ {
+  "name": "Mililani",
+  "key": "Beloved place of chiefs",
+  "refs": [
+   87,
+   61
+  ],
+  "alias": "Mililani Town|Mililani Mauka",
+  "scene": "village",
+  "home": "Central Oʻahu",
+  "slug": "mililani",
+  "sign": "Mililani",
+  "id": 55,
+  "local": false,
+  "lines": [
+   "A royal name for a town in central Oʻahu. The place-name dictionary gives “beloved place of chiefs.”",
+   "The dictionary records a lovely pattern here. Some streets in this town were named for stars.",
+   "Days and nights also gave Mililani streets their names. Imagine a whole calendar on a street map."
+  ]
+ },
+ {
+  "name": "Mākaha",
+  "key": "Fierce",
+  "refs": [
+   90,
+   8,
+   71,
+   155
+  ],
+  "alias": "Makaha Beach|Waianae Coast",
+  "scene": "echo",
+  "home": "Waiʻanae Coast",
+  "slug": "makaha",
+  "sign": "Makaha",
+  "id": 56,
+  "local": false,
+  "lines": [
+   "The name gives you a single strong word: fierce. Picture the instant before a big wave breaks.",
+   "The first a in Mākaha gets a little extra time. The line above it is a kahakō.",
+   "Mākaha gives you “fierce.” Kaimālie back home gives you “calm sea.” Two ends of a very wide range."
+  ]
+ },
+ {
+  "name": "Haleʻiwa",
+  "key": "House of the frigatebird",
+  "refs": [
+   92,
+   93,
+   142,
+   8
+  ],
+  "alias": "North Shore|Haleiwa town",
+  "scene": "home",
+  "home": "North Shore",
+  "slug": "haleiwa",
+  "sign": "Haleiwa",
+  "id": 57,
+  "local": false,
+  "lines": [
+   "Hale is a house. An ʻiwa is a long-winged seabird. Put them together and you have this North Shore town.",
+   "Picture the silhouette of a frigatebird over a roof. There’s a house and a bird in Haleʻiwa.",
+   "A plain sign may say Haleiwa. The ʻokina in Haleʻiwa shows you where the word for the bird begins."
+  ]
+ },
+ {
+  "name": "Waimea Bay",
+  "key": "Reddish water",
+  "refs": [
+   97,
+   33,
+   22,
+   155
+  ],
+  "alias": "Waimea|North Shore",
+  "scene": "redshore",
+  "home": "North Shore",
+  "slug": "waimea-bay",
+  "sign": "Waimea Bay",
+  "id": 58,
+  "local": false,
+  "lines": [
+   "Waimea can picture water tinged red by soil. The water word wai is the same one that starts Waipahu.",
+   "Reddish water on the North Shore and red sand at Oneʻula. Two different ways to put color on a map.",
+   "The English word Bay comes after Waimea. The water is already in the Hawaiian name, right at the front."
+  ]
+ },
+ {
+  "name": "Waimānalo",
+  "key": "Drinkable water",
+  "refs": [
+   89,
+   8,
+   45
+  ],
+  "alias": "Waimanalo Beach|Windward",
+  "scene": "cove",
+  "home": "Windward Oʻahu",
+  "slug": "waimanalo",
+  "sign": "Waimanalo",
+  "id": 59,
+  "local": false,
+  "lines": [
+   "The name is read as “drinkable water.” That describes the word, not the safety of any water you find there.",
+   "The map can surprise you. Waimānalo is a name found in more than one part of Oʻahu.",
+   "In Waimānalo the long vowel comes after the m. The first three letters give you wai, water."
+  ]
+ },
+ {
+  "name": "Puʻu o Kapolei",
+  "key": "Hill of beloved Kapo",
+  "refs": [
+   19,
+   22,
+   20,
+   78
+  ],
+  "alias": "Puuokapolei|Fort Barrette|Kapolei Regional Park|Kapolei hill|Kapolei",
+  "scene": "sunset",
+  "home": "Kapolei",
+  "slug": "puu-o-kapolei",
+  "sign": "Puu o Kapolei",
+  "id": 60,
+  "local": true,
+  "lines": [
+   "This hill by Kapolei Regional Park gave the town its name. Puʻu is the little word for hill.",
+   "In one account, people watched the sunset from this hill to follow the changing seasons.",
+   "Puʻu o Kapolei and Puʻu Makakilo. Just the first word is enough to picture two hills in West Oʻahu."
+  ]
+ },
+ {
+  "name": "Kaiheʻenalu Street",
+  "key": "A sea for surfing",
+  "refs": [
+   155,
+   59,
+   313,
+   9,
+   224,
+   311
+  ],
+  "scene": "echo",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "kaiheenalu-street",
+  "sign": "Kaiheenalu St",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 61,
+  "local": true,
+  "lines": [
+   "A whole ride on a surfboard fits into the end of this street name. Heʻe nalu means to surf.",
+   "Nalu is a wave. Arline Eaton’s neighborhood list gives this sea to the surfers.",
+   "The city pairs Kaiheʻenalu with Kaiʻōpua. Imagine a surfer looking out at a bank of clouds."
+  ]
+ },
+ {
+  "name": "Kaiʻōpua Street",
+  "key": "Clouds on the horizon",
+  "refs": [
+   155,
+   59,
+   311,
+   44
+  ],
+  "scene": "clouds",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "kaiopua-street",
+  "sign": "Kaiopua St",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 62,
+  "local": true,
+  "lines": [
+   "ʻŌpua can be the puffy clouds banked up at the horizon. This name gives you the sea beneath them, too.",
+   "Here’s a street to remember on a cloudy day. Kai is the sea. The ʻōpua are the clouds out at the edge of it.",
+   "Kailoa meets Kaiʻōpua. The first name takes your eyes into the distance. The next gives you clouds to look at."
+  ]
+ },
+ {
+  "name": "Kaihanupa Street",
+  "key": "Choppy sea",
+  "refs": [
+   155,
+   59,
+   44
+  ],
+  "scene": "songs",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "kaihanupa-street",
+  "sign": "Kaihanupa St",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 63,
+  "local": true,
+  "lines": [
+   "The city’s list puts a choppy sea between a bank of clouds and a calm sea: Kaiʻōpua, Kaihanupa, Kaimālie.",
+   "For this name picture the little peaks that spring up all over the water when the wind picks up.",
+   "Kaihanupa and Kaimālie are neighbors. Two signs starting with kai can give you entirely different water."
+  ]
+ },
+ {
+  "name": "Kaikauhaʻa Street",
+  "key": "Dancing sea",
+  "refs": [
+   155,
+   59,
+   44
+  ],
+  "scene": "swirl",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "kaikauhaa-street",
+  "sign": "Kaikauhaa St",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 64,
+  "local": true,
+  "lines": [
+   "Imagine sunlight skipping from wave to wave. Arline Eaton’s list gives this street a sea that dances.",
+   "The city puts Kaikauhaʻa between Kaimālie and Kaiʻōpua. A dancing sea, a calm sea and a cloudy horizon.",
+   "Kaimele has the music. Kaikauhaʻa has the dance. Both street names start with kai, the sea."
+  ]
+ },
+ {
+  "name": "Kaiʻoheʻe Street",
+  "key": "Octopus fishing",
+  "refs": [
+   155,
+   59,
+   312,
+   313
+  ],
+  "scene": "rock",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "kaiohee-street",
+  "sign": "Kaiohee St",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 65,
+  "local": true,
+  "lines": [
+   "An octopus hides at the end of this street name. Heʻe is the word for it here.",
+   "This street runs past several other sea names. Kai Moana is the wide ocean. Kaiʻoheʻe is for finding an octopus.",
+   "Heʻe in this name is an octopus. In heʻe nalu it’s part of the word for surfing. The rest of the sign matters."
+  ]
+ },
+ {
+  "name": "Kaipuhinehu Street",
+  "key": "A sea of anchovies",
+  "refs": [
+   155,
+   59,
+   44
+  ],
+  "scene": "fish",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "kaipuhinehu-street",
+  "sign": "Kaipuhinehu St",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 66,
+  "local": true,
+  "lines": [
+   "Arline Eaton’s list pictures the sea blowing little anchovies in. A whole school of fish on one sign.",
+   "The city puts Kaipuhinehu by Kaiʻoheʻe. An anchovy on one sign, an octopus on the other.",
+   "A tiny fish gets a long street name. The first three letters tell you where to look for it: kai, the sea."
+  ]
+ },
+ {
+  "name": "Kaiko Street",
+  "key": "A strong current",
+  "refs": [
+   155,
+   59,
+   44
+  ],
+  "scene": "swirl",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "kaiko-street",
+  "sign": "Kaiko St",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 67,
+  "local": true,
+  "lines": [
+   "Short name, powerful water. Arline Eaton’s list gives Kaiko a sea with a strong current.",
+   "Kaiko meets Kaikoʻele. Picture a current on one sign and a canoe bumping coral on the other.",
+   "The whole word kai fits inside this five-letter name. This time the water is moving with real force."
+  ]
+ },
+ {
+  "name": "Kaikoʻele Street",
+  "key": "A thump against coral",
+  "refs": [
+   155,
+   59,
+   9
+  ],
+  "scene": "canoe",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "kaikoele-street",
+  "sign": "Kaikoele St",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 68,
+  "local": true,
+  "lines": [
+   "This sea makes a very particular sound. Imagine the bottom of a canoe bumping against coral.",
+   "Waʻa means canoe. Picture one just brushing the coral. That little thump is the sound in this name.",
+   "Two noisy corners: the city lists Kaikoʻele at Kaileonui. A thumping sea meets a loud-voiced one."
+  ]
+ },
+ {
+  "name": "Kaiʻoli Street",
+  "key": "Joyous sea",
+  "refs": [
+   155,
+   59,
+   315,
+   44
+  ],
+  "scene": "lagoons",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "kaioli-street",
+  "sign": "Kaioli St",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 69,
+  "local": true,
+  "lines": [
+   "Kai gives you the sea and ʻoli can mean joy. A happy picture for the first morning of a new year.",
+   "Between Kapolei Parkway and Kaipalaoa you can follow a stretch of Kaiʻoli, the joyous sea.",
+   "One sign gives the sea a feeling. At the corner with Kaipalaoa, the next one gives it a whale."
+  ]
+ },
+ {
+  "name": "Kaipalaoa Street",
+  "key": "A sea for sperm whales",
+  "refs": [
+   155,
+   59,
+   316,
+   44
+  ],
+  "scene": "sails",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "kaipalaoa-street",
+  "sign": "Kaipalaoa St",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 70,
+  "local": true,
+  "lines": [
+   "Palaoa can mean sperm whale. A creature that big fits into the name of a neighborhood street.",
+   "The city links Kaipalaoa with Keoneʻula Boulevard. One name brings a whale to mind. The other brings red sand.",
+   "From the little anchovies of Kaipuhinehu to the sperm whale of Kaipalaoa, the sea names come in all sizes."
+  ]
+ },
+ {
+  "name": "Kai Kala Street",
+  "key": "A fish called kala",
+  "refs": [
+   155,
+   59,
+   268,
+   44
+  ],
+  "scene": "fish",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "kai-kala-street",
+  "sign": "Kai Kala St",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 71,
+  "local": true,
+  "lines": [
+   "Kala can be a unicornfish. This is one of the streets Arline Eaton connected with life in the sea.",
+   "Kai Kala runs from Kaiʻoheʻe. Put those two signs together and you have a fish and an octopus.",
+   "The space after Kai makes the sea easy to spot. Kala names the fish in this neighborhood reading."
+  ]
+ },
+ {
+  "name": "Kai Weke",
+  "key": "The sea and goatfish",
+  "refs": [
+   155,
+   272,
+   262,
+   59,
+   270
+  ],
+  "scene": "mullet",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|Kai Weke St|Kai Weke Place|Kai Weke Street|ʻEwa Beach",
+  "slug": "kai-weke",
+  "sign": "Kai Weke",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 72,
+  "local": true,
+  "lines": [
+   "Weke is a name for goatfish. Think of a few fish moving together over a reef.",
+   "A young weke is called an ʻoama. Look for the young fish’s name on Oama Street in ʻEwa Beach.",
+   "Ocean Pointe has a whole family of sea names. Weke brings a goatfish to mind, uhu a parrotfish."
+  ]
+ },
+ {
+  "name": "Kai Uhu",
+  "key": "A sea of parrotfish",
+  "refs": [
+   155,
+   270,
+   272,
+   44
+  ],
+  "scene": "fish",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|Kai Uhu St|Kai Uhu Place|Kai Uhu Street|ʻEwa Beach",
+  "slug": "kai-uhu",
+  "sign": "Kai Uhu",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 73,
+  "local": true,
+  "lines": [
+   "The short word uhu is a name for parrotfish. Here it follows kai, the sea.",
+   "Uhu and weke are two of the fish in Arline Eaton’s list. Imagine a parrotfish passing a goatfish.",
+   "On a sign full of Hawaiian vowels you can spot this fish by its matching ends. Uhu starts and ends with u."
+  ]
+ },
+ {
+  "name": "Kai Wana",
+  "key": "The sea and urchins",
+  "refs": [
+   155,
+   271,
+   44,
+   270
+  ],
+  "scene": "rock",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|Kai Wana St|Kai Wana Place|Kai Wana Street|ʻEwa Beach",
+  "slug": "kai-wana",
+  "sign": "Kai Wana",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 74,
+  "local": true,
+  "lines": [
+   "This name looks under the water. Wana can mean a sea urchin.",
+   "A little picture for Kai Wana: a sea urchin tucked down among rocks, its spines reaching up.",
+   "Not every sea name is a fish. In Kai Uhu it’s a parrotfish. In Kai Wana it’s a sea urchin."
+  ]
+ },
+ {
+  "name": "Kai ʻAnae",
+  "key": "Mullet in the sea",
+  "refs": [
+   155,
+   222,
+   86,
+   44,
+   45
+  ],
+  "scene": "mullet",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|Kai Anae St|Kai Anae Place|Kai Anae Street|ʻEwa Beach",
+  "slug": "kai-anae",
+  "sign": "Kai Anae",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 75,
+  "local": true,
+  "lines": [
+   "ʻAnae is a full-grown mullet. In this Ocean Pointe name, it follows kai, the sea.",
+   "Change the first letter of Kai ʻAnae and close the space. You get another Oʻahu name: Waiʻanae.",
+   "Two ways to picture one fish: the sea of Kai ʻAnae and the water of Waiʻanae. Both names have a mullet."
+  ]
+ },
+ {
+  "name": "Kai ʻŌʻio",
+  "key": "The sea and bonefish",
+  "refs": [
+   155,
+   273,
+   44,
+   8,
+   222
+  ],
+  "scene": "fish",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|Kai Oio St|Kai Oio Place|Kai Oio Street|ʻEwa Beach",
+  "slug": "kai-oio",
+  "sign": "Kai Oio",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 76,
+  "local": true,
+  "lines": [
+   "The fish in this name is an ʻōʻio, a bonefish. Notice the two little breaks in that short word.",
+   "At the end of the name is a bonefish. A pua ʻōʻio is a little one, about a finger long.",
+   "Look at Kai ʻŌʻio and Kai ʻAnae. They start with the same sea. What changes is the fish: bonefish or mullet."
+  ]
+ },
+ {
+  "name": "Ke ʻĀina Kai",
+  "key": "Land by the sea",
+  "refs": [
+   155,
+   328,
+   44,
+   9
+  ],
+  "scene": "home",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "ke-aina-kai",
+  "sign": "Ke Aina Kai",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 77,
+  "local": true,
+  "lines": [
+   "A neighborhood with a shoreline in its name. ʻĀina is land and kai is the sea.",
+   "Keoneʻula Boulevard is one of the roads Arline Eaton listed here. Imagine the red sand at the edge of the land.",
+   "Two neighborhood names end with Kai. Ke ʻĀina Kai is land by the sea. Ke Noho Kai is about living beside it."
+  ]
+ },
+ {
+  "name": "Ke Noho Kai",
+  "key": "Living by the sea",
+  "refs": [
+   155,
+   44
+  ],
+  "scene": "village",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "ke-noho-kai",
+  "sign": "Ke Noho Kai",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 78,
+  "local": true,
+  "lines": [
+   "Arline Eaton gave this neighborhood a name about living by the sea. Look for kai at the end this time.",
+   "In the naming list, the joyous sea of Kaiʻoli and the whale of Kaipalaoa both belong to Ke Noho Kai.",
+   "In Ke Noho Kai, the sea comes last. In Kaiko, the sea comes first. Either way, it’s kai."
+  ]
+ },
+ {
+  "name": "Keʻalohi Kai",
+  "key": "Bright, sparkling sea",
+  "refs": [
+   155,
+   44
+  ],
+  "scene": "calm",
+  "home": "Ocean Pointe",
+  "alias": "Ocean Pointe|ʻEwa Beach",
+  "slug": "kealohi-kai",
+  "sign": "Kealohi Kai",
+  "kind": "From Arline Eaton’s naming list",
+  "id": 79,
+  "local": true,
+  "lines": [
+   "Think of a trail of sunlight across the water. That’s the picture behind this Ocean Pointe neighborhood name.",
+   "Arline Eaton put a parade of sea creatures under this neighborhood name: goatfish, parrotfish, urchins and more.",
+   "Under the name for a sparkling sea you’ll even find a song. Kaimele is one of the names on Eaton’s list."
+  ]
+ },
+ {
+  "name": "Aekai Place",
+  "key": "Where sea meets land",
+  "refs": [
+   59,
+   259,
+   44
+  ],
+  "scene": "tideline",
+  "home": "ʻEwa Beach",
+  "alias": "ʻEwa Beach",
+  "slug": "aekai-place",
+  "sign": "Aekai Pl",
+  "kind": "A word clue, not a naming history",
+  "id": 80,
+  "local": true,
+  "lines": [
+   "Off Fort Weaver, the city lists Aekai Place. An older dictionary gives aekai as the place where sea meets land.",
+   "Picture the white line of breaking surf. That’s an old dictionary image for aekai, a clue rather than a naming story.",
+   "For a tiny street off Fort Weaver, you get quite a view in a word: the strip where the waves meet the shore."
+  ]
+ },
+ {
+  "name": "Hapalua Street",
+  "key": "Half of something",
+  "refs": [
+   59,
+   260
+  ],
+  "scene": "road",
+  "home": "ʻEwa Beach",
+  "alias": "ʻEwa Beach",
+  "slug": "hapalua-street",
+  "sign": "Hapalua St",
+  "kind": "A word clue, not a naming history",
+  "id": 81,
+  "local": true,
+  "lines": [
+   "This street connects Fort Weaver and ʻEwa Beach Road. Hapalua can mean half, as in half an orange.",
+   "There’s a coin hiding in plain sight. Hapalua can mean a half dollar as well as half of something.",
+   "Hapalua can even tell time. In hapalua hola ʻelua it’s the half in half past two. That’s a word clue for this street."
+  ]
+ },
+ {
+  "name": "Pupu Street",
+  "key": "A shell clue",
+  "refs": [
+   59,
+   261,
+   8,
+   102
+  ],
+  "scene": "rock",
+  "home": "ʻEwa Beach",
+  "alias": "ʻEwa Beach",
+  "slug": "pupu-street",
+  "sign": "Pupu St",
+  "kind": "A word clue, not a naming history",
+  "id": 82,
+  "local": true,
+  "lines": [
+   "Off Pāpipi Road you can find Pupu Street. One word that fits those letters is pūpū, a shell.",
+   "The city lists Pupu Place off Pupu Street. For a picture of the word pūpū, imagine two little shells side by side.",
+   "A lei pūpū is a shell lei. The plain letters in Pupu are a reminder of that word, not proof of the name’s origin."
+  ]
+ },
+ {
+  "name": "Oama Street",
+  "key": "A young goatfish",
+  "refs": [
+   59,
+   262,
+   272,
+   155,
+   8
+  ],
+  "scene": "fish",
+  "home": "ʻEwa Beach",
+  "alias": "ʻEwa Beach",
+  "slug": "oama-street",
+  "sign": "Oama St",
+  "kind": "A word clue, not a naming history",
+  "id": 83,
+  "local": true,
+  "lines": [
+   "An ʻoama is a young goatfish. That’s a word you can spot in the city’s plain spelling, Oama.",
+   "The word for a young weke turns up twice off Aikanaka Road. The city lists both Oama Place and Oama Street.",
+   "A small fish today, a bigger one later. ʻOama is the young fish; weke is the one in Ocean Pointe’s Kai Weke."
+  ]
+ },
+ {
+  "name": "Aama Place",
+  "key": "A black shore crab",
+  "refs": [
+   59,
+   263,
+   8
+  ],
+  "scene": "rock",
+  "home": "ʻEwa Beach",
+  "alias": "ʻEwa Beach",
+  "slug": "aama-place",
+  "sign": "Aama Pl",
+  "kind": "A word clue, not a naming history",
+  "id": 84,
+  "local": true,
+  "lines": [
+   "A little street off North Road shares its letters with ʻaʻama, a black crab that scurries over shore rocks.",
+   "In the word ʻaʻama there’s a little catch before each of the first two a’s. A plain street list shows just Aama.",
+   "Picture a dark crab racing over wet rocks. It’s a way to remember ʻaʻama, not a claim about who named the street."
+  ]
+ },
+ {
+  "name": "Hahanui Street",
+  "key": "Two ends of a street",
+  "refs": [
+   59,
+   46,
+   47,
+   44
+  ],
+  "scene": "bend",
+  "home": "ʻEwa Beach",
+  "alias": "mauka|makai|uplands|ʻEwa Beach",
+  "slug": "hahanui-street",
+  "sign": "Hahanui St",
+  "kind": "A direction, not a translation",
+  "id": 85,
+  "local": true,
+  "lines": [
+   "In the city’s street list, the two ends of Hahanui are called Mauka End and Makai End. Uplands and sea.",
+   "Kai means sea. The makai end points that way. It’s a direction for Hahanui, not a translation of its name."
+  ]
+ },
+ {
+  "name": "Hoohilu Street",
+  "key": "The ʻEwa end",
+  "refs": [
+   59,
+   40,
+   39,
+   46,
+   47
+  ],
+  "scene": "road",
+  "home": "ʻEwa Beach",
+  "alias": "Hnl|Ewa End|ʻEwa Beach",
+  "slug": "hoohilu-street",
+  "sign": "Hoohilu St",
+  "kind": "A direction, not a translation",
+  "id": 86,
+  "local": true,
+  "lines": [
+   "The city lists an ʻEwa end and a Honolulu end for this street. On the list, Honolulu fits into three letters: Hnl.",
+   "On Hoohilu, one end points toward town. On Hahanui, the ends are named for the uplands and the sea."
+  ]
+ },
+ {
+  "name": "Puʻuloa Road",
+  "key": "A hill across the harbor",
+  "refs": [
+   155,
+   41,
+   78,
+   79
+  ],
+  "scene": "hill",
+  "home": "Near the airport",
+  "alias": "Mapunapuna|Puuloa Rd|Puuloa Road|Pearl Harbor",
+  "slug": "puuloa-road",
+  "sign": "Puuloa Rd",
+  "id": 87,
+  "local": false,
+  "lines": [
+   "Arline Eaton pointed to this road near the airport when explaining how far the old name Puʻuloa reached.",
+   "You can find the long hill of Puʻuloa on a road near the airport and on a beach park back in ʻEwa."
+  ]
+ },
+ {
+  "name": "Mokuʻumeʻume",
+  "key": "The name of Ford Island",
+  "refs": [
+   234,
+   235,
+   117
+  ],
+  "scene": "island",
+  "home": "Pearl Harbor",
+  "alias": "Ford Island|Poka ʻAilana",
+  "slug": "mokuumeume",
+  "sign": "Mokuumeume",
+  "id": 88,
+  "local": false,
+  "lines": [
+   "An older name for Ford Island. This time moku is an island, sitting in the waters of Pearl Harbor.",
+   "An old account tells of water brought to the island to grow melons. Imagine that patch of green in the harbor."
+  ]
+ },
+ {
+  "name": "Mānana",
+  "key": "One name, two shores",
+  "refs": [
+   182,
+   8
+  ],
+  "scene": "streams",
+  "home": "Pearl City",
+  "alias": "Rabbit Island|Pearl City",
+  "slug": "manana",
+  "sign": "Manana",
+  "id": 89,
+  "local": false,
+  "lines": [
+   "In Pearl City this is the name of a stream and a school. The offshore island called Rabbit Island shares it.",
+   "The line over the first a matters in Mānana. The name turns up both in Pearl City and out at Rabbit Island."
+  ]
+ },
+ {
+  "name": "Moanalua",
+  "key": "A rest on the road",
+  "refs": [
+   183,
+   153
+  ],
+  "scene": "terrace",
+  "home": "Toward town",
+  "alias": "Fort Shafter",
+  "slug": "moanalua",
+  "sign": "Moanalua",
+  "id": 90,
+  "local": false,
+  "lines": [
+   "Imagine walking from ʻEwa into Honolulu. One story says travelers rested beside taro patches here.",
+   "Two camps by taro patches give Moanalua its name in one account. There’s also a stream bearing the name."
+  ]
+ },
+ {
+  "name": "Kalihi",
+  "key": "A prince and a place",
+  "refs": [
+   184
+  ],
+  "scene": "village",
+  "home": "Honolulu",
+  "alias": "Kamehameha V|Prince Lot",
+  "slug": "kalihi",
+  "sign": "Kalihi",
+  "id": 91,
+  "local": false,
+  "lines": [
+   "A place-name account credits Prince Lot with naming Kalihi in 1856. He later became King Kamehameha V.",
+   "The name Kalihi goes from land to water. A valley, a street and a stream all share it."
+  ]
+ },
+ {
+  "name": "Nuʻuanu Avenue",
+  "key": "Cool height",
+  "refs": [
+   185,
+   137
+  ],
+  "scene": "lookout",
+  "home": "Honolulu",
+  "alias": "Pali|Pali Lookout",
+  "slug": "nuuanu-avenue",
+  "sign": "Nuuanu Ave",
+  "id": 92,
+  "local": false,
+  "lines": [
+   "The avenue got its official name in 1850. Think of the cooler air you might feel as you go uphill.",
+   "Look for Nuʻuanu Pali on a map. Nuʻuanu gives you a cool height. Pali gives you the cliff."
+  ]
+ },
+ {
+  "name": "Iwilei Road",
+  "key": "A collarbone",
+  "refs": [
+   186
+  ],
+  "scene": "promenade",
+  "home": "Honolulu",
+  "alias": "pineapple",
+  "slug": "iwilei-road",
+  "sign": "Iwilei Rd",
+  "id": 93,
+  "local": false,
+  "lines": [
+   "A surprise in a street name: iwilei can mean a collarbone. There’s another reading, a unit of measure.",
+   "The place-name dictionary locates Iwilei Road near the old pineapple cannery. A landmark for a word with two readings."
+  ]
+ },
+ {
+  "name": "Kewalo Basin",
+  "key": "A call and its echo",
+  "refs": [
+   188,
+   40
+  ],
+  "scene": "sails",
+  "home": "Honolulu",
+  "alias": "Point Panic",
+  "slug": "kewalo-basin",
+  "sign": "Kewalo Basin",
+  "id": 94,
+  "local": false,
+  "lines": [
+   "The name is read as “the calling,” like an echo. Picture a voice carrying across the harbor.",
+   "Two surf spots give you your bearings: Point Panic on the ʻEwa side, Kewalo on the Diamond Head side."
+  ]
+ },
+ {
+  "name": "Kapiʻolani Park",
+  "key": "A queen’s rainbow",
+  "refs": [
+   189,
+   305
+  ],
+  "scene": "lei",
+  "home": "Waikīkī",
+  "alias": "Waikiki|Queen Kapiolani|Lei Day|Kapiolani Boulevard",
+  "slug": "kapiolani-park",
+  "sign": "Kapiolani Park",
+  "id": 95,
+  "local": false,
+  "lines": [
+   "The park honors Queen Kapiʻolani. Her name pictures the arch of heaven, a rainbow.",
+   "Lei Day falls on May 1. This park, a setting for Honolulu’s celebration, shares the queen’s name with a boulevard."
+  ]
+ },
+ {
+  "name": "Kamehameha Highway",
+  "key": "A king’s name",
+  "refs": [
+   190,
+   306
+  ],
+  "scene": "road",
+  "home": "Around Oʻahu",
+  "alias": "Kam Highway|Kamehameha Hwy|Kam Hwy|King Kamehameha",
+  "slug": "kamehameha-highway",
+  "sign": "Kamehameha Hwy",
+  "id": 96,
+  "local": false,
+  "lines": [
+   "The highway honors King Kamehameha I. One translation of his name is “the lonely one.”",
+   "On June 11 Hawaiʻi honors Kamehameha I. The highway is one place you can read his name any day of the year."
+  ]
+ },
+ {
+  "name": "Liliʻuokalani Avenue",
+  "key": "Hawaiʻi’s last queen",
+  "refs": [
+   191,
+   8
+  ],
+  "scene": "flower",
+  "home": "Honolulu",
+  "alias": "Queen Liliuokalani",
+  "slug": "liliuokalani-avenue",
+  "sign": "Liliuokalani Ave",
+  "id": 97,
+  "local": false,
+  "lines": [
+   "The avenue carries the name of Queen Liliʻuokalani, Hawaiʻi’s last queen. The name belongs to gardens as well.",
+   "On a plain Liliuokalani sign, look between the second i and the u. That’s where the ʻokina belongs."
+  ]
+ },
+ {
+  "name": "Mānoa",
+  "key": "Vast",
+  "refs": [
+   192
+  ],
+  "scene": "streams",
+  "home": "Honolulu",
+  "alias": "UH Manoa|University of Hawaii",
+  "slug": "manoa",
+  "sign": "Manoa",
+  "id": 98,
+  "local": false,
+  "lines": [
+   "A short word for a big valley. Mānoa means vast. You can also find the name on a stream and waterfall.",
+   "The Mānoa campus of the University of Hawaiʻi stands on an old lava flow that covered part of the valley floor."
+  ]
+ },
+ {
+  "name": "Kaimukī",
+  "key": "An oven for ti roots",
+  "refs": [
+   193,
+   8
+  ],
+  "scene": "hill",
+  "home": "Honolulu",
+  "alias": "Honolulu",
+  "slug": "kaimuki",
+  "sign": "Kaimuki",
+  "id": 99,
+  "local": false,
+  "lines": [
+   "The dictionary’s reading is a ti oven. In one story the Menehune cooked ti roots in ovens here.",
+   "The last vowel in Kaimukī has a line over it. The place with the ti oven in its name also has a small volcanic crater."
+  ]
+ },
+ {
+  "name": "Kāhala Avenue",
+  "key": "An amberjack",
+  "refs": [
+   194,
+   8
+  ],
+  "scene": "fish",
+  "home": "Honolulu",
+  "alias": "Honolulu",
+  "slug": "kahala-avenue",
+  "sign": "Kahala Ave",
+  "id": 100,
+  "local": false,
+  "lines": [
+   "The fish called kāhala is an amberjack. You can find its name on a Honolulu avenue far above the reef.",
+   "There’s a long ā near the start of Kāhala. Listen for the fish name in both the neighborhood and the avenue."
+  ]
+ },
+ {
+  "name": "Waiʻalae Avenue",
+  "key": "A waterbird and a spring",
+  "refs": [
+   195,
+   45
+  ],
+  "scene": "spring",
+  "home": "Honolulu",
+  "alias": "Waialae Ave",
+  "slug": "waialae-avenue",
+  "sign": "Waialae Ave",
+  "id": 101,
+  "local": false,
+  "lines": [
+   "The name is read as “mudhen water.” A spring is said to have given the Honolulu area its name.",
+   "Right at the front of Waiʻalae is wai. Here a waterbird, the mudhen, goes with the water."
+  ]
+ },
+ {
+  "name": "ʻĀina Haina",
+  "key": "Land of Hind",
+  "refs": [
+   196,
+   328,
+   9
+  ],
+  "scene": "pasture",
+  "home": "East Honolulu",
+  "alias": "Wailupe Valley",
+  "slug": "aina-haina",
+  "sign": "Aina Haina",
+  "id": 102,
+  "local": false,
+  "lines": [
+   "The name honors Robert Hind, who operated a dairy here. ʻĀina is land, and Haina is how Hind was rendered in Hawaiian.",
+   "The first subdivision took its name in 1947. A dairy farmer’s name became part of the name for the whole valley."
+  ]
+ },
+ {
+  "name": "Hanauma Bay",
+  "key": "A curve in the coast",
+  "refs": [
+   198
+  ],
+  "scene": "cove",
+  "home": "East Honolulu",
+  "alias": "Hanauma Bay Nature Preserve",
+  "slug": "hanauma-bay",
+  "sign": "Hanauma Bay",
+  "id": 103,
+  "local": false,
+  "lines": [
+   "Curved bay is one reading. Another, much less expected one in the same dictionary, is hand-wrestling bay.",
+   "The bay became a marine life conservation district in 1967. Picture the curve of the coast around the fish."
+  ]
+ },
+ {
+  "name": "Makapuʻu Point",
+  "key": "Two ways to picture it",
+  "refs": [
+   199,
+   78
+  ],
+  "scene": "point",
+  "home": "East Oʻahu",
+  "alias": "Makapuu Beach|Makapuu Lighthouse",
+  "slug": "makapuu-point",
+  "sign": "Makapuu Point",
+  "id": 104,
+  "local": false,
+  "lines": [
+   "The place-name dictionary offers two very different pictures: the beginning of a hill or a bulging eye.",
+   "You can find Makapuʻu on a point in East Oʻahu and on an avenue in Kaimukī. Puʻu can mean hill."
+  ]
+ },
+ {
+  "name": "Kailua",
+  "key": "Two seas",
+  "refs": [
+   200,
+   44,
+   258
+  ],
+  "scene": "lagoons",
+  "home": "Windward Oʻahu",
+  "alias": "Kailua Bay",
+  "slug": "kailua",
+  "sign": "Kailua",
+  "id": 105,
+  "local": false,
+  "lines": [
+   "One reading gives you two seas. Kai is right at the beginning, just as it is on the streets in Ocean Pointe.",
+   "Two seas in Kailua. Two islands in Mokulua. The little ending lua makes a pair out of each."
+  ]
+ },
+ {
+  "name": "Mokulua",
+  "key": "Two islands",
+  "refs": [
+   258,
+   117,
+   200
+  ],
+  "scene": "island",
+  "home": "Off Lanikai",
+  "alias": "Lanikai",
+  "slug": "mokulua",
+  "sign": "Mokulua",
+  "id": 106,
+  "local": false,
+  "lines": [
+   "Moku means island here. The name tells you exactly what to look for off Lanikai: two little islands.",
+   "Put Mokulua next to Kailua. The first has two islands in its name. The second has two seas."
+  ]
+ },
+ {
+  "name": "Maunawili",
+  "key": "Twisted mountain",
+  "refs": [
+   202,
+   9
+  ],
+  "scene": "lookout",
+  "home": "Windward Oʻahu",
+  "alias": "Luna",
+  "slug": "maunawili",
+  "sign": "Maunawili",
+  "id": 107,
+  "local": false,
+  "lines": [
+   "Mauna is mountain. Imagine a mountain ridge turning and twisting as it runs above a valley.",
+   "A valley and a stream share this name. The dictionary also notes a group of Maunawili streets starting with Luna."
+  ]
+ },
+ {
+  "name": "Kawainui Marsh",
+  "key": "A great flow of fresh water",
+  "refs": [
+   203,
+   45,
+   73
+  ],
+  "scene": "streams",
+  "home": "Kailua",
+  "alias": "Kawainui",
+  "slug": "kawainui-marsh",
+  "sign": "Kawainui Marsh",
+  "id": 108,
+  "local": false,
+  "lines": [
+   "Two familiar words inside Kawainui: wai, fresh water, and nui, big. They fit a very large marsh.",
+   "A basin can catch more than a little rain. Kawainui takes floodwater from streams including Maunawili."
+  ]
+ },
+ {
+  "name": "Kualoa",
+  "key": "Long back",
+  "refs": [
+   211,
+   79,
+   9
+  ],
+  "scene": "canoe",
+  "home": "Windward Oʻahu",
+  "alias": "Kualoa Beach Park",
+  "slug": "kualoa",
+  "sign": "Kualoa",
+  "id": 109,
+  "local": false,
+  "lines": [
+   "Picture a long back stretching along the land. There’s loa, long, at the end of the name.",
+   "An old account tells how people on passing canoes lowered their masts out of respect when a chief was here."
+  ]
+ },
+ {
+  "name": "Kaʻaʻawa",
+  "key": "A wrasse",
+  "refs": [
+   206,
+   8
+  ],
+  "scene": "fish",
+  "home": "Windward Oʻahu",
+  "alias": "Kaaawa Beach",
+  "slug": "kaaawa",
+  "sign": "Kaaawa",
+  "id": 110,
+  "local": false,
+  "lines": [
+   "Three a’s in a row with two little catches. Kaʻaʻawa has a fish in its name, a wrasse.",
+   "A point, a stream and a village all share this name. On a plain map the first three a’s can run together: Kaaawa."
+  ]
+ },
+ {
+  "name": "Hauʻula",
+  "key": "A red hau tree",
+  "refs": [
+   210,
+   76,
+   155
+  ],
+  "scene": "tree",
+  "home": "Windward Oʻahu",
+  "alias": "Hauula Beach",
+  "slug": "hauula",
+  "sign": "Hauula",
+  "id": 111,
+  "local": false,
+  "lines": [
+   "The end of the name gives you the color. It’s the same ʻula that makes the sand red in Oneʻula.",
+   "A stream, a village and a beach park all share Hauʻula. Look for the same red ending on Keoneʻula."
+  ]
+ },
+ {
+  "name": "Lāʻie",
+  "key": "A vine leaf",
+  "refs": [
+   208,
+   8
+  ],
+  "scene": "flower",
+  "home": "Windward Oʻahu",
+  "alias": "Laie Bay",
+  "slug": "laie",
+  "sign": "Laie",
+  "id": 112,
+  "local": false,
+  "lines": [
+   "One little leaf in a town name. Lāʻie is a shortened way of naming the leaf of the ʻie vine.",
+   "A bay and a town share Lāʻie. The long ā comes just before the little catch marked by the ʻokina."
+  ]
+ },
+ {
+  "name": "Pūpūkea",
+  "key": "White shell",
+  "refs": [
+   217,
+   261,
+   59
+  ],
+  "scene": "rock",
+  "home": "North Shore",
+  "alias": "Pupukea Beach Park",
+  "slug": "pupukea",
+  "sign": "Pupukea",
+  "id": 113,
+  "local": false,
+  "lines": [
+   "The shell word from Pupu Street near home is here, too. This time the picture is a white shell.",
+   "Two long ū sounds at the beginning of Pūpūkea. Picture two white shells, one for each sound."
+  ]
+ },
+ {
+  "name": "ʻEhukai Beach Park",
+  "key": "Sea spray",
+  "refs": [
+   219,
+   44
+  ],
+  "scene": "echo",
+  "home": "North Shore",
+  "alias": "Banzai Pipeline|Pipeline",
+  "slug": "ehukai-beach-park",
+  "sign": "Ehukai Beach Park",
+  "id": 114,
+  "local": false,
+  "lines": [
+   "At the park with access to the surf break called Pipeline, the Hawaiian name gives you the spray above the waves.",
+   "This time kai comes at the end. Think of the little drops that hang in the air after a wave breaks."
+  ]
+ },
+ {
+  "name": "Waialua",
+  "key": "Perhaps two waters",
+  "refs": [
+   215,
+   200,
+   45,
+   33
+  ],
+  "scene": "cove",
+  "home": "North Shore",
+  "alias": "North Shore",
+  "slug": "waialua",
+  "sign": "Waialua",
+  "id": 115,
+  "local": false,
+  "lines": [
+   "One source suggests “two waters” for Waialua. It leaves a little room for doubt, so we will too.",
+   "Look for Waialua on both the town and the bay. Wai starts the name, like the water in Waipahu."
+  ]
+ },
+ {
+  "name": "Mokulēʻia",
+  "key": "Isle of abundance",
+  "refs": [
+   214,
+   117,
+   258
+  ],
+  "scene": "island",
+  "home": "Northwest Oʻahu",
+  "alias": "North Shore",
+  "slug": "mokuleia",
+  "sign": "Mokuleia",
+  "id": 116,
+  "local": false,
+  "lines": [
+   "The name pictures an isle of abundance. The same word moku starts Mokulua, the two islets off Lanikai.",
+   "The historian Kamakau was born here. The name also belongs to a beach park on Oʻahu’s northwestern coast."
+  ]
+ },
+ {
+  "name": "Wahiawā",
+  "key": "A place of sound",
+  "refs": [
+   216,
+   8
+  ],
+  "scene": "clouds",
+  "home": "Central Oʻahu",
+  "alias": "Central Oʻahu",
+  "slug": "wahiawa",
+  "sign": "Wahiawa",
+  "id": 117,
+  "local": false,
+  "lines": [
+   "“Place of noise” seems a surprise inland. People are said to have heard rough seas all the way here.",
+   "The last ā lasts a little longer. Imagine the sound of distant surf carrying up to this central Oʻahu town."
+  ]
+ },
+ {
+  "name": "Kaʻena Point",
+  "key": "The heat",
+  "refs": [
+   212,
+   8
+  ],
+  "scene": "point",
+  "home": "Northwest Oʻahu",
+  "alias": "Northwest Oʻahu",
+  "slug": "kaena-point",
+  "sign": "Kaena Point",
+  "id": 118,
+  "local": false,
+  "lines": [
+   "Look for the far northwestern tip of Oʻahu. The name Kaʻena brings heat to mind.",
+   "A little catch between the a and the e. In Kaʻena it’s easy to see where the sound breaks, even in a short name."
+  ]
+ },
+ {
+  "name": "Kaʻala",
+  "key": "Oʻahu’s highest mountain",
+  "refs": [
+   213
+  ],
+  "scene": "lookout",
+  "home": "Waiʻanae Range",
+  "alias": "Mount Kaala|Mt Kaala",
+  "slug": "kaala",
+  "sign": "Kaala",
+  "id": 119,
+  "local": false,
+  "lines": [
+   "In his 1922 dictionary, Parker gives this mountain a surprising reading: “the fragrance.”",
+   "The high point of Oʻahu is Kaʻala, in the Waiʻanae Range. Two a’s sit on either side of the ʻokina."
+  ]
+ },
+ {
+  "name": "Mākua Valley",
+  "key": "Parents",
+  "refs": [
+   229,
+   8
+  ],
+  "scene": "home",
+  "home": "Waiʻanae Coast",
+  "alias": "Makua Beach",
+  "slug": "makua-valley",
+  "sign": "Makua Valley",
+  "id": 120,
+  "local": false,
+  "lines": [
+   "This valley’s name carries a family word. The place-name dictionary gives Mākua the meaning “parents.”",
+   "The valley shares its name with a beach and a stream. Look for the long ā at the start of Mākua."
+  ]
+ },
+ {
+  "name": "Keaʻau Beach Park",
+  "key": "A ripple on the sea",
+  "refs": [
+   230,
+   8
+  ],
+  "scene": "whisper",
+  "home": "Waiʻanae Coast",
+  "alias": "Keaau",
+  "slug": "keaau-beach-park",
+  "sign": "Keaau Beach Park",
+  "id": 121,
+  "local": false,
+  "lines": [
+   "Imagine drawing a finger across a bowl of water. The little ripples give you a picture of this beach park’s name.",
+   "A Keaʻau on Hawaiʻi Island shares this spelling. Here on Oʻahu the name evokes little waves on the sea."
+  ]
+ },
+ {
+  "name": "Pōkaʻī Bay",
+  "key": "Night of the supreme one",
+  "refs": [
+   231,
+   8
+  ],
+  "scene": "sails",
+  "home": "Waiʻanae Coast",
+  "alias": "Pokai Bay Beach Park",
+  "slug": "pokai-bay",
+  "sign": "Pokai Bay",
+  "id": 122,
+  "local": false,
+  "lines": [
+   "Place-name writers remembered a famous coconut grove here. Imagine the palms against a night sky.",
+   "On a plain sign it can be Pokai. In the sung form Pōkaʻī, both the ō and the ī have a line above them."
+  ]
+ },
+ {
+  "name": "Māʻili",
+  "key": "Pebbly",
+  "refs": [
+   227,
+   8
+  ],
+  "scene": "rock",
+  "home": "Waiʻanae Coast",
+  "alias": "Waiʻanae Coast",
+  "slug": "maili",
+  "sign": "Maili",
+  "id": 123,
+  "local": false,
+  "lines": [
+   "A handful of little stones is enough for this name. The place-name dictionary gives the reading “pebbly.”",
+   "The town, stream and beach park share this name. In Māʻili, the long ā comes just before the ʻokina."
+  ]
+ },
+ {
+  "name": "Nānākuli",
+  "key": "A story about a knee",
+  "refs": [
+   226
+  ],
+  "scene": "hill",
+  "home": "Waiʻanae Coast",
+  "alias": "Nanakuli Beach Park",
+  "slug": "nanakuli",
+  "sign": "Nanakuli",
+  "id": 124,
+  "local": false,
+  "lines": [
+   "One account takes the name as “look at the knee” and tells of a priest with a tattooed knee.",
+   "The priest in one story of the name was Kaʻōpulupulu. His tattooed knee is one way people have explained Nānākuli."
+  ]
+ }
+]

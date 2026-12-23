@@ -1,0 +1,782 @@
+{
+ "1": {
+  "title": "TheBus · ʻEwa Beach streets, route 47 description",
+  "url": "https://www.thebus.org/HTMLFILE/TheBus/Files/638757448210590983/638757448210590983.htm"
+ },
+ "2": {
+  "title": "TheBus · ʻEwa Beach corridor map (PDF)",
+  "url": "https://www.thebus.org/Route/Maps/2026SPRrt42map.pdf"
+ },
+ "8": {
+  "title": "Hawaiʻi Volcanoes National Park · Hawaiian words and sounds",
+  "url": "https://www.nps.gov/havo/learn/historyculture/olelo-hawaii.htm"
+ },
+ "9": {
+  "title": "Go Hawaiʻi · Hawaiian language guide",
+  "url": "https://www.gohawaii.com/hawaiian-culture/hawaiian-language-guide"
+ },
+ "10": {
+  "title": "ʻŌlelo Online · Greetings",
+  "url": "https://oleloonline.com/disc-1-part-4-greetings"
+ },
+ "11": {
+  "title": "Honolulu rail · Kualakaʻi, East Kapolei",
+  "url": "https://honolulutransit.org/kualakai"
+ },
+ "12": {
+  "title": "Honolulu rail · Station names and locations",
+  "url": "https://honolulutransit.org/about/stations"
+ },
+ "17": {
+  "title": "National Park Service · Hawaiian Greetings and Phrases, original audio and transcript",
+  "url": "https://www.nps.gov/media/video/view.htm?id=B40E93AC-EEB0-4B46-A1F2-47917F707C3D"
+ },
+ "18": {
+  "title": "Ka Makana Aliʻi · The name of the center",
+  "url": "https://www.kamakanaalii.com/faq"
+ },
+ "19": {
+  "title": "State historic preservation · Puʻu o Kapolei, PDF pp. 8–9 and 17 (large)",
+  "url": "https://dlnr.hawaii.gov/shpd/files/2020/07/Puuo-Kapolei.pdf"
+ },
+ "20": {
+  "title": "UH Hilo dictionaries · Kapolei",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kapolei"
+ },
+ "22": {
+  "title": "Hawaiian Home Lands · Kapolei Regional Plan, pp. 20–21 (large PDF)",
+  "url": "https://dhhl.hawaii.gov/wp-content/uploads/2022/03/Final-Kapolei-Regional-Plan-2022.pdf"
+ },
+ "24": {
+  "title": "Honolulu rail · Keoneʻae",
+  "url": "https://honolulutransit.org/keoneae"
+ },
+ "25": {
+  "title": "Honolulu rail · Honouliuli",
+  "url": "https://honolulutransit.org/honouliuli"
+ },
+ "26": {
+  "title": "Honolulu rail · Hōʻaeʻae",
+  "url": "https://honolulutransit.org/hoaeae"
+ },
+ "27": {
+  "title": "Honolulu rail · Pouhala",
+  "url": "https://honolulutransit.org/pouhala"
+ },
+ "28": {
+  "title": "Honolulu rail · Hālaulani",
+  "url": "https://honolulutransit.org/halaulani"
+ },
+ "29": {
+  "title": "Honolulu rail · Waiawa",
+  "url": "https://honolulutransit.org/waiawa"
+ },
+ "30": {
+  "title": "Honolulu rail · Kalauao",
+  "url": "https://honolulutransit.org/kalauao"
+ },
+ "31": {
+  "title": "Honolulu rail · Hālawa",
+  "url": "https://honolulutransit.org/halawa"
+ },
+ "32": {
+  "title": "Honolulu rail · Lelepaua",
+  "url": "https://honolulutransit.org/lelepaua"
+ },
+ "33": {
+  "title": "UH Hilo dictionaries · Waipahu",
+  "url": "https://wehe.hilo.hawaii.edu/?q=waipahu"
+ },
+ "34": {
+  "title": "UH Hilo dictionaries · Waikele",
+  "url": "https://wehe.hilo.hawaii.edu/?q=waikele"
+ },
+ "35": {
+  "title": "UH Hilo dictionaries · Waimalu",
+  "url": "https://wehe.hilo.hawaii.edu/?q=waimalu"
+ },
+ "36": {
+  "title": "UH Hilo dictionaries · Waipiʻo",
+  "url": "https://wehe.hilo.hawaii.edu/?q=waipio"
+ },
+ "37": {
+  "title": "UH Hilo dictionaries · Waiau",
+  "url": "https://wehe.hilo.hawaii.edu/?q=waiau"
+ },
+ "38": {
+  "title": "UH Hilo dictionaries · Waikīkī",
+  "url": "https://wehe.hilo.hawaii.edu/?q=waikiki"
+ },
+ "39": {
+  "title": "UH Hilo dictionaries · Honolulu",
+  "url": "https://wehe.hilo.hawaii.edu/?q=honolulu"
+ },
+ "40": {
+  "title": "UH Hilo dictionaries · ʻEwa",
+  "url": "https://wehe.hilo.hawaii.edu/?q=ewa"
+ },
+ "41": {
+  "title": "UH Hilo dictionaries · Puʻuloa",
+  "url": "https://wehe.hilo.hawaii.edu/?q=puuloa"
+ },
+ "42": {
+  "title": "UH Hilo dictionaries · Makakilo",
+  "url": "https://wehe.hilo.hawaii.edu/?q=makakilo"
+ },
+ "44": {
+  "title": "UH Hilo dictionaries · kai",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kai"
+ },
+ "45": {
+  "title": "UH Hilo dictionaries · wai",
+  "url": "https://wehe.hilo.hawaii.edu/?q=wai"
+ },
+ "46": {
+  "title": "UH Hilo dictionaries · mauka",
+  "url": "https://wehe.hilo.hawaii.edu/?q=mauka"
+ },
+ "47": {
+  "title": "UH Hilo dictionaries · makai",
+  "url": "https://wehe.hilo.hawaii.edu/?q=makai"
+ },
+ "48": {
+  "title": "UH Hilo dictionaries · Kalaeloa",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kalaeloa"
+ },
+ "49": {
+  "title": "UH Hilo dictionaries · Ala Moana",
+  "url": "https://wehe.hilo.hawaii.edu/?q=ala+moana"
+ },
+ "50": {
+  "title": "UH Hilo dictionaries · Oʻahu",
+  "url": "https://wehe.hilo.hawaii.edu/?q=oahu"
+ },
+ "51": {
+  "title": "Wai Kai · The name of the lagoon",
+  "url": "https://waikai.com/community"
+ },
+ "52": {
+  "title": "Hoakalei · The story of the spring",
+  "url": "https://www.hoakalei.com/hoakalei-today"
+ },
+ "53": {
+  "title": "Kumu Pono Associates · ʻEwa oral history, printed p. 807 (large PDF)",
+  "url": "https://historichawaii.org/wp-content/uploads/Traditional-Cultural-Properties_Ewa-and-Moanalua_Oahu_4.21.2012.pdf"
+ },
+ "54": {
+  "title": "UH Hilo dictionaries · pāpipi",
+  "url": "https://wehe.hilo.hawaii.edu/?l=&q=p%C4%81pipi"
+ },
+ "55": {
+  "title": "UH West Oʻahu · Writing in Hawaiian",
+  "url": "https://westoahu.hawaii.edu/brand/identity/olelo-hawaii"
+ },
+ "56": {
+  "title": "University of Hawaiʻi · Reading place names",
+  "url": "https://www.hawaii.edu/news/2021/03/08/grad-student-hawaiian-pronunciation-place-names"
+ },
+ "58": {
+  "title": "City of Honolulu · Ocean Pointe and Hoakalei plan, PDF p. 60 (large)",
+  "url": "https://www.honolulu.gov/dpp/wp-content/uploads/sites/56/2025/10/UDP-Hoakalei2018.pdf"
+ },
+ "59": {
+  "title": "City of Honolulu · ʻEwa Beach street list, pp. 1–2 (PDF)",
+  "url": "https://www.honolulu.gov/dfm/wp-content/uploads/sites/26/2023/07/PavePresStreet_EwaBeach.pdf"
+ },
+ "60": {
+  "title": "TheBus · Route 42 destination signs (PDF)",
+  "url": "https://www.thebus.org/route/Timetables/Rt42.pdf"
+ },
+ "61": {
+  "title": "TheBus · Oʻahu system map (PDF)",
+  "url": "https://www.thebus.org/SystemMap/SystemMap20260701.pdf"
+ },
+ "68": {
+  "title": "TheBus · Route 47 street and park names (PDF)",
+  "url": "https://apps.thebus.org/transitinfo/PcbfOperRoute/Route%2047%208-23-26.pdf"
+ },
+ "70": {
+  "title": "UH Hilo dictionaries · makana",
+  "url": "https://wehe.hilo.hawaii.edu/?q=makana"
+ },
+ "71": {
+  "title": "UH Hilo dictionaries · mālie",
+  "url": "https://wehe.hilo.hawaii.edu/?q=malie"
+ },
+ "72": {
+  "title": "UH Hilo dictionaries · mele",
+  "url": "https://wehe.hilo.hawaii.edu/?q=mele"
+ },
+ "73": {
+  "title": "UH Hilo dictionaries · nui",
+  "url": "https://wehe.hilo.hawaii.edu/?q=nui"
+ },
+ "74": {
+  "title": "UH Hilo dictionaries · aliʻi",
+  "url": "https://wehe.hilo.hawaii.edu/?q=ali%CA%BBi"
+ },
+ "75": {
+  "title": "UH Hilo dictionaries · one",
+  "url": "https://wehe.hilo.hawaii.edu/?q=one"
+ },
+ "76": {
+  "title": "UH Hilo dictionaries · ʻula",
+  "url": "https://wehe.hilo.hawaii.edu/?q=ula"
+ },
+ "78": {
+  "title": "UH Hilo dictionaries · puʻu",
+  "url": "https://wehe.hilo.hawaii.edu/?q=puu"
+ },
+ "79": {
+  "title": "UH Hilo dictionaries · loa",
+  "url": "https://wehe.hilo.hawaii.edu/?q=loa"
+ },
+ "80": {
+  "title": "UH Hilo dictionaries · lei",
+  "url": "https://wehe.hilo.hawaii.edu/?q=lei"
+ },
+ "86": {
+  "title": "UH Hilo dictionaries · Waiʻanae",
+  "url": "https://wehe.hilo.hawaii.edu/?q=waianae"
+ },
+ "87": {
+  "title": "UH Hilo dictionaries · Mililani",
+  "url": "https://wehe.hilo.hawaii.edu/?q=mililani"
+ },
+ "88": {
+  "title": "UH Hilo dictionaries · Kunia",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kunia"
+ },
+ "89": {
+  "title": "UH Hilo dictionaries · Waimānalo",
+  "url": "https://wehe.hilo.hawaii.edu/?q=waimanalo"
+ },
+ "90": {
+  "title": "UH Hilo dictionaries · Mākaha",
+  "url": "https://wehe.hilo.hawaii.edu/?q=makaha"
+ },
+ "92": {
+  "title": "UH Hilo dictionaries · Haleʻiwa",
+  "url": "https://wehe.hilo.hawaii.edu/?q=haleiwa"
+ },
+ "93": {
+  "title": "UH Hilo dictionaries · hale",
+  "url": "https://wehe.hilo.hawaii.edu/?q=hale"
+ },
+ "94": {
+  "title": "UH Hilo dictionaries · Waimano",
+  "url": "https://wehe.hilo.hawaii.edu/?q=waimano"
+ },
+ "95": {
+  "title": "UH Hilo dictionaries · Makalapa",
+  "url": "https://wehe.hilo.hawaii.edu/?q=makalapa"
+ },
+ "97": {
+  "title": "UH Hilo dictionaries · Waimea",
+  "url": "https://wehe.hilo.hawaii.edu/?q=waimea"
+ },
+ "98": {
+  "title": "UH Hilo dictionaries · pōhaku",
+  "url": "https://wehe.hilo.hawaii.edu/?q=pohaku"
+ },
+ "99": {
+  "title": "UH Hilo dictionaries · Kahe",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kahe"
+ },
+ "100": {
+  "title": "UH Hilo dictionaries · ʻilima",
+  "url": "https://wehe.hilo.hawaii.edu/?q=ilima"
+ },
+ "101": {
+  "title": "UH Mānoa · The ʻilima blossom",
+  "url": "https://manoa.hawaii.edu/campus-environments/hale-aloha-%CA%BBilima"
+ },
+ "102": {
+  "title": "Cultural Surveys Hawaiʻi · Pōhakupuna, PDF pp. 3, 130 and 238 (large)",
+  "url": "https://files.hawaii.gov/dbedt/erp/Other_TEN_Publications/2023-02-08-OA-Chapter-25-DEA-Cluster-Development-at-91-603-Pohakupuna-Road.pdf"
+ },
+ "103": {
+  "title": "University of Hawaiʻi · Kahoʻiwai, ʻEwa district",
+  "url": "https://www.hawaii.edu/kawaihapai/ka-pae-%ca%bbaina-o-hawai%ca%bbi-na-kai-%ca%bbewalu/o%ca%bbahu/%ca%bbewa"
+ },
+ "104": {
+  "title": "Hawaiʻi Land Use Commission · Hoʻopili project statement, PDF pp. 12 and 43 (large)",
+  "url": "https://files.hawaii.gov/luc/dockets/a06-771/feis/volume1_part1.pdf"
+ },
+ "106": {
+  "title": "UH Hilo dictionaries · welcome",
+  "url": "https://wehe.hilo.hawaii.edu/?q=welcome"
+ },
+ "107": {
+  "title": "D.R. Horton · Naming the Hoʻopili community",
+  "url": "https://www.drhorton.com/hawaii/discoverhoopili"
+ },
+ "108": {
+  "title": "UH Hilo dictionaries · ʻae",
+  "url": "https://wehe.hilo.hawaii.edu/?q=ae"
+ },
+ "109": {
+  "title": "UH Hilo dictionaries · ʻaʻole",
+  "url": "https://wehe.hilo.hawaii.edu/?q=aole"
+ },
+ "117": {
+  "title": "UH Hilo dictionaries · moku",
+  "url": "https://wehe.hilo.hawaii.edu/?q=moku"
+ },
+ "118": {
+  "title": "UH Hilo dictionaries · kumu",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kumu"
+ },
+ "120": {
+  "title": "UH Hilo dictionaries · ahupuaʻa",
+  "url": "https://wehe.hilo.hawaii.edu/?q=ahupuaa"
+ },
+ "122": {
+  "title": "UH Hilo dictionaries · aloha",
+  "url": "https://wehe.hilo.hawaii.edu/?q=aloha"
+ },
+ "124": {
+  "title": "UH Hilo dictionaries · ʻono",
+  "url": "https://wehe.hilo.hawaii.edu/?q=ono"
+ },
+ "125": {
+  "title": "UH Hilo dictionaries · kōkua",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kokua"
+ },
+ "128": {
+  "title": "UH Hilo dictionaries · momi",
+  "url": "https://wehe.hilo.hawaii.edu/?q=momi"
+ },
+ "129": {
+  "title": "TheBus · Waimano Home Road",
+  "url": "https://www.thebus.org/route/RouteDescription/Rt53_new.html"
+ },
+ "130": {
+  "title": "UH Hilo dictionaries · ʻAiea",
+  "url": "https://wehe.hilo.hawaii.edu/?q=aiea"
+ },
+ "133": {
+  "title": "UH Hilo dictionaries · Kualakaʻi",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kualakai"
+ },
+ "137": {
+  "title": "UH Hilo dictionaries · pali",
+  "url": "https://wehe.hilo.hawaii.edu/?q=pali"
+ },
+ "139": {
+  "title": "UH Hilo dictionaries · Ko ʻOlina",
+  "url": "https://wehe.hilo.hawaii.edu/?q=ko+olina"
+ },
+ "141": {
+  "title": "TheBus · Fort Weaver and Kunia roads (PDF)",
+  "url": "https://apps.thebus.org/transitinfo/PcbfOperRoute/Route%20PH7%208-23-26.pdf"
+ },
+ "142": {
+  "title": "UH Hilo dictionaries · ʻiwa",
+  "url": "https://wehe.hilo.hawaii.edu/?q=iwa"
+ },
+ "145": {
+  "title": "UH Hilo dictionaries · Laulaunui",
+  "url": "https://wehe.hilo.hawaii.edu/?q=laulaunui"
+ },
+ "148": {
+  "title": "UH Hilo dictionaries · Laulani",
+  "url": "https://wehe.hilo.hawaii.edu/?q=laulani"
+ },
+ "150": {
+  "title": "UH Hilo dictionaries · moana",
+  "url": "https://wehe.hilo.hawaii.edu/?q=moana"
+ },
+ "153": {
+  "title": "UH Hilo dictionaries · kalo",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kalo"
+ },
+ "155": {
+  "title": "The Honolulu Advertiser · Arline Eaton on naming the streets, 2006",
+  "url": "https://www.honoluluadvertiser.com/article/2006/Aug/16/ln/FP608160355.html"
+ },
+ "156": {
+  "title": "TheBus · Fort Weaver Road, makai and mauka",
+  "url": "https://www.thebus.org/Route/RouteDescription/RT42%202026-03-01.htm"
+ },
+ "157": {
+  "title": "University of Hawaiʻi · ʻEwa Beach field guide (PDF)",
+  "url": "https://www.hawaii.edu/gk-12/opihi/assistants/oahu.pdf"
+ },
+ "159": {
+  "title": "Honolulu rail · Makalapa",
+  "url": "https://honolulutransit.org/makalapa"
+ },
+ "171": {
+  "title": "Kamehameha Schools · Everyday expressions",
+  "url": "https://www.ksbe.edu/mahina-olelo-hawaii"
+ },
+ "172": {
+  "title": "Omniglot · Hawaiian phrases, recordings by Naea Stevens",
+  "url": "https://www.omniglot.com/language/phrases/hawaiian.php"
+ },
+ "173": {
+  "title": "ʻŌlelo Online · Basic family words",
+  "url": "https://oleloonline.com/resources/vocabulary/basic-family-words"
+ },
+ "174": {
+  "title": "Kamehameha Schools · A nice day",
+  "url": "https://www.ksbe.edu/news/videos/today-is-a-nice-day-in-olelo-hawaii"
+ },
+ "177": {
+  "title": "UH Hilo · Hale Kuamoʻo on asking questions",
+  "url": "https://hilo.hawaii.edu/chancellor/stories/2023/07/21/hale-kuamoo-episode-4-questions"
+ },
+ "178": {
+  "title": "Omniglot · Simon Ager, personal & educational use",
+  "url": "https://www.omniglot.com/copyright.htm"
+ },
+ "180": {
+  "title": "uTalk · Hawaiian phrase samples",
+  "url": "https://utalk.com/store/hawaiian"
+ },
+ "182": {
+  "title": "UH Hilo dictionaries · manana",
+  "url": "https://wehe.hilo.hawaii.edu/?q=manana"
+ },
+ "183": {
+  "title": "UH Hilo dictionaries · moanalua",
+  "url": "https://wehe.hilo.hawaii.edu/?q=moanalua"
+ },
+ "184": {
+  "title": "UH Hilo dictionaries · kalihi",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kalihi"
+ },
+ "185": {
+  "title": "UH Hilo dictionaries · nuuanu",
+  "url": "https://wehe.hilo.hawaii.edu/?q=nuuanu"
+ },
+ "186": {
+  "title": "UH Hilo dictionaries · iwilei",
+  "url": "https://wehe.hilo.hawaii.edu/?q=iwilei"
+ },
+ "188": {
+  "title": "UH Hilo dictionaries · kewalo",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kewalo"
+ },
+ "189": {
+  "title": "UH Hilo dictionaries · kapiolani",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kapiolani"
+ },
+ "190": {
+  "title": "UH Hilo dictionaries · kamehameha",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kamehameha"
+ },
+ "191": {
+  "title": "UH Hilo dictionaries · liliuokalani",
+  "url": "https://wehe.hilo.hawaii.edu/?q=liliuokalani"
+ },
+ "192": {
+  "title": "UH Hilo dictionaries · manoa",
+  "url": "https://wehe.hilo.hawaii.edu/?q=manoa"
+ },
+ "193": {
+  "title": "UH Hilo dictionaries · kaimuki",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kaimuki"
+ },
+ "194": {
+  "title": "UH Hilo dictionaries · kahala",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kahala"
+ },
+ "195": {
+  "title": "UH Hilo dictionaries · waialae",
+  "url": "https://wehe.hilo.hawaii.edu/?q=waialae"
+ },
+ "196": {
+  "title": "UH Hilo dictionaries · aina haina",
+  "url": "https://wehe.hilo.hawaii.edu/?q=aina+haina"
+ },
+ "198": {
+  "title": "UH Hilo dictionaries · hanauma",
+  "url": "https://wehe.hilo.hawaii.edu/?q=hanauma"
+ },
+ "199": {
+  "title": "UH Hilo dictionaries · makapuu",
+  "url": "https://wehe.hilo.hawaii.edu/?q=makapuu"
+ },
+ "200": {
+  "title": "UH Hilo dictionaries · kailua",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kailua"
+ },
+ "202": {
+  "title": "UH Hilo dictionaries · maunawili",
+  "url": "https://wehe.hilo.hawaii.edu/?q=maunawili"
+ },
+ "203": {
+  "title": "UH Hilo dictionaries · kawainui",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kawainui"
+ },
+ "206": {
+  "title": "UH Hilo dictionaries · kaaawa",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kaaawa"
+ },
+ "208": {
+  "title": "UH Hilo dictionaries · laie",
+  "url": "https://wehe.hilo.hawaii.edu/?q=laie"
+ },
+ "210": {
+  "title": "UH Hilo dictionaries · hauula",
+  "url": "https://wehe.hilo.hawaii.edu/?q=hauula"
+ },
+ "211": {
+  "title": "UH Hilo dictionaries · kualoa",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kualoa"
+ },
+ "212": {
+  "title": "UH Hilo dictionaries · kaena",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kaena"
+ },
+ "213": {
+  "title": "UH Hilo dictionaries · kaala",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kaala"
+ },
+ "214": {
+  "title": "UH Hilo dictionaries · mokuleia",
+  "url": "https://wehe.hilo.hawaii.edu/?q=mokuleia"
+ },
+ "215": {
+  "title": "UH Hilo dictionaries · waialua",
+  "url": "https://wehe.hilo.hawaii.edu/?q=waialua"
+ },
+ "216": {
+  "title": "UH Hilo dictionaries · wahiawa",
+  "url": "https://wehe.hilo.hawaii.edu/?q=wahiawa"
+ },
+ "217": {
+  "title": "UH Hilo dictionaries · pupukea",
+  "url": "https://wehe.hilo.hawaii.edu/?q=pupukea"
+ },
+ "219": {
+  "title": "UH Hilo dictionaries · ehukai",
+  "url": "https://wehe.hilo.hawaii.edu/?q=ehukai"
+ },
+ "222": {
+  "title": "UH Hilo dictionaries · anae",
+  "url": "https://wehe.hilo.hawaii.edu/?q=anae"
+ },
+ "224": {
+  "title": "UH Hilo dictionaries · nalu",
+  "url": "https://wehe.hilo.hawaii.edu/?q=nalu"
+ },
+ "226": {
+  "title": "UH Hilo dictionaries · nanakuli",
+  "url": "https://wehe.hilo.hawaii.edu/?q=nanakuli"
+ },
+ "227": {
+  "title": "UH Hilo dictionaries · maili",
+  "url": "https://wehe.hilo.hawaii.edu/?q=maili"
+ },
+ "229": {
+  "title": "UH Hilo dictionaries · makua",
+  "url": "https://wehe.hilo.hawaii.edu/?q=makua"
+ },
+ "230": {
+  "title": "UH Hilo dictionaries · keaau",
+  "url": "https://wehe.hilo.hawaii.edu/?q=keaau"
+ },
+ "231": {
+  "title": "UH Hilo dictionaries · pokai",
+  "url": "https://wehe.hilo.hawaii.edu/?q=pokai"
+ },
+ "234": {
+  "title": "UH Hilo dictionaries · mokuumeume",
+  "url": "https://wehe.hilo.hawaii.edu/?q=mokuumeume"
+ },
+ "235": {
+  "title": "UH Hilo dictionaries · ford island",
+  "url": "https://wehe.hilo.hawaii.edu/?q=ford+island"
+ },
+ "241": {
+  "title": "UH Hilo dictionaries · ala wai",
+  "url": "https://wehe.hilo.hawaii.edu/?q=ala+wai"
+ },
+ "258": {
+  "title": "UH Hilo dictionaries · mokulua",
+  "url": "https://wehe.hilo.hawaii.edu/?q=mokulua"
+ },
+ "259": {
+  "title": "UH Hilo dictionaries · aekai",
+  "url": "https://wehe.hilo.hawaii.edu/?q=aekai"
+ },
+ "260": {
+  "title": "UH Hilo dictionaries · hapalua",
+  "url": "https://wehe.hilo.hawaii.edu/?q=hapalua"
+ },
+ "261": {
+  "title": "UH Hilo dictionaries · pupu",
+  "url": "https://wehe.hilo.hawaii.edu/?q=pupu"
+ },
+ "262": {
+  "title": "UH Hilo dictionaries · oama",
+  "url": "https://wehe.hilo.hawaii.edu/?q=oama"
+ },
+ "263": {
+  "title": "UH Hilo dictionaries · aama",
+  "url": "https://wehe.hilo.hawaii.edu/?q=aama"
+ },
+ "267": {
+  "title": "UH Hilo dictionaries · pipi",
+  "url": "https://wehe.hilo.hawaii.edu/?q=pipi"
+ },
+ "268": {
+  "title": "UH Hilo dictionaries · kala",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kala"
+ },
+ "270": {
+  "title": "UH Hilo dictionaries · uhu",
+  "url": "https://wehe.hilo.hawaii.edu/?q=uhu"
+ },
+ "271": {
+  "title": "UH Hilo dictionaries · wana",
+  "url": "https://wehe.hilo.hawaii.edu/?q=wana"
+ },
+ "272": {
+  "title": "UH Hilo dictionaries · weke",
+  "url": "https://wehe.hilo.hawaii.edu/?q=weke"
+ },
+ "273": {
+  "title": "UH Hilo dictionaries · oio",
+  "url": "https://wehe.hilo.hawaii.edu/?q=oio"
+ },
+ "279": {
+  "title": "UH Hilo dictionaries · maikai",
+  "url": "https://wehe.hilo.hawaii.edu/?q=maikai"
+ },
+ "283": {
+  "title": "UH Hilo dictionaries · makahiki",
+  "url": "https://wehe.hilo.hawaii.edu/?q=makahiki"
+ },
+ "284": {
+  "title": "UH Hilo dictionaries · hou",
+  "url": "https://wehe.hilo.hawaii.edu/?q=hou"
+ },
+ "285": {
+  "title": "UH Hilo dictionaries · kalikimaka",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kalikimaka"
+ },
+ "286": {
+  "title": "UH Hilo dictionaries · makuahine",
+  "url": "https://wehe.hilo.hawaii.edu/?q=makuahine"
+ },
+ "287": {
+  "title": "UH Hilo dictionaries · kaua",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kaua"
+ },
+ "288": {
+  "title": "UH Hilo dictionaries · kakou",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kakou"
+ },
+ "289": {
+  "title": "UH Hilo dictionaries · olua",
+  "url": "https://wehe.hilo.hawaii.edu/?q=olua"
+ },
+ "290": {
+  "title": "UH Hilo dictionaries · oukou",
+  "url": "https://wehe.hilo.hawaii.edu/?q=oukou"
+ },
+ "291": {
+  "title": "UH Hilo dictionaries · leo",
+  "url": "https://wehe.hilo.hawaii.edu/?q=leo"
+ },
+ "292": {
+  "title": "UH Hilo dictionaries · nani",
+  "url": "https://wehe.hilo.hawaii.edu/?q=nani"
+ },
+ "294": {
+  "title": "UH Hilo dictionaries · hele",
+  "url": "https://wehe.hilo.hawaii.edu/?q=hele"
+ },
+ "295": {
+  "title": "UH Hilo dictionaries · oluolu",
+  "url": "https://wehe.hilo.hawaii.edu/?q=oluolu"
+ },
+ "300": {
+  "title": "UH Hilo dictionaries · olelo",
+  "url": "https://wehe.hilo.hawaii.edu/?q=olelo"
+ },
+ "304": {
+  "title": "UH Hilo dictionaries · mahalo",
+  "url": "https://wehe.hilo.hawaii.edu/?q=mahalo"
+ },
+ "305": {
+  "title": "City & County of Honolulu · Lei Day",
+  "url": "https://www.honolulu.gov/dpr/lei-day"
+ },
+ "306": {
+  "title": "State of Hawaiʻi · 2027 holidays (PDF)",
+  "url": "https://dhrd.hawaii.gov/wp-content/uploads/2026/01/State-Holidays-2027-2028-1.pdf"
+ },
+ "307": {
+  "title": "Kamehameha Schools · Kuʻu ʻOhana (PDF)",
+  "url": "https://www.ksbe.edu/assets/education/resources/activity_book_kuu_ohana_digital.pdf"
+ },
+ "308": {
+  "title": "Kamehameha Schools · Mele Hoʻomaikaʻi",
+  "url": "https://blogs.ksbe.edu/dabaker/2015/08/25/mele-ho%ca%bbomaika%ca%bbi"
+ },
+ "311": {
+  "title": "UH Hilo dictionaries · opua",
+  "url": "https://wehe.hilo.hawaii.edu/?q=opua"
+ },
+ "312": {
+  "title": "UH Hilo dictionaries · hee",
+  "url": "https://wehe.hilo.hawaii.edu/?q=hee"
+ },
+ "313": {
+  "title": "UH Hilo dictionaries · hee nalu",
+  "url": "https://wehe.hilo.hawaii.edu/?q=hee+nalu"
+ },
+ "315": {
+  "title": "UH Hilo dictionaries · oli",
+  "url": "https://wehe.hilo.hawaii.edu/?q=oli"
+ },
+ "316": {
+  "title": "UH Hilo dictionaries · palaoa",
+  "url": "https://wehe.hilo.hawaii.edu/?q=palaoa"
+ },
+ "319": {
+  "title": "UH Hilo dictionaries · wela",
+  "url": "https://wehe.hilo.hawaii.edu/?q=wela"
+ },
+ "320": {
+  "title": "UH Hilo dictionaries · kakahiaka",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kakahiaka"
+ },
+ "321": {
+  "title": "UH Hilo dictionaries · ahiahi",
+  "url": "https://wehe.hilo.hawaii.edu/?q=ahiahi"
+ },
+ "322": {
+  "title": "UH Hilo dictionaries · awakea",
+  "url": "https://wehe.hilo.hawaii.edu/?q=awakea"
+ },
+ "323": {
+  "title": "UH Hilo dictionaries · auinala",
+  "url": "https://wehe.hilo.hawaii.edu/?q=auinala"
+ },
+ "326": {
+  "title": "UH Hilo dictionaries · kakau",
+  "url": "https://wehe.hilo.hawaii.edu/?q=kakau"
+ },
+ "328": {
+  "title": "UH Hilo dictionaries · aina",
+  "url": "https://wehe.hilo.hawaii.edu/?q=aina"
+ },
+ "329": {
+  "title": "UH Hilo dictionaries · haawi",
+  "url": "https://wehe.hilo.hawaii.edu/?q=haawi"
+ },
+ "330": {
+  "title": "UH Hilo dictionaries · pomaikai",
+  "url": "https://wehe.hilo.hawaii.edu/?q=pomaikai"
+ },
+ "331": {
+  "title": "UH Hilo dictionaries · hanau",
+  "url": "https://wehe.hilo.hawaii.edu/?q=hanau"
+ }
+}

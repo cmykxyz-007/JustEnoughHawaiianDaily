@@ -1,0 +1,25 @@
+# Private settings, logins and history never belong here
+config.json
+private/
+whatsapp-login/
+ledger.jsonl
+last-message.json
+*.log
+.env*
+
+# Media stays out: the recordings aren't cleared for republishing
+recordings/
+videos/
+*.mp3
+*.m4a
+*.wav
+*.mp4
+*.zip
+
+# Built or installed
+app/index.html
+build/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store

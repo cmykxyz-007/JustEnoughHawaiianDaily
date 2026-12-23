@@ -1,0 +1,1019 @@
+{
+ "sources": [
+  {
+   "id": 1,
+   "url": "https://www.thebus.org/HTMLFILE/TheBus/Files/638757448210590983/638757448210590983.htm",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 2,
+   "url": "https://www.thebus.org/Route/Maps/2026SPRrt42map.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 8,
+   "url": "https://www.nps.gov/havo/learn/historyculture/olelo-hawaii.htm",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 9,
+   "url": "https://www.gohawaii.com/hawaiian-culture/hawaiian-language-guide",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 10,
+   "url": "https://oleloonline.com/disc-1-part-4-greetings",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 11,
+   "url": "https://honolulutransit.org/kualakai",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 12,
+   "url": "https://honolulutransit.org/about/stations",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 17,
+   "url": "https://www.nps.gov/media/video/view.htm?id=B40E93AC-EEB0-4B46-A1F2-47917F707C3D",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 18,
+   "url": "https://www.kamakanaalii.com/faq",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 19,
+   "url": "https://dlnr.hawaii.gov/shpd/files/2020/07/Puuo-Kapolei.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 20,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kapolei",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 22,
+   "url": "https://dhhl.hawaii.gov/wp-content/uploads/2022/03/Final-Kapolei-Regional-Plan-2022.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 24,
+   "url": "https://honolulutransit.org/keoneae",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 25,
+   "url": "https://honolulutransit.org/honouliuli",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 26,
+   "url": "https://honolulutransit.org/hoaeae",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 27,
+   "url": "https://honolulutransit.org/pouhala",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 28,
+   "url": "https://honolulutransit.org/halaulani",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 29,
+   "url": "https://honolulutransit.org/waiawa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 30,
+   "url": "https://honolulutransit.org/kalauao",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 31,
+   "url": "https://honolulutransit.org/halawa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 32,
+   "url": "https://honolulutransit.org/lelepaua",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 33,
+   "url": "https://wehe.hilo.hawaii.edu/?q=waipahu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 34,
+   "url": "https://wehe.hilo.hawaii.edu/?q=waikele",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 35,
+   "url": "https://wehe.hilo.hawaii.edu/?q=waimalu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 36,
+   "url": "https://wehe.hilo.hawaii.edu/?q=waipio",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 37,
+   "url": "https://wehe.hilo.hawaii.edu/?q=waiau",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 38,
+   "url": "https://wehe.hilo.hawaii.edu/?q=waikiki",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 39,
+   "url": "https://wehe.hilo.hawaii.edu/?q=honolulu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 40,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ewa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 41,
+   "url": "https://wehe.hilo.hawaii.edu/?q=puuloa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 42,
+   "url": "https://wehe.hilo.hawaii.edu/?q=makakilo",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 44,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kai",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 45,
+   "url": "https://wehe.hilo.hawaii.edu/?q=wai",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 46,
+   "url": "https://wehe.hilo.hawaii.edu/?q=mauka",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 47,
+   "url": "https://wehe.hilo.hawaii.edu/?q=makai",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 48,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kalaeloa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 49,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ala+moana",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 50,
+   "url": "https://wehe.hilo.hawaii.edu/?q=oahu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 51,
+   "url": "https://waikai.com/community",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 52,
+   "url": "https://www.hoakalei.com/hoakalei-today",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 53,
+   "url": "https://historichawaii.org/wp-content/uploads/Traditional-Cultural-Properties_Ewa-and-Moanalua_Oahu_4.21.2012.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 54,
+   "url": "https://wehe.hilo.hawaii.edu/?l=&q=p%C4%81pipi",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 55,
+   "url": "https://westoahu.hawaii.edu/brand/identity/olelo-hawaii",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 56,
+   "url": "https://www.hawaii.edu/news/2021/03/08/grad-student-hawaiian-pronunciation-place-names",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 58,
+   "url": "https://www.honolulu.gov/dpp/wp-content/uploads/sites/56/2025/10/UDP-Hoakalei2018.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 59,
+   "url": "https://www.honolulu.gov/dfm/wp-content/uploads/sites/26/2023/07/PavePresStreet_EwaBeach.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 60,
+   "url": "https://www.thebus.org/route/Timetables/Rt42.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 61,
+   "url": "https://www.thebus.org/SystemMap/SystemMap20260701.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 68,
+   "url": "https://apps.thebus.org/transitinfo/PcbfOperRoute/Route%2047%208-23-26.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 70,
+   "url": "https://wehe.hilo.hawaii.edu/?q=makana",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 71,
+   "url": "https://wehe.hilo.hawaii.edu/?q=malie",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 72,
+   "url": "https://wehe.hilo.hawaii.edu/?q=mele",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 73,
+   "url": "https://wehe.hilo.hawaii.edu/?q=nui",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 74,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ali%CA%BBi",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 75,
+   "url": "https://wehe.hilo.hawaii.edu/?q=one",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 76,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ula",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 78,
+   "url": "https://wehe.hilo.hawaii.edu/?q=puu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 79,
+   "url": "https://wehe.hilo.hawaii.edu/?q=loa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 80,
+   "url": "https://wehe.hilo.hawaii.edu/?q=lei",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 86,
+   "url": "https://wehe.hilo.hawaii.edu/?q=waianae",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 87,
+   "url": "https://wehe.hilo.hawaii.edu/?q=mililani",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 88,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kunia",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 89,
+   "url": "https://wehe.hilo.hawaii.edu/?q=waimanalo",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 90,
+   "url": "https://wehe.hilo.hawaii.edu/?q=makaha",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 92,
+   "url": "https://wehe.hilo.hawaii.edu/?q=haleiwa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 93,
+   "url": "https://wehe.hilo.hawaii.edu/?q=hale",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 94,
+   "url": "https://wehe.hilo.hawaii.edu/?q=waimano",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 95,
+   "url": "https://wehe.hilo.hawaii.edu/?q=makalapa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 97,
+   "url": "https://wehe.hilo.hawaii.edu/?q=waimea",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 98,
+   "url": "https://wehe.hilo.hawaii.edu/?q=pohaku",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 99,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kahe",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 100,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ilima",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 101,
+   "url": "https://manoa.hawaii.edu/campus-environments/hale-aloha-%CA%BBilima",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 102,
+   "url": "https://files.hawaii.gov/dbedt/erp/Other_TEN_Publications/2023-02-08-OA-Chapter-25-DEA-Cluster-Development-at-91-603-Pohakupuna-Road.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 103,
+   "url": "https://www.hawaii.edu/kawaihapai/ka-pae-%ca%bbaina-o-hawai%ca%bbi-na-kai-%ca%bbewalu/o%ca%bbahu/%ca%bbewa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 104,
+   "url": "https://files.hawaii.gov/luc/dockets/a06-771/feis/volume1_part1.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 106,
+   "url": "https://wehe.hilo.hawaii.edu/?q=welcome",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 107,
+   "url": "https://www.drhorton.com/hawaii/discoverhoopili",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 108,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ae",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 109,
+   "url": "https://wehe.hilo.hawaii.edu/?q=aole",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 110,
+   "url": "https://wehe.hilo.hawaii.edu/?q=keiki",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 111,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ohana",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 112,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kapu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 113,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kane",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 114,
+   "url": "https://wehe.hilo.hawaii.edu/?q=wahine",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 115,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kula",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 116,
+   "url": "https://wehe.hilo.hawaii.edu/?q=pua",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 117,
+   "url": "https://wehe.hilo.hawaii.edu/?q=moku",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 118,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kumu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 120,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ahupuaa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 122,
+   "url": "https://wehe.hilo.hawaii.edu/?q=aloha",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 124,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ono",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 125,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kokua",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 128,
+   "url": "https://wehe.hilo.hawaii.edu/?q=momi",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 129,
+   "url": "https://www.thebus.org/route/RouteDescription/Rt53_new.html",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 130,
+   "url": "https://wehe.hilo.hawaii.edu/?q=aiea",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 133,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kualakai",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 137,
+   "url": "https://wehe.hilo.hawaii.edu/?q=pali",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 139,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ko+olina",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 141,
+   "url": "https://apps.thebus.org/transitinfo/PcbfOperRoute/Route%20PH7%208-23-26.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 142,
+   "url": "https://wehe.hilo.hawaii.edu/?q=iwa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 145,
+   "url": "https://wehe.hilo.hawaii.edu/?q=laulaunui",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 148,
+   "url": "https://wehe.hilo.hawaii.edu/?q=laulani",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 150,
+   "url": "https://wehe.hilo.hawaii.edu/?q=moana",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 151,
+   "url": "https://wehe.hilo.hawaii.edu/?q=alanui",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 153,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kalo",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 155,
+   "url": "https://www.honoluluadvertiser.com/article/2006/Aug/16/ln/FP608160355.html",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 156,
+   "url": "https://www.thebus.org/Route/RouteDescription/RT42%202026-03-01.htm",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 157,
+   "url": "https://www.hawaii.edu/gk-12/opihi/assistants/oahu.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 159,
+   "url": "https://honolulutransit.org/makalapa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 171,
+   "url": "https://www.ksbe.edu/mahina-olelo-hawaii",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 172,
+   "url": "https://www.omniglot.com/language/phrases/hawaiian.php",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 173,
+   "url": "https://oleloonline.com/resources/vocabulary/basic-family-words",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 174,
+   "url": "https://www.ksbe.edu/news/videos/today-is-a-nice-day-in-olelo-hawaii",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 177,
+   "url": "https://hilo.hawaii.edu/chancellor/stories/2023/07/21/hale-kuamoo-episode-4-questions",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 178,
+   "url": "https://www.omniglot.com/copyright.htm",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 180,
+   "url": "https://utalk.com/store/hawaiian",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 182,
+   "url": "https://wehe.hilo.hawaii.edu/?q=manana",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 183,
+   "url": "https://wehe.hilo.hawaii.edu/?q=moanalua",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 184,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kalihi",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 185,
+   "url": "https://wehe.hilo.hawaii.edu/?q=nuuanu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 186,
+   "url": "https://wehe.hilo.hawaii.edu/?q=iwilei",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 188,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kewalo",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 189,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kapiolani",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 190,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kamehameha",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 191,
+   "url": "https://wehe.hilo.hawaii.edu/?q=liliuokalani",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 192,
+   "url": "https://wehe.hilo.hawaii.edu/?q=manoa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 193,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kaimuki",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 194,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kahala",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 195,
+   "url": "https://wehe.hilo.hawaii.edu/?q=waialae",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 196,
+   "url": "https://wehe.hilo.hawaii.edu/?q=aina+haina",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 198,
+   "url": "https://wehe.hilo.hawaii.edu/?q=hanauma",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 199,
+   "url": "https://wehe.hilo.hawaii.edu/?q=makapuu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 200,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kailua",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 202,
+   "url": "https://wehe.hilo.hawaii.edu/?q=maunawili",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 203,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kawainui",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 206,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kaaawa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 208,
+   "url": "https://wehe.hilo.hawaii.edu/?q=laie",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 210,
+   "url": "https://wehe.hilo.hawaii.edu/?q=hauula",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 211,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kualoa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 212,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kaena",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 213,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kaala",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 214,
+   "url": "https://wehe.hilo.hawaii.edu/?q=mokuleia",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 215,
+   "url": "https://wehe.hilo.hawaii.edu/?q=waialua",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 216,
+   "url": "https://wehe.hilo.hawaii.edu/?q=wahiawa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 217,
+   "url": "https://wehe.hilo.hawaii.edu/?q=pupukea",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 219,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ehukai",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 222,
+   "url": "https://wehe.hilo.hawaii.edu/?q=anae",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 224,
+   "url": "https://wehe.hilo.hawaii.edu/?q=nalu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 226,
+   "url": "https://wehe.hilo.hawaii.edu/?q=nanakuli",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 227,
+   "url": "https://wehe.hilo.hawaii.edu/?q=maili",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 229,
+   "url": "https://wehe.hilo.hawaii.edu/?q=makua",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 230,
+   "url": "https://wehe.hilo.hawaii.edu/?q=keaau",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 231,
+   "url": "https://wehe.hilo.hawaii.edu/?q=pokai",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 234,
+   "url": "https://wehe.hilo.hawaii.edu/?q=mokuumeume",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 235,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ford+island",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 241,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ala+wai",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 258,
+   "url": "https://wehe.hilo.hawaii.edu/?q=mokulua",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 259,
+   "url": "https://wehe.hilo.hawaii.edu/?q=aekai",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 260,
+   "url": "https://wehe.hilo.hawaii.edu/?q=hapalua",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 261,
+   "url": "https://wehe.hilo.hawaii.edu/?q=pupu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 262,
+   "url": "https://wehe.hilo.hawaii.edu/?q=oama",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 263,
+   "url": "https://wehe.hilo.hawaii.edu/?q=aama",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 267,
+   "url": "https://wehe.hilo.hawaii.edu/?q=pipi",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 268,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kala",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 270,
+   "url": "https://wehe.hilo.hawaii.edu/?q=uhu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 271,
+   "url": "https://wehe.hilo.hawaii.edu/?q=wana",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 272,
+   "url": "https://wehe.hilo.hawaii.edu/?q=weke",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 273,
+   "url": "https://wehe.hilo.hawaii.edu/?q=oio",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 279,
+   "url": "https://wehe.hilo.hawaii.edu/?q=maikai",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 283,
+   "url": "https://wehe.hilo.hawaii.edu/?q=makahiki",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 284,
+   "url": "https://wehe.hilo.hawaii.edu/?q=hou",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 285,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kalikimaka",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 286,
+   "url": "https://wehe.hilo.hawaii.edu/?q=makuahine",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 287,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kaua",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 288,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kakou",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 289,
+   "url": "https://wehe.hilo.hawaii.edu/?q=olua",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 290,
+   "url": "https://wehe.hilo.hawaii.edu/?q=oukou",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 291,
+   "url": "https://wehe.hilo.hawaii.edu/?q=leo",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 292,
+   "url": "https://wehe.hilo.hawaii.edu/?q=nani",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 294,
+   "url": "https://wehe.hilo.hawaii.edu/?q=hele",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 295,
+   "url": "https://wehe.hilo.hawaii.edu/?q=oluolu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 300,
+   "url": "https://wehe.hilo.hawaii.edu/?q=olelo",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 304,
+   "url": "https://wehe.hilo.hawaii.edu/?q=mahalo",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 305,
+   "url": "https://www.honolulu.gov/dpr/lei-day",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 306,
+   "url": "https://dhrd.hawaii.gov/wp-content/uploads/2026/01/State-Holidays-2027-2028-1.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 307,
+   "url": "https://www.ksbe.edu/assets/education/resources/activity_book_kuu_ohana_digital.pdf",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 308,
+   "url": "https://blogs.ksbe.edu/dabaker/2015/08/25/mele-ho%ca%bbomaika%ca%bbi",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 311,
+   "url": "https://wehe.hilo.hawaii.edu/?q=opua",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 312,
+   "url": "https://wehe.hilo.hawaii.edu/?q=hee",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 313,
+   "url": "https://wehe.hilo.hawaii.edu/?q=hee+nalu",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 315,
+   "url": "https://wehe.hilo.hawaii.edu/?q=oli",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 316,
+   "url": "https://wehe.hilo.hawaii.edu/?q=palaoa",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 319,
+   "url": "https://wehe.hilo.hawaii.edu/?q=wela",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 320,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kakahiaka",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 321,
+   "url": "https://wehe.hilo.hawaii.edu/?q=ahiahi",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 322,
+   "url": "https://wehe.hilo.hawaii.edu/?q=awakea",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 323,
+   "url": "https://wehe.hilo.hawaii.edu/?q=auinala",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 326,
+   "url": "https://wehe.hilo.hawaii.edu/?q=kakau",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 328,
+   "url": "https://wehe.hilo.hawaii.edu/?q=aina",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 329,
+   "url": "https://wehe.hilo.hawaii.edu/?q=haawi",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 330,
+   "url": "https://wehe.hilo.hawaii.edu/?q=pomaikai",
+   "accessed": "2026-12-22"
+  },
+  {
+   "id": 331,
+   "url": "https://wehe.hilo.hawaii.edu/?q=hanau",
+   "accessed": "2026-12-22"
+  }
+ ]
+}

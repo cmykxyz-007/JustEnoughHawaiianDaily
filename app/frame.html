@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="@@CSP@@">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fffaf0"><meta name="color-scheme" content="light">
+<link rel="icon" href="data:,"><title>A little Oʻahu · Just enough Hawaiian</title>
+<style>@@CSS@@</style></head><body>
+<p id="notice">@@NOTICE@@</p>
+<template id="reader">
+ <div class="wrap">
+  <header><div class="mast">@@MARK@@<div><div class="brand">A little <span lang="haw">Oʻahu</span></div><div class="sub">@@KICKER@@</div></div></div>
+    <div id="tools"><button id="today" class="soft">Today</button>
+    <button id="size" class="soft" aria-label="Larger text" aria-pressed="false" title="Larger text"><span aria-hidden="true">A<span>a</span></span></button></div>
+  </header>
+  <main><article class="post" aria-labelledby="name">
+    <div id="art" aria-hidden="true"></div>
+    <div class="layout">
+      <section id="place">
+       <label class="pick" title="Choose any date"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3.5" y="5.5" width="17" height="15" rx="3"/><path d="M8 3v5m8-5v5M4 11h16m-12 5h4"/></svg><time id="when"></time><input id="pickday" type="date" min="2026-12-23" max="2027-12-31" aria-label="Choose the postcard date in Hawaiʻi"></label>
+       <h1 lang="haw" id="name" tabindex="-1"></h1>
+       <p id="meaning"></p>
+       <p id="line"></p><div id="nameListen"></div>
+      </section>
+      <section id="say" aria-labelledby="phraseLabel">
+       <div class="eyebrow" id="phraseLabel">Say it with me</div>
+       <div id="sayrow"><div><h2 id="haw" lang="haw"></h2>
+          <p id="en"></p></div><div id="audioslot"></div></div>
+       <div id="reply"><div class="eyebrow" id="bridge"></div>
+        <div class="secondRow"><div><h3 id="nextHaw" lang="haw"></h3><p id="nextEn"></p></div><div id="replyAudio"></div></div>
+       </div>
+      </section>
+    </div>
+    <details id="more"><summary>A little more <span class="plus" aria-hidden="true"></span></summary>
+      <div class="inside"><div id="localTag"><b id="district"></b><span id="kind"></span></div><p id="story"></p><div id="pair"></div>
+       <p id="use"></p><p class="credit" id="credit"></p>
+       <a class="saveSound" id="mp3">Save this phrase as an MP3</a>
+       <p class="help" id="soundHelp">No sound? Check the media volume and where the sound is playing, including Bluetooth. Or play the saved file in your music player.</p>
+       <details id="refs"><summary>Where this comes from <span class="plus" aria-hidden="true"></span></summary>
+        <p>Street signs in these illustrations use plain letters like the ones you may see on maps. Names below include Hawaiian marks where known. Some are clues rather than translations. The scenes are drawings, not directions. References open online. There are no scores or accounts.</p>
+        <div id="explain"></div>
+       </details>
+      </div></details>
+  </article></main>
+  <nav aria-label="Postcards"><button id="previous" class="soft" aria-label="Previous postcard">@@LEFT@@</button>
+     <button id="find" class="soft"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" fill="none"><circle cx="10" cy="10" r="7"/><path d="M15.5 15.5L21 21"/></svg>Find a sign</button>
+     <button id="next" class="solid">Next @@RIGHT@@</button>
+  </nav>
+  <div id="foot">Tap the date for another day. <span>Hawaiʻi time</span></div><p id="storageWarning" hidden>Text size may reset when you close this page.</p>
+  <dialog id="lookup" aria-labelledby="lookTitle"><div class="sheet">
+    <div class="sheetTop"><div class="split"><h2 id="lookTitle">Find a sign</h2><button class="soft" id="close">Close</button></div>
+     <label for="query">Type what you see. Plain letters are fine.</label>
+     <div class="field"><input id="query" type="search" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" placeholder="Try Ewa, Pearl Harbor or coffee"><button id="clear" hidden>Clear</button></div>
+     <div id="tabs" aria-label="Browse by kind" role="group"><button id="places">Places</button><button id="words">Words</button><button id="phrases">Phrases</button></div>
+    </div>
+    <span class="sr" id="status" role="status"></span>
+    <div id="matches"></div>
+    <p id="empty" hidden>That one isn’t in this little collection yet. Try a shorter piece of the name, like <b>kai</b>.</p>
+   </div></dialog>
+ </div>
+</template>
+<script>@@JS@@</script>
+</body></html>

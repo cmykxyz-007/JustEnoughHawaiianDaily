@@ -1,0 +1,13 @@
+{
+  "timezone": "Pacific/Honolulu",
+  "send_at": "08:00",
+  "give_up_at": "20:00",
+  "own_number": "15550001111",
+  "send_to": "15550002222@s.whatsapp.net",
+  "auth_dir": "/private/path/whatsapp-login",
+  "videos_dir": "/private/path/videos",
+  "state_dir": "/private/path",
+  "transport": ["node", "/path/to/daily/whatsapp/send.mjs"],
+  "alert": [],
+  "first_message": "Aloha! One short lesson will arrive each morning."
+}
