@@ -59,4 +59,8 @@ That needs Playwright, Pillow, NumPy and ffmpeg. The top of `cards/movies.py` ex
 
 The notes keep documented meanings apart from traditional stories and word clues, and each lesson lists its sources. A fluent speaker hasn't reviewed them yet. Corrections are welcome.
 
-There's no license file yet, so normal copyright applies.
+## License
+
+The code and the lesson text are under the [MIT License](LICENSE). You can use them, change them and share them, as long as you keep the license notice with your copy.
+
+The license doesn't cover the recordings or the pages the lessons link to. Those belong to their owners. The WhatsApp sender also downloads Baileys and its other libraries, which have their own licenses.

@@ -16,6 +16,7 @@ import edition
 
 HERE = Path(__file__).resolve().parent
 RECORDINGS = HERE.parent / "recordings"
+LICENSE = HERE.parent / "LICENSE"
 MARK='''<svg viewBox="0 0 56 54" aria-hidden="true"><path d="M6 29A22 22 0 0 1 50 29Z" fill="#f3a04d"/><path d="M3 29q6 -4 15 0t14 0t18 0M6 37q6 -4 13 0t14 0t14 0M13 45q4 -3 10 0t16 -1" fill="none" stroke="#075c4d" stroke-width="3.5" stroke-linecap="round"/><path d="M15 8l-2 -4M28 5V1M40 8l3 -4" stroke="#a84b29" stroke-width="2.5" stroke-linecap="round"/></svg>'''
 SHARED_WORDS = [('kai','sea',[43,44,45,*range(61,80),105,114,3]),('wai','water',[54,58,59,101,108,115,5]),('ʻula','red',[111,2]),('puʻu','hill',[60,11]),('loa','long',[109,31]),('moana','ocean',[38,45]),('moku','island',[88,106,116])]
 
@@ -59,7 +60,7 @@ def build():
                 pictures=[art.draw(r) for r in lessons], audioClips=clips)
     script = '"use strict";\nconst allowed=top===self;\n' + "".join("const " + k + "=" + dump(v) + ";\n" for k, v in data.items())
     script += read("reader-core.js finder.js listen.js reader.js")
-    slots = dict(CSP=policy(script), NOTICE="Open this page in a full browser to start.", KICKER="Just enough Hawaiian",
+    slots = dict(LICENSE=LICENSE.read_text(encoding="utf-8").strip(), CSP=policy(script), NOTICE="Open this page in a full browser to start.", KICKER="Just enough Hawaiian",
                  CSS=read("reader.css finder.css listen.css calendar.css"), MARK=MARK,
                  LEFT=icon("M20 12H4m7 -7l-7 7 7 7"), RIGHT=icon("M4 12h16m-7 -7l7 7 -7 7"), JS=script)
     page = re.sub(r"@@([A-Z_]+)@@", lambda m: slots[m[1]], (HERE / "frame.html").read_text(encoding="utf-8"))
