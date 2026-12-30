@@ -1,10 +1,18 @@
 # Just Enough Hawaiian, Daily
 
-One short Hawaiian lesson a day: a name you'll see on Oʻahu signs, mostly around ʻEwa Beach, and a phrase you can use. There are 374 lessons. When they've all gone out, the cycle starts again.
+Learn a name from an Oʻahu sign, mostly around ʻEwa Beach, and a phrase you can use. There are 374 lessons. The cycle repeats, with holiday lessons on their own dates.
 
-**[Open today’s lesson](https://cmykxyz-007.github.io/JustEnoughHawaiianDaily/)** or [read all 374](lessons/LESSONS.md).
+**[Read today’s lesson](https://cmykxyz-007.github.io/JustEnoughHawaiianDaily/)** · **[Subscribe free](https://cmykxyz-007.github.io/JustEnoughHawaiianDaily/subscribe/)** · [Browse all 374](lessons/LESSONS.md)
 
 ![The first lesson: a Keoneula Blvd street sign by the sea, what the name means, and how to say Aloha kāua](docs/preview.jpg)
+
+## Get lessons in your calendar
+
+Choose **Daily** for a place, a phrase and a follow-up each day, or **Weekly** for one Monday collection with links to the week’s postcards. Confirm the subscription in your calendar. Open a dated link to see that lesson, even if you’re in a different time zone. The reader’s Today button follows Hawaiʻi time.
+
+Calendar apps that accept a public URL can use the [daily feed](https://cmykxyz-007.github.io/JustEnoughHawaiianDaily/subscribe/daily.ics) or [weekly feed](https://cmykxyz-007.github.io/JustEnoughHawaiianDaily/subscribe/weekly.ics). Subscribe by URL rather than importing individual events. The entries don’t block time, and alerts are up to you. Remove the subscribed calendar to stop. No email signup, tracking pixels, or public list of readers. GitHub Pages hosts the files; your calendar provider can see your subscription.
+
+This edition is dated through 2028/12/31. See the instructions for [Apple Calendar](https://support.apple.com/guide/iphone/use-multiple-calendars-iph3d1110d4/ios), [Google Calendar](https://support.google.com/calendar/answer/37100?hl=en) and [Outlook](https://support.microsoft.com/en-us/office/import-or-subscribe-to-a-calendar-in-outlook-com-or-outlook-on-the-web-cff1429c-5af6-41ec-a5b4-74f2c278e98c).
 
 ## What's here
 
@@ -13,10 +21,23 @@ One short Hawaiian lesson a day: a name you'll see on Oʻahu signs, mostly aroun
 | `lessons/` | The lesson text, and the sources for each lesson |
 | `daily/` | Sends one lesson a day over WhatsApp |
 | `app/` | A one-page reading app with a sign finder |
+| `web/` | Builds the public reader, subscription page and both read-only calendars |
 | `cards/` | Draws the lesson cards and turns them into short videos |
 | `tests/` | Checks for the schedule, the sender and the app |
 
-## Send a lesson every day
+## Build the public website
+
+Use Python 3.9 or later in a clean checkout, with no `recordings/` directory. The published files contain only text, illustrations and links to the original recordings. No scheduler or database is needed.
+
+```sh
+python3 -B -m unittest discover -s tests
+node --test tests/calendar.test.cjs
+python3 -B web/publish.py build/site
+```
+
+Use a fresh output directory for each build. GitHub Pages publishes the same five files under `JustEnoughHawaiianDaily/`. The public hostname is set in `web/feeds.py`; change that address and the documentation if you fork. To extend the edition, advance `UNTIL` in `app/lesson_calendar.py`, extend the calendar tests and check the holiday dates. Keep the event IDs stable; update `STAMP` and `SEQUENCE` if an existing event changes.
+
+## Optional: send a lesson every day over WhatsApp
 
 You need a computer that stays on, Python 3.9 or later, Node 20 or later, and one video per lesson.
 

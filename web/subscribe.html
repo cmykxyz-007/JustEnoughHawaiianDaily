@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="@@POLICY@@">
+<title>Free daily or weekly lessons · Just Enough Hawaiian</title>
+<meta name="description" content="Learn a Hawaiian phrase and the story behind a place on Oʻahu. Get free illustrated lessons in your calendar every day or in one Monday collection.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Just Enough Hawaiian · Free calendar lessons">
+<meta property="og:description" content="One place on Oʻahu, one phrase to try. Every day or together on Mondays. No email needed.">
+<meta property="og:url" content="@@BASE@@subscribe/">
+<meta property="og:image" content="@@BASE@@preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f8f4e9">
+<link rel="icon" href="data:,">
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">@@MARK@@<span>Just Enough Hawaiian</span></a>
+  <a class="today" href="../">Today’s lesson <span aria-hidden="true">→</span></a>
+</header>
+<main>
+  <section class="choose" aria-labelledby="headline">
+    <p class="label">Free calendar subscription</p>
+    <h1 id="headline">A little <span lang="haw">Oʻahu</span> in your calendar</h1>
+    <p class="intro">Get to know the names on the island’s street signs and try a Hawaiian phrase you can use that day.</p>
+    <div id="chooser" hidden>
+    <fieldset>
+      <legend>How often?</legend>
+      <div class="choices">
+        <label><input id="daily" name="pace" value="daily" type="radio" checked><span><b>Daily</b>One lesson each day</span></label>
+        <label><input id="weekly" name="pace" value="weekly" type="radio"><span><b>Weekly</b>One Monday roundup</span></label>
+      </div>
+    </fieldset>
+    <div class="actions">
+      <a id="open" class="primary" href="@@CAL@@daily.ics"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v16H4zM4 10h16M8 3v4m8-4v4m-4 6v5m-2.5-2.5h5"/></svg><span id="action">Subscribe daily in Calendar</span></a>
+      <button type="button" id="copy" hidden>Copy link</button>
+    </div>
+    <p class="explain" id="explain" aria-live="polite">Confirm the daily subscription in your calendar app. No email address needed.</p>
+    <p id="result" role="status"></p>
+    <details id="instructions">
+      <summary>Google, Outlook or help opening Calendar</summary>
+      <div class="inside">
+        <label for="address" id="address-label">Daily calendar link</label>
+        <input type="url" id="address" readonly value="@@BASE@@subscribe/daily.ics" spellcheck="false">
+        <p>If nothing opens, copy this link and subscribe by URL. Your calendar app will ask you to confirm.</p>
+        <p><b>Google Calendar:</b> On a computer, go to Other calendars → + → From URL. Paste the link and select Add calendar.</p>
+        <p><b>Outlook on the web:</b> Go to Calendar → Add calendar → Subscribe from web. Paste the link, name your calendar and select Import.</p>
+        <p><b>Apple Calendar:</b> Tap the subscribe button above. On iPhone, you can also choose Calendars → Add Calendar → Add Subscription Calendar and paste the link.</p>
+      </div>
+    </details>
+    </div>
+    <noscript>
+      <p>Choose a calendar, then confirm in your app: <a href="@@CAL@@daily.ics">Daily</a> or <a href="@@CAL@@weekly.ics">Weekly</a>.</p>
+      <p>For Google Calendar or Outlook, copy a feed link and subscribe by URL: <a href="@@BASE@@subscribe/daily.ics">Daily link</a> · <a href="@@BASE@@subscribe/weekly.ics">Weekly link</a>.</p>
+    </noscript>
+  </section>
+  <aside class="card" aria-labelledby="sample">
+    <div class="picture">@@ART@@</div>
+    <div class="caption">
+      <p class="label" id="sample">A sample postcard</p>
+      <h2 lang="haw">@@PLACE@@</h2>
+      <p class="meaning">@@MEANING@@</p>
+      <p class="note">@@NOTE@@</p>
+      <div class="phrase"><p lang="haw">@@HAW@@</p><p>@@EN@@</p></div>
+      <a href="../#@@DATE@@">Read this lesson <span aria-hidden="true">→</span></a>
+    </div>
+  </aside>
+  <section class="fine" aria-label="Subscription details">
+    <details>
+      <summary>What will I get?</summary>
+      <div class="inside">
+        <p>Daily gives you a place name, a phrase, a follow-up and a link to the illustrated lesson. Weekly puts the week’s phrases and lesson links in one Monday entry. You can start any time.</p>
+        <p>Each entry is marked free, so it won’t block your day. Your calendar controls notifications. The 374 lessons repeat, with holiday lessons on their dates. This edition runs through @@END@@.</p>
+        <p>The lessons are in English with Hawaiian examples. Open a postcard for sources and links to original recordings. These study notes haven’t been reviewed by a fluent speaker.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How do I change or stop my subscription?</summary>
+      <div class="inside"><p>In your calendar list, find <b>Just Enough Hawaiian</b> and choose <b>Unsubscribe</b> or <b>Remove calendar</b>. To change frequency, remove the old calendar before adding the new one.</p><p>Subscribe by URL rather than importing the events individually. A file import is a snapshot, not a subscription.</p></div>
+    </details>
+    <details>
+      <summary>What stays private?</summary>
+      <div class="inside"><p>This page doesn’t collect names, email addresses or calendar details. It can’t read your calendar or tell whether you subscribed. Your app or calendar provider fetches a public file from GitHub Pages. Like other sites, the host may log requests. No mailing list or tracking pixels.</p></div>
+    </details>
+  </section>
+</main>
+<footer><a href="../">Open the reader</a><a href="https://github.com/cmykxyz-007/JustEnoughHawaiianDaily">Lessons &amp; source on GitHub</a></footer>
+<script>@@SCRIPT@@</script>
+<!-- @@LICENSE@@ -->
+</body>
+</html>

@@ -13,6 +13,7 @@ from pathlib import Path
 import art
 import credits
 import edition
+import lesson_calendar
 
 HERE = Path(__file__).resolve().parent
 RECORDINGS = HERE.parent / "recordings"
@@ -55,13 +56,14 @@ def build():
     rows = [*lessons, *words, *edition.load("language").values()]
     ids = sorted({s for r in rows for s in [*r["refs"], *r.get("lang_refs", [])]} | {17, 172} | {r["voice"]["page"] for r in lessons if r.get("voice")})
     clips = {p.stem: b64encode(p.read_bytes()).decode() for p in sorted(RECORDINGS.glob("*.mp3"))} if RECORDINGS.is_dir() else {}
-    data = dict(cards=[{k: v for k, v in r.items() if k != "scene"} for r in lessons], phrases=edition.recorded(), inPrint=edition.in_print(),
+    plan = lesson_calendar.delivery_plan(lessons)
+    data = dict(plan=plan, cards=[{k: v for k, v in r.items() if k != "scene"} for r in lessons], phrases=edition.recorded(), inPrint=edition.in_print(),
                 words=words, sources={i: dict(url=urls[i], label=credits.title(i, urls[i])) for i in ids}, connections=related(),
                 pictures=[art.draw(r) for r in lessons], audioClips=clips)
     script = '"use strict";\nconst allowed=top===self;\n' + "".join("const " + k + "=" + dump(v) + ";\n" for k, v in data.items())
     script += read("reader-core.js finder.js listen.js reader.js")
     slots = dict(LICENSE=LICENSE.read_text(encoding="utf-8").strip(), CSP=policy(script), NOTICE="Open this page in a full browser to start.", KICKER="Just enough Hawaiian",
-                 CSS=read("reader.css finder.css listen.css calendar.css"), MARK=MARK,
+                 CSS=read("reader.css finder.css listen.css calendar.css"), MARK=MARK, LAST=plan[-1][0],
                  LEFT=icon("M20 12H4m7 -7l-7 7 7 7"), RIGHT=icon("M4 12h16m-7 -7l7 7 -7 7"), JS=script)
     page = re.sub(r"@@([A-Z_]+)@@", lambda m: slots[m[1]], (HERE / "frame.html").read_text(encoding="utf-8"))
     (HERE / "index.html").write_text(page, encoding="utf-8")
